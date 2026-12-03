@@ -5,6 +5,7 @@ import { UNITS } from "../data/orgs";
 import { TW_ARMS } from "../data/arms";
 import { PLA_ARMS } from "../data/armsPla";
 import { AL_SYSTEMS } from "../data/antilanding";
+import { GUIDES, LOCAL_VIDEOS, VIDEO_LINKS } from "../data/avideo";
 import { Link, go, useRoute } from "../lib/router";
 import { mergedEvents, mergedSites, useCustom } from "../lib/store";
 import { cn } from "../utils/cn";
@@ -14,6 +15,7 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/mainland", label: "两岸专题", match: "mainland", icon: "🤝" },
   { to: "/pla", label: "解放军东部战区", match: "pla", icon: "⭐" },
   { to: "/antilanding", label: "抗登陆杀伤链", match: "antilanding", icon: "⚓" },
+  { to: "/avideo", label: "抗登陆视频库", match: "avideo", icon: "▶" },
   { to: "/reform", label: "台军改革", match: "reform", icon: "🧭" },
   { to: "/drone", label: "无人系统", match: "drone", icon: "🛩" },
   { to: "/arms", label: "单兵与分队武器", match: "arms", icon: "🔫" },
@@ -137,6 +139,9 @@ function SearchPalette({ onClose }: { onClose: () => void }) {
     EQUIPMENT.forEach((e) => out.push({ kind: "装备", label: e.name, sub: `${e.category} · ${e.nameEn ?? ""}`, to: `/equipment/${e.slug}` }));
     [...PLA_ARMS, ...TW_ARMS].forEach((a) => out.push({ kind: "单兵武器", label: a.name, sub: `${a.side === "PLA" ? "解放军" : "台方"} · ${a.level} · ${a.cat}`, to: `/arms?tab=catalog&q=${encodeURIComponent(a.name.split(/[ /（(·]/)[0])}` }));
     AL_SYSTEMS.forEach((a) => out.push({ kind: "抗登陆", label: a.name, sub: `${a.cat} · ${a.status}`, to: `/antilanding?tab=weapons&sys=${a.id}` }));
+    LOCAL_VIDEOS.forEach((v) => out.push({ kind: "视频", label: v.title, sub: "抗登陆视频库 · 可离线", to: "/avideo?tab=videos" }));
+    VIDEO_LINKS.forEach((l) => out.push({ kind: "视频链接", label: l.title, sub: `${l.outlet} · ${l.date}`, to: "/avideo?tab=links" }));
+    GUIDES.forEach((g) => out.push({ kind: "观看指引", label: g.why.slice(0, 40), sub: "抗登陆视频库", to: "/avideo?tab=guides" }));
     UNITS.forEach((u) => out.push({ kind: "部队", label: u.name, sub: u.nameEn, to: `/sites/${u.site}` }));
     mergedEvents(custom).forEach((e) => out.push({ kind: "事件", label: e.title, sub: e.date, to: `/timeline?q=${encodeURIComponent(e.title.slice(0, 12))}` }));
     return out;

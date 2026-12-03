@@ -43,3 +43,25 @@ if (orphan.length) {
 
 if (missing.length) process.exit(1);
 console.log("✓ 图片与署名数据一致");
+
+// ---- 视频：manifest 声明的本地文件必须存在，否则页面只能回落到远端 URL（离线看不了） ----
+const MANIFEST = path.join(ROOT, "src/data/avideo-manifest.json");
+if (fs.existsSync(MANIFEST)) {
+  const manifest = JSON.parse(fs.readFileSync(MANIFEST, "utf8"));
+  const entries = Object.entries(manifest);
+  const missingVideos = [];
+  for (const [key, v] of entries) {
+    const local = v?.local;
+    const file = local ? path.join(ROOT, "public", local) : null;
+    if (!file || !fs.existsSync(file)) missingVideos.push(`${key} -> ${local ?? "(未声明 local)"}`);
+  }
+  console.log(`\n视频 ${entries.length} 条，本地文件 ${entries.length - missingVideos.length} 个`);
+  if (missingVideos.length) {
+    console.error(`\n✗ 缺少本地视频 ${missingVideos.length} 个（页面会回落到远端 Commons，离线不可用）：`);
+    for (const m of missingVideos) console.error(`  - ${m}`);
+    console.error("\n处理：从 manifest 的 remote 地址下载到 public/videos/ 对应文件名。");
+    process.exit(1);
+  }
+  console.log("✓ 视频清单与本地文件一致");
+}
+

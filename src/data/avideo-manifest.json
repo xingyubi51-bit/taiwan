@@ -1,0 +1,132 @@
+{
+ "himars-live": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1c/High_Mobility_Artillery_Rocket_Systems_live_fire_oa77xxdYtZ0.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:High_Mobility_Artillery_Rocket_Systems_live_fire_oa77xxdYtZ0.webm",
+  "license": "CC BY 3.0",
+  "author": "The U.S. Army",
+  "localBytes": 13757255,
+  "local": "videos/himars-live.webm",
+  "originalBytes": 13757255,
+  "poster": true
+ },
+ "himars-hirain": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Rapid_infiltration_live-fire_exercise_with_NATO_Allies_demonstrates_HIMARS_capabilities_in_Baltics_%28906251%29.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:Rapid_infiltration_live-fire_exercise_with_NATO_Allies_demonstrates_HIMARS_capabilities_in_Baltics_(906251).webm",
+  "license": "Public domain",
+  "author": "U.S. Army 1-10FA-3B-3ID by Sgt. Michael Udejiofor",
+  "localBytes": 1962042,
+  "local": "videos/himars-hirain.webm",
+  "originalBytes": 12977004,
+  "poster": true
+ },
+ "javelin": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c0/FGM-148_Javelin_firing.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:FGM-148_Javelin_firing.webm",
+  "license": "Public domain",
+  "author": "Cpl. Kallahan Morris",
+  "localBytes": 1342351,
+  "local": "videos/javelin.webm",
+  "originalBytes": 24077805,
+  "poster": true
+ },
+ "harpoon-sinkex": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ab/USS_Olympia_fires_Harpoon_missile_at_the_ex-USS_Racine_during_the_first_RIMPAC_SINKEX.ogv",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Olympia_fires_Harpoon_missile_at_the_ex-USS_Racine_during_the_first_RIMPAC_SINKEX.ogv",
+  "license": "Public domain",
+  "author": "USN",
+  "localBytes": 626637,
+  "local": "videos/harpoon-sinkex.webm",
+  "originalBytes": 11012677,
+  "poster": true
+ },
+ "volcano": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d2/831654-9BEB%2C_2ABCT%2C_3ID_Volcano_mine_system_B-Roll.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:831654-9BEB,_2ABCT,_3ID_Volcano_mine_system_B-Roll.webm",
+  "license": "Public domain",
+  "author": "Sgt. Trenton Lowery",
+  "localBytes": 4871550,
+  "local": "videos/volcano.webm",
+  "originalBytes": 46944696,
+  "poster": true
+ },
+ "p3c-torpedo": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%E6%98%A5%E7%AF%80%E5%B7%A1%E5%BC%8B_P_3C%E9%A6%96%E5%B1%95%E7%A4%BA%E9%AD%9A%E9%9B%B7%E8%A3%9D%E6%8E%9B.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%98%A5%E7%AF%80%E5%B7%A1%E5%BC%8B_P_3C%E9%A6%96%E5%B1%95%E7%A4%BA%E9%AD%9A%E9%9B%B7%E8%A3%9D%E6%8E%9B.webm",
+  "license": "CC BY 3.0",
+  "author": "The Central News Agency(CNA Taiwan)",
+  "localBytes": 2739338,
+  "local": "videos/p3c-torpedo.webm",
+  "originalBytes": 33822643,
+  "poster": true
+ },
+ "pla-etc-2023": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c7/2023%E5%B9%B44%E6%9C%888%E6%97%A5_PLA_Eastern_Theater_Command_launches_patrol%2C_military_exercises_around_Taiwan_Island.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:2023%E5%B9%B44%E6%9C%888%E6%97%A5_PLA_Eastern_Theater_Command_launches_patrol,_military_exercises_around_Taiwan_Island.webm",
+  "license": "CC BY 4.0",
+  "author": "China News Service",
+  "localBytes": 2755534,
+  "local": "videos/pla-etc-2023.webm",
+  "originalBytes": 14619064,
+  "poster": true
+ },
+ "pla-mnd-2020": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/d/df/2020%E5%B9%B49%E6%9C%8817%E6%97%A5_%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%9C%A8%E5%8F%B0%E6%B5%B7%E9%99%84%E8%BF%91%E7%BB%84%E7%BB%87%E5%AE%9E%E6%88%98%E5%8C%96%E6%BC%94%E7%BB%83.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:2020%E5%B9%B49%E6%9C%8817%E6%97%A5_%E5%9B%BD%E9%98%B2%E9%83%A8%EF%BC%9A%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E5%9C%A8%E5%8F%B0%E6%B5%B7%E9%99%84%E8%BF%91%E7%BB%84%E7%BB%87%E5%AE%9E%E6%88%98%E5%8C%96%E6%BC%94%E7%BB%83.webm",
+  "license": "CC BY 3.0",
+  "author": "中国新闻网",
+  "localBytes": 1278717,
+  "local": "videos/pla-mnd-2020.webm",
+  "originalBytes": 6889261,
+  "poster": true
+ },
+ "cna-cm32": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/6/6a/%E9%9B%B2%E8%B1%B9%E5%85%AB%E8%BC%AA%E7%94%B2%E8%BB%8A_%E6%98%A5%E5%B7%A1%E9%A6%96%E4%BA%AE%E7%9B%B8.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%9B%B2%E8%B1%B9%E5%85%AB%E8%BC%AA%E7%94%B2%E8%BB%8A_%E6%98%A5%E5%B7%A1%E9%A6%96%E4%BA%AE%E7%9B%B8.webm",
+  "license": "CC BY 3.0",
+  "author": "The Central News Agency(CNA Taiwan)",
+  "localBytes": 1995712,
+  "local": "videos/cna-cm32.webm",
+  "originalBytes": 21103041,
+  "poster": true
+ },
+ "cna-port": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/5/55/%E5%85%A9%E5%B2%B8%E7%9B%B4%E8%88%AA%E6%87%89%E8%AE%8A%E9%83%A8%E9%9A%8A_%E9%A6%96%E5%BA%A6%E5%85%AC%E9%96%8B%E6%93%8D%E6%BC%94.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%85%A9%E5%B2%B8%E7%9B%B4%E8%88%AA%E6%87%89%E8%AE%8A%E9%83%A8%E9%9A%8A_%E9%A6%96%E5%BA%A6%E5%85%AC%E9%96%8B%E6%93%8D%E6%BC%94.webm",
+  "license": "CC BY 3.0",
+  "author": "The Central News Agency(CNA Taiwan)",
+  "localBytes": 3771024,
+  "local": "videos/cna-port.webm",
+  "originalBytes": 54312756,
+  "poster": true
+ },
+ "nmesis-c130": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/5/58/Pacific_Update-_C-130J_Transports_NMESIS_from_Basco_%28961305%29.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:Pacific_Update-_C-130J_Transports_NMESIS_from_Basco_(961305).webm",
+  "license": "Public domain",
+  "author": "U.S. Navy MC-J by Tech. Sgt. Nicole Leidholm",
+  "localBytes": 2649519,
+  "local": "videos/nmesis-c130.webm",
+  "originalBytes": 27368665,
+  "poster": true
+ },
+ "stinger-laad": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/8/81/2d_LAAD_Stinger_Live-Fire.ogv",
+  "page": "https://commons.wikimedia.org/wiki/File:2d_LAAD_Stinger_Live-Fire.ogv",
+  "license": "Public domain",
+  "author": "Zachary M. Ford",
+  "localBytes": 2091252,
+  "local": "videos/stinger-laad.webm",
+  "originalBytes": 80016520,
+  "poster": true
+ },
+ "m109-live": {
+  "remote": "https://upload.wikimedia.org/wikipedia/commons/8/85/3-29_FAR_live_fire_B-Roll.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:3-29_FAR_live_fire_B-Roll.webm",
+  "license": "Public domain",
+  "author": "Eliezer Melendez",
+  "localBytes": 4973032,
+  "local": "videos/m109-live.webm",
+  "originalBytes": 92664019,
+  "poster": true
+ }
+}

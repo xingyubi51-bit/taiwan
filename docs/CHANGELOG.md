@@ -1,5 +1,17 @@
 # 更新记录
 
+## 2026-12 · 第十一批：抗登陆装备视频库（`#/avideo`）
+
+- 新页面 `#/avideo`（8 个标签页）：概览、▶ 视频库（可离线）、★ 武器观看指引、在研与扩编、影像时间线、视频与报道链接、中国政府立场、来源、许可与边界。
+- **视频改为本地文件**：13 段 webm 放在 `public/videos/`（约 42 MB），页面优先播放本地文件，缺失时才回落到 Wikimedia Commons 原址；视频独立成文件，不占首屏。
+- 新增 13 张照片（262 → 275，`credits.json` 同步）；`data-export` 新增 6 个文件（batch11*、batch11-*.csv）；`docs/research/batch11-anti-landing-video.md`。
+- 工程（本仓库合并时处理）：
+  - 包里的 `package.json` 第六次把 `build` 改回 `vite build`，已恢复 `node tools/build.mjs`。
+  - **补回缺失的 `himars-live.webm`**：manifest 与 README 都声明 13 段可离线，但包里只有 12 段（缺 13 MB 那一段），页面会静默回落到远端。已按 manifest 的 `remote` 地址下载补齐，并验证本地播放成功。
+  - `tools/check-assets.mjs` 新增**视频清单校验**：manifest 声明的本地文件缺失即失败，防止再次静默回落。
+  - CI 工作流改为上传整个 `dist/`（原来是单个 HTML），并分别打印 HTML 与视频体积。
+  - README 同步：产物是 `dist/` 目录（index.html 约 19 MB + videos/ 约 42 MB），部署要传整个目录。
+
 ## 2026-12 · 第十批：抗登陆杀伤链（`#/antilanding`）
 
 - 新页面 `#/antilanding`（10 个标签页）：概览、五阶段损耗链（装载启运 → 海上输送 → 抢滩 → 滩头阵地 → 后勤续航）、★ 重点武器（26 项，可按重点 / 研发中 / 阶段 / 类别筛选）、战术与打法（11 条）、风险矩阵、扩编与增购计划（9 项，含折线图）、研发中（10 项，五级成熟度）、中国政府表态与立场（官方原文 7 条 + 口径逻辑）、制约因素与解放军公开可见的投送后勤依托、来源与边界。
@@ -186,3 +198,11 @@
 - 新增 18 张 Wikimedia Commons 图片（`tools/fetch-batch9-images.mjs`）；署名并入 `credits.json`。
 - 数据导出：`node tools/export-batch9.mjs` → `data-export/batch9.json` 与 15 个 CSV；研究笔记 `docs/research/batch9-taiwan-reform-drones.md`。
 - 用语：台方机构一律用「台湾地区防务部门」「台湾地区立法机构」；中国政府发言保持官方原文。
+
+
+## 第十一批（2026-12）· 抗登陆装备视频库
+
+- 新增 `#/avideo`：13 段本地可离线视频（`public/videos/`，Commons 公有领域 / CC BY）、24 条视频与报道链接、16 份武器观看指引（含 ★ 重点标注与五阶段影响）、7 项新增在研 / 进度更新（空射型雄三、奋进魔鬼鱼、劲蜂四、Barracuda、HCDS 试验等）、13 条影像时间线、中国政府立场。
+- 新增 `tools/fetch-batch11-videos.mjs`、`tools/export-batch11.mjs`、`docs/research/batch11-anti-landing-video.md`；`data-export/batch11*`。
+- 已知问题：视频未逐帧观看，只核对海报帧；P-3C、云豹两条的海报帧与标题不符，已在卡片注明。
+- 构建：`npm run build` 生成单文件 `dist/index.html`，视频在 `dist/videos/`（单独打开 index.html 时视频回退 Commons 原文件）。

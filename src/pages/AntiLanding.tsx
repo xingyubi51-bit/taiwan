@@ -170,6 +170,9 @@ function Overview({ go }: { go: (t: TabKey) => void }) {
             <li>「正在扩编」与「研发中」分别见「扩编与增购计划」「研发中」标签页。</li>
             <li>射程圈可到 <Link to="/range" className="text-sky-400 underline">射程可视化</Link> 查看；滩岸条目见 <Link to="/landing" className="text-sky-400 underline">滩岸与防备</Link>。</li>
             <li>官方发言摘录不改写，保留原词。</li>
+            <li>
+              每个重点武器的视频、报道链接与「看什么」见 <Link to="/avideo?tab=guides" className="text-sky-400 underline">抗登陆视频库 · 武器观看指引</Link>；新增在研项目见 <Link to="/avideo?tab=rd" className="text-sky-400 underline">在研与扩编</Link>。
+            </li>
           </ul>
         </Card>
       </div>
@@ -784,6 +787,7 @@ export default function AntiLanding() {
           <div className="flex flex-wrap gap-2">
             <Chip color="#ef4444">★ {KEY_COUNT} 项重点标注</Chip>
             <Chip color="#a78bfa">{RD_COUNT} 项研发 / 试验中</Chip>
+            <Link to="/avideo" className="rounded-full border border-sky-500/60 bg-sky-500/10 px-2 py-0.5 text-[11px] text-sky-300 hover:bg-sky-500/20">▶ 抗登陆视频库（第十一批）</Link>
           </div>
         }
       />

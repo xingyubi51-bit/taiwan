@@ -9,6 +9,7 @@ import { Card, EventList, Photo, ProgressBar, SectionTitle, StatusBadge } from "
 import { getImg } from "../lib/images";
 
 const ENTRIES = [
+  { to: "/avideo", t: "抗登陆装备视频库（第十一批）", d: "13 段可离线播放的自由许可视频、24 条视频与报道链接、16 份武器观看指引；空射雄三、奋进魔鬼鱼、劲蜂四、Barracuda 等新增在研与进度更新", icon: "▶" },
   { to: "/antilanding", t: "抗登陆杀伤链：运输·抢滩·滩头·后勤", d: "台方哪些武器与战术可能在登陆各阶段造成重大损耗（★ 重点标注）；扩编增购计划、研发中项目、制约因素与中国政府表态", icon: "⚓" },
   { to: "/reform", t: "台军 2022 年后改革", d: "俄乌冲突与围台演训常态化之后，台军编制、兵员、武器与侧重方向的转变；无人机营、联合兵种旅、特别条例与中国政府表态", icon: "🧭" },
   { to: "/drone", t: "无人系统与无人战争准备", d: "台方无人机/无人艇/反无人机清单、部队编成、分层与射程，对照解放军无人作战群与反无人机", icon: "🛩" },

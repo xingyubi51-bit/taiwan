@@ -15,6 +15,7 @@
 | `#/mainland` | **两岸专题**：一个中国原则、历史脉络、同根同源、经贸与惠台措施、宝岛风物图集 |
 | `#/pla`、`#/pla?tab=units`、`#/pla?tab=bases`、`#/pla?tab=weapons`、`#/pla?tab=change`、`#/pla?tab=evo`、`#/pla?tab=media` | **解放军东部战区专题（第六、七批）**：第七批新增「基地与武器」（46 处基地/机场/港口/驻地）、「十年演变矩阵」与「视频与分析」三个标签页；第六批内容：：中国政府/国防部/东部战区/国台办/外交部 15 条发言原文摘录；93 条部队编成（71/72/73 集团军 18 个合成旅与兵种旅、战区陆军直属海防旅、东部战区海军与陆战队第 3/4 旅、空军上海/福州基地各旅、火箭军第 61 基地 611–618 旅、海警）含驻地（县市级）、装备、任务、近十年变化；29 项装备与部署（东风系列、PCL-191 远箱火、05 式两栖车族、歼-20/歼-16/轰-6K、055/052D/075/071 等）；按省份与城市分布；2015→2026 的 7 组「侧重方式」对照与 26 项时间线；2022–2026 六次围台大型演训与海警执法；视频入口 9 条 |
 | `#/antilanding`（`?tab=phases/weapons/tactics/matrix/plans/rd/voice/limits/sources`，`?tab=weapons&sys=id`） | **抗登陆杀伤链（第十批）**：台方哪些武器与战术可能在登陆运输、抢滩、滩头阵地与后勤各阶段造成重大损耗，★ 重点标注；26 项武器（含 6 项研发 / 试验中）、11 条战术、9 项扩编增购计划（鱼叉岸基 100 套、HIMARS 111 套、雄风再增 232 枚、猎豹 178 辆、布雷艇 10 艘、快驰 1,320 艘、滨海攻击无人机 208,200 架等）、10 项在研、制约因素、解放军公开投送后勤依托与中国政府发言原文 |
+| `#/avideo`（`?tab=videos/guides/rd/timeline/links/voice/sources`） | **抗登陆装备视频库（第十一批）**：13 段可离线视频（public/videos/，公有领域 / CC BY）、24 条视频与报道链接、16 份武器观看指引（★ 重点标注）、新增在研与进度更新、影像时间线、中国政府立场；每段视频注明「海报帧所见」 |
 | `#/arms`、`#/arms?tab=catalog`、`#/arms?tab=toe`、`#/arms?tab=compare`、`#/arms?tab=targets`、`#/arms?tab=squad` | **单兵与分队武器（第八批）**：8 个标签页（概览 / 武器图鉴 63 项 / 班·排·连·营配置 / 单兵装具对照 / 目标类型对照 / 采购与列装目标 / 中国政府表态 / 来源与边界），解放军与台方逐项对照，含武器图鉴、编配与采购目标 |
 | `#/reform`（`?tab=timeline/structure/focus/budget/gaps/voice/sources`） | **台军 2022 年后改革（第九批）**：俄乌冲突与围台演训常态化之后台军在编制、兵员、武器、侧重方向上的变化；联合兵种旅、陆军无人机营、滨海作战指挥部、义务役一年；特别条例 1.25 万亿→7,800 亿、无人载具条例；短板与外界评估；中国政府发言原文 |
 | `#/drone`（`?tab=inventory/units/layers/pla/voice/sources`） | **无人系统（第九批）**：台方空中/水面/反无人机清单 21 项与进度、无人单位、分层与射程、解放军无人作战群与反无人机 |
@@ -32,10 +33,16 @@
 | `#/timeline` | 178 条事件，按国家/类型/年份/重大事件/关键词筛选，年份分布条 |
 | `#/stats` | 解放军军机架次、军售积压、台/陆/日预算、所谓「邦交国」变化、汉光年表、环台演习对照图表 |
 | `#/us` `#/japan` `#/china` `#/taiwan` | 各方法律政策框架、2025–2026 最新动向、关键事实、观察点 |
-| `#/library`、`#/library?tab=glossary`、`#/library?tab=gallery` | 资料库：17 篇专题长文、58 条名词表、262 张图库（含署名与许可） |
+| `#/library`、`#/library?tab=glossary`、`#/library?tab=gallery` | 资料库：17 篇专题长文、58 条名词表、275 张图库（含署名与许可） |
 | `#/data` | 数据中心：导出 JSON/CSV、补录自定义点位/事件/备注（存本机）、来源与图片署名 |
 
 全站搜索：按 `/` 或 `Ctrl/⌘ + K`。
+
+## 2026-12 扩充内容（第十一批 · 抗登陆装备视频库）
+
+* **新增 `#/avideo`**：`src/data/avideo.ts`、`src/pages/AntiVideo.tsx`。视频随包保存在 `public/videos/`（约 43 MB），页面先播本地、失败回退 Commons。
+* **诚实说明**：没有逐帧观看视频，只核对了海报帧；P-3C、云豹两条的海报帧与标题不符，已在页面注明。详见 `docs/research/batch11-anti-landing-video.md`。
+* **工具**：`node tools/fetch-batch11-videos.mjs`、`node tools/export-batch11.mjs`。
 
 ## 2026-12 扩充内容（第十批 · 抗登陆杀伤链）
 
@@ -84,7 +91,7 @@
 * **边界**：驻地到县市级；不含坐标、街道、部队代号、连营级位置与作战细节；来源冲突如实并列标「待核实」（如第 85 旅机型、第 617 旅东风-16/26、第 7 旅嘉兴/如皋、第 83 旅机型）。「外界称/美方称/台方称/日方称」保持原归属。检索工具只读页面文字，视频画面未观看。
 * **用语**：新增文字一律使用「中国政府」「台岛」「台湾地区防务部门」等规范说法；官方原文摘录不改写。
 
-* **构建**：`npm run build` 生成单文件 `dist/index.html`（本批后约 15.7 MB，gzip 约 10.5 MB）。本仓库的 `build` 已固定为 `node tools/build.mjs`（带 `--stack-size` 与崩溃自动重试）——内容包每次会把它改回 `vite build`，合并后需要恢复这一行，否则 15 MB 级产物容易在 Windows 上原生崩溃。
+* **构建**：`npm run build` 生成 `dist/`（`index.html` 约 19 MB + `videos/` 约 42 MB）。本仓库的 `build` 已固定为 `node tools/build.mjs`（带 `--stack-size` 与崩溃自动重试）——内容包每次都会把它改回 `vite build`，合并后需要恢复这一行，否则 20 MB 级产物很容易在 Windows 上原生崩溃。
 
 ## 2026-12 扩充内容（第六批 · 解放军东部战区：中国政府的表述、编成、装备部署与十年变化）
 
@@ -148,7 +155,7 @@
 ```bash
 npm install
 npm run dev        # 本地开发
-npm run build      # 生成 dist/index.html（单文件，含全部图片与数据）
+npm run build      # 生成 dist/（index.html 单文件 + videos/ 视频）
 npm run preview    # 本地预览构建产物
 node tools/check-assets.mjs  # 检查图片文件与 credits.json 是否一一对应
 node tools/export-data.mjs   # 重新导出 data-export/（JSON + CSV）
@@ -161,25 +168,25 @@ node tools/export-data.mjs   # 重新导出 data-export/（JSON + CSV）
 1. `npm ci` —— 严格按 `package-lock.json` 安装
 2. `tsc --noEmit` —— 类型检查
 3. `node tools/check-assets.mjs` —— **图片与署名一致性**：`credits.json` 里有署名、但 `src/assets/img/` 里没有对应文件时直接失败
-4. `npm run build` —— 单文件构建，并把 `dist/index.html` 作为 artifact 上传（保留 14 天）
+4. `npm run build` —— 构建，并把整个 `dist/` 作为 artifact 上传（保留 14 天，含视频）
 
 > 第 3 步是专门加的防护：内容是持续分批进来的，有几批包只带了单文件构建产物、没带 `src/assets/img`，
 > 直接合并会让页面**静默缺图**（不报错、也不影响构建）。现在这种情况会让 CI 变红。
 
-> **为什么 build 走 `tools/build.mjs` 而不是直接 `vite build`**：单文件构建要把 260 多张图（约 19.7 MB）全部内联进一个 HTML，
+> **为什么 build 走 `tools/build.mjs` 而不是直接 `vite build`**：主 bundle 要把 270 多张图（约 20 MB）全部内联进一个 HTML，
 > `vite-plugin-singlefile` 处理到这一体量时会触发 Node 的原生崩溃（栈溢出 / 访问冲突，进程无任何报错输出，Windows 上是 `0xC0000005`、`0xC00000FD`）。
 > 这个包装器做两件事：用 `--stack-size=60000` 启动 Vite；**遇到这类原生崩溃自动重试（最多 3 次）**，而真正的构建错误（退出码 1）立即失败、不浪费时间。
-> 长期方案仍是把图片转 WebP 或改为外置资源，把单文件体积降下来。
+> 长期方案仍是把图片转 WebP 或改为外置资源，把主 bundle 体积降下来。
 
 ## 部署
 
-构建产物只有 `dist/index.html` 一个文件（约 19.7 MB，gzip 约 13.3 MB），**不需要数据库和 Node 服务端**，任何静态托管都能用：
+构建产物是 **`dist/` 目录**：`dist/index.html`（约 19.1 MB，gzip 约 13.5 MB，内含全部数据与 275 张图片）+ `dist/videos/`（13 段本地视频，约 42 MB，按需加载）。**不需要数据库和 Node 服务端**，任何静态托管都能用：
 
-- **GitHub Pages**：把 `dist/index.html` 推到 `gh-pages` 分支，或加一个 Actions 工作流跑 `npm ci && npm run build` 再发布 `dist`；仓库设置 → Pages 选对应来源。
+- **GitHub Pages**：把整个 `dist/` 推到 `gh-pages` 分支，或加一个 Actions 工作流跑 `npm ci && npm run build` 再发布 `dist`；仓库设置 → Pages 选对应来源。
 - **Cloudflare Pages / Netlify / Vercel**：导入本仓库，构建命令 `npm run build`，输出目录 `dist`。
-- **自己服务器 / 内网**：把 `dist/index.html` 丢到任意 Web 目录即可；甚至可以直接双击本地打开（地图底图与实时军机需要联网）。
+- **自己服务器 / 内网**：把整个 `dist/` 目录放到 Web 根目录即可（只放 `index.html` 会没有视频）。视频是独立文件，可被浏览器按需加载、支持 Range 请求。
 
-注意：`dist/` 已在 `.gitignore` 里，仓库只存源码；上线时由构建生成。单文件 19.7 MB 对移动端首屏偏重，正式上线前建议先做图片压缩（WebP 可减半以上）。
+注意：`dist/` 已在 `.gitignore` 里，仓库只存源码；上线时由构建生成。首屏 HTML 约 19 MB 对移动端偏重，正式上线前建议先做图片压缩（WebP 可减半以上）；视频已在 `public/videos/` 独立存放，不占首屏。
 
 
 ## 目录

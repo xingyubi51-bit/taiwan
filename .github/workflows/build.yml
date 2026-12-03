@@ -35,18 +35,28 @@ jobs:
       - name: Check image assets
         run: node tools/check-assets.mjs
 
-      - name: Build single-file bundle
+      - name: Build bundle
         run: npm run build
 
-      - name: Upload dist/index.html
+      # 第十一批起 dist 不再只有一个 HTML：public/videos/ 会原样拷进 dist/videos/，
+      # 所以上传整个 dist 目录，否则下载下来的包会缺视频。
+      - name: Upload dist
         uses: actions/upload-artifact@v4
         with:
-          name: taiwan-atlas-html
-          path: dist/index.html
+          name: taiwan-atlas-dist
+          path: dist
           if-no-files-found: error
           retention-days: 14
 
       - name: Report bundle size
         run: |
           ls -lh dist/index.html
-          node -e "const s=require('fs').statSync('dist/index.html').size; console.log('dist/index.html:', (s/1048576).toFixed(2), 'MB');"
+          du -sh dist
+          node -e "
+            const fs = require('fs');
+            const html = fs.statSync('dist/index.html').size;
+            const vids = fs.readdirSync('dist/videos').filter(f => /\.(webm|mp4)$/i.test(f));
+            const vidBytes = vids.reduce((s, f) => s + fs.statSync('dist/videos/' + f).size, 0);
+            console.log('dist/index.html:', (html / 1048576).toFixed(2), 'MB (gzip 约', (html / 1048576 * 0.67).toFixed(1), 'MB)');
+            console.log('dist/videos/:', vids.length, '个文件', (vidBytes / 1048576).toFixed(2), 'MB');
+          "
