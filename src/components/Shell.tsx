@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { DATA_AS_OF } from "../data/core";
 import { EQUIPMENT } from "../data/equipment";
 import { UNITS } from "../data/orgs";
+import { TW_ARMS } from "../data/arms";
+import { PLA_ARMS } from "../data/armsPla";
 import { Link, go, useRoute } from "../lib/router";
 import { mergedEvents, mergedSites, useCustom } from "../lib/store";
 import { cn } from "../utils/cn";
@@ -10,6 +12,7 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/", label: "首页", match: "", icon: "◎" },
   { to: "/mainland", label: "两岸专题", match: "mainland", icon: "🤝" },
   { to: "/pla", label: "解放军东部战区", match: "pla", icon: "⭐" },
+  { to: "/arms", label: "单兵与分队武器", match: "arms", icon: "🔫" },
   { to: "/map", label: "3D 地图", match: "map", icon: "🗺" },
   { to: "/sim", label: "动画推演", match: "sim", icon: "🎬" },
   { to: "/units", label: "部队番号", match: "units", icon: "🎖" },
@@ -127,6 +130,7 @@ function SearchPalette({ onClose }: { onClose: () => void }) {
     const out: { kind: string; label: string; sub?: string; to: string }[] = [];
     mergedSites(custom).forEach((s) => out.push({ kind: "点位", label: s.name, sub: `${s.region ?? ""} · ${s.nameEn ?? ""}`, to: `/sites/${s.slug}` }));
     EQUIPMENT.forEach((e) => out.push({ kind: "装备", label: e.name, sub: `${e.category} · ${e.nameEn ?? ""}`, to: `/equipment/${e.slug}` }));
+    [...PLA_ARMS, ...TW_ARMS].forEach((a) => out.push({ kind: "单兵武器", label: a.name, sub: `${a.side === "PLA" ? "解放军" : "台方"} · ${a.level} · ${a.cat}`, to: `/arms?tab=catalog&q=${encodeURIComponent(a.name.split(/[ /（(·]/)[0])}` }));
     UNITS.forEach((u) => out.push({ kind: "部队", label: u.name, sub: u.nameEn, to: `/sites/${u.site}` }));
     mergedEvents(custom).forEach((e) => out.push({ kind: "事件", label: e.title, sub: e.date, to: `/timeline?q=${encodeURIComponent(e.title.slice(0, 12))}` }));
     return out;
@@ -168,7 +172,7 @@ function SearchPalette({ onClose }: { onClose: () => void }) {
           {res.map((r, i) => (
             <li key={r.kind + r.to + r.label}>
               <button onMouseEnter={() => setIdx(i)} onClick={() => pick(i)} className={cn("flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left", i === idx ? "bg-slate-800" : "")}>
-                <span className="w-10 shrink-0 rounded bg-slate-800 px-1.5 py-0.5 text-center text-[10px] text-slate-300">{r.kind}</span>
+                <span className="min-w-10 shrink-0 whitespace-nowrap rounded bg-slate-800 px-1.5 py-0.5 text-center text-[10px] text-slate-300">{r.kind}</span>
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm text-slate-100">{r.label}</span>
                   {r.sub && <span className="block truncate text-xs text-slate-500">{r.sub}</span>}

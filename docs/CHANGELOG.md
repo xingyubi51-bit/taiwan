@@ -1,5 +1,13 @@
 # 更新记录
 
+## 2026-12-03 · 第八批：单兵与分队武器（`#/arms`）
+
+- 新增 `#/arms` 页（8 个标签页）：概览、武器图鉴（63 项：解放军 32 + 台方 31）、班·排·连·营配置、单兵装具对照、目标类型对照、采购与列装目标、中国政府表态、来源与边界。
+- 新增 `src/data/arms.ts`、`armsPla.ts`、`armsMisc.ts`、`src/pages/Arms.tsx`；新增 24 张装备照片（209 → 233，`credits.json` 同步）。
+- `data-export` 新增 8 个文件（arms-batch8.json / arms-pla / arms-tw / arms-toe / arms-compare / arms-targets / arms-tw-goals / arms-voices）；`docs/research/batch8-arms.md`。
+- 工程：本批包的 `package.json` 第三次把 `build` 改回 `vite build`，已恢复为 `node tools/build.mjs`；本包未包含 `.github/`，仓库里的 CI 工作流未受影响（合并是叠加式的）。
+- README 补上 `#/arms` 行，产物体积更新为 17.4 MB / gzip 11.7 MB。
+
 ## 2026-12-03 · 工程：恢复 build 包装器（本批包又把它改回 `vite build`）
 
 - 第七批包的 `package.json` 再次把 `build` 写成 `vite build`；`tools/build.mjs` 本体仍在包里，已把脚本指回它。

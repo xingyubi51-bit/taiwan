@@ -18,6 +18,7 @@ import Media from "./pages/Media";
 import Mobilize from "./pages/Mobilize";
 import Industry from "./pages/Industry";
 import PLA from "./pages/PLA";
+import Arms from "./pages/Arms";
 import { Link } from "./lib/router";
 
 export default function App() {
@@ -55,6 +56,9 @@ export default function App() {
       break;
     case "pla":
       page = <PLA key={qk} />;
+      break;
+    case "arms":
+      page = <Arms key={query.get("tab") ?? ""} />;
       break;
     case "media":
       page = <Media />;

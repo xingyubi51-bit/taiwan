@@ -1,0 +1,2380 @@
+{
+  "asOf": "2026-12",
+  "pla": [
+    {
+      "id": "pla-helmet",
+      "side": "PLA",
+      "name": "QGF-03 / QGF-11 头盔",
+      "cat": "防护与装具",
+      "level": "单兵",
+      "origin": "中国",
+      "specs": [
+        [
+          "现役",
+          "QGF-03、QGF-11 战斗头盔（均在役）"
+        ],
+        [
+          "配套",
+          "可挂夜视仪（如 BBG011A）、通信头戴"
+        ],
+        [
+          "防护等级",
+          "军方未公布；外界认为对破片与手枪弹有效"
+        ]
+      ],
+      "targets": "破片、近爆弹片、手枪弹",
+      "goal": "合成旅一线部队优先换装",
+      "conf": "reported",
+      "src": "英文维基 PLAGF 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force"
+    },
+    {
+      "id": "pla-armor",
+      "side": "PLA",
+      "name": "06 式 / 15 式重型 / 19 式个人携行系统（防弹衣）",
+      "cat": "防护与装具",
+      "level": "单兵",
+      "origin": "中国",
+      "specs": [
+        [
+          "06 式",
+          "一体式防弹衣，带携行挂载与插板槽"
+        ],
+        [
+          "15 式重型",
+          "集成携行具，可插防弹板"
+        ],
+        [
+          "19 式",
+          "凯夫拉内衬 + 插板槽，星空系列迷彩"
+        ],
+        [
+          "作训服",
+          "07 式、19 式、21 式（星空迷彩）"
+        ]
+      ],
+      "targets": "枪弹与破片（插板型抗步枪弹）",
+      "goal": "19 式随 191 系列单兵装备同步推广",
+      "note": "军方未公布插板防护等级。",
+      "conf": "reported",
+      "src": "英文维基 PLAGF 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force"
+    },
+    {
+      "id": "pla-isc",
+      "side": "PLA",
+      "name": "单兵数字化作战系统（平板终端 + 多功能夜视）",
+      "cat": "防护与装具",
+      "level": "单兵",
+      "origin": "中国",
+      "specs": [
+        [
+          "构成",
+          "带摄像头的战术平板、多功能夜视镜"
+        ],
+        [
+          "功能",
+          "标注目标、敌我识别（IFF）；士兵位置与影像可回传指挥所，指挥员可实时下达指令"
+        ],
+        [
+          "夜视",
+          "BBG011A 等夜视器材在役"
+        ]
+      ],
+      "targets": "提升班排级态势感知与协同",
+      "goal": "随新型合成营信息化改造扩大列装（进度未公布）",
+      "conf": "reported",
+      "src": "英文维基 PLAGF 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force"
+    },
+    {
+      "id": "pla-qbz191",
+      "side": "PLA",
+      "name": "QBZ-191 / QBZ-192 自动步枪（5.8×42 mm）",
+      "cat": "枪械",
+      "level": "单兵",
+      "origin": "中国（北方工业）",
+      "specs": [
+        [
+          "口径",
+          "5.8×42 mm"
+        ],
+        [
+          "枪管",
+          "QBZ-191 约 368 mm（14.5 英寸）；QBZ-192 短枪管约 320 mm"
+        ],
+        [
+          "射速/射程",
+          "QBZ-192：约 750 发/分、有效 300 m；QBZ-191 配 QMK-152 3× 镜可达 400 m 级（外界）"
+        ],
+        [
+          "特点",
+          "传统布局、模块化导轨、四档伸缩托；2019 年国庆阅兵亮相"
+        ],
+        [
+          "配套",
+          "QMK-152 3× 棱镜瞄具；QMK-171A 瞄具；可加消音器、握把"
+        ]
+      ],
+      "targets": "人员目标、轻型车辆；近距离反无人机（配霰弹/步枪）",
+      "goal": "一线合成旅与海军陆战队优先换装；仍可见大量 QBZ-95 系列同场使用",
+      "note": "外界观察：2025 年部分一线班的弹药手也已配 191 枪，而此前仅配手枪。",
+      "conf": "reported",
+      "src": "The PLA Brief；Ronin's Grips；China Defense Blog",
+      "url": "https://blog.roninsgrips.com/chinas-pla-modernizes-the-shift-to-type-20-small-arms/",
+      "img": "arms-qbz191"
+    },
+    {
+      "id": "pla-qbz95",
+      "side": "PLA",
+      "name": "QBZ-95-1 / QBZ-95B 无托步枪（逐步退出）",
+      "cat": "枪械",
+      "level": "单兵",
+      "origin": "中国",
+      "specs": [
+        [
+          "口径",
+          "5.8×42 mm DBP87"
+        ],
+        [
+          "弹匣",
+          "30 发弹匣或 75 发弹鼓"
+        ],
+        [
+          "衍生",
+          "QBZ-95B 卡宾枪（车组）、QBB-95 班用轻机枪"
+        ]
+      ],
+      "targets": "人员目标",
+      "goal": "被 191 系列替换中；预备役、守备部队仍大量使用",
+      "conf": "reported",
+      "src": "英文维基 PLAGF 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "arms-qbz95"
+    },
+    {
+      "id": "pla-dmr",
+      "side": "PLA",
+      "name": "QBU-191 精确射手步枪 / QBU-88 狙击步枪（5.8×42 mm）",
+      "cat": "枪械",
+      "level": "班",
+      "origin": "中国",
+      "specs": [
+        [
+          "QBU-191",
+          "30 发弹匣，保留全自动；标配 QMK-191 变倍镜（3–8.6×），更重、更长的自由浮置枪管"
+        ],
+        [
+          "QBU-88",
+          "无托半自动，10 发弹匣，有效射程 500–1,000 m"
+        ],
+        [
+          "班配置",
+          "外界观察：每班 1 名指定射手配 QBU-191"
+        ]
+      ],
+      "targets": "单个人员、轻装甲车辆乘员与观察手",
+      "goal": "班级精确射手，替换 QBU-88",
+      "conf": "reported",
+      "src": "China Defense Blog 2025；英文维基",
+      "url": "http://china-defense.blogspot.com/2025/07/pla-infantry-squad-toe-update-july-2025.html",
+      "img": "arms-qbu88"
+    },
+    {
+      "id": "pla-sniper",
+      "side": "PLA",
+      "name": "QBU-141 / QBU-203 栓动狙击步枪（7.62 mm）；QBU-10 / QBU-201 反器材步枪（12.7 mm）",
+      "cat": "枪械",
+      "level": "连",
+      "origin": "中国",
+      "specs": [
+        [
+          "7.62×51 mm",
+          "QBU-203（CS/LR35）栓动，5 发"
+        ],
+        [
+          "12.7×108 mm",
+          "QBU-10 半自动 / QBU-201 栓动 / QBU-99，5 发"
+        ],
+        [
+          "编配",
+          "轻型合成营火力连设狙击排（约 18 人，2 个狙击组，主用 QBU-10 12.7 mm）；连部另有 4 名狙击手"
+        ]
+      ],
+      "targets": "单个人员；12.7 mm 型：轻装甲、雷达/通信与车辆发动机",
+      "goal": "连、营级精确射击与反器材",
+      "conf": "reported",
+      "src": "The PLA Brief；英文维基；Ronin's Grips",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms"
+    },
+    {
+      "id": "pla-shotgun",
+      "side": "PLA",
+      "name": "QBS-09 / QBA-221 霰弹枪与 QCW-05 冲锋枪、QSZ-92 手枪",
+      "cat": "枪械",
+      "level": "单兵",
+      "origin": "中国",
+      "specs": [
+        [
+          "QBA-221",
+          "18.4 mm 全自动霰弹枪，用于近战突击与反无人机防御"
+        ],
+        [
+          "QBS-09",
+          "半自动战斗霰弹枪，用于破门与近战"
+        ],
+        [
+          "QCW-05",
+          "5.8×21 mm 无托冲锋枪（特战/非战斗人员），50 发"
+        ],
+        [
+          "QSZ-92",
+          "5.8×21 mm 或 9×19 mm 手枪，15/20 发"
+        ]
+      ],
+      "targets": "近距离人员；低空小型无人机（霰弹）",
+      "goal": "特战、车组、非战斗人员与近距防护",
+      "conf": "reported",
+      "src": "英文维基 PLAGF 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force"
+    },
+    {
+      "id": "pla-qjb201",
+      "side": "PLA",
+      "name": "QJB-201 班用机枪（5.8×42 mm，弹链）",
+      "cat": "机枪与榴弹",
+      "level": "班",
+      "origin": "中国",
+      "specs": [
+        [
+          "口径/供弹",
+          "5.8×42 mm；100 或 150 发弹链箱"
+        ],
+        [
+          "替代",
+          "QBB-95 / QJB-95（弹匣/弹鼓）"
+        ],
+        [
+          "编配",
+          "外界观察 2025-03：轻/中型合成旅步兵班配 2 挺"
+        ]
+      ],
+      "targets": "人员群的持续压制火力",
+      "goal": "班级压制火力；仍有大量 QJB-95 未换",
+      "conf": "reported",
+      "src": "China Defense Blog 2025；Ronin's Grips",
+      "url": "http://china-defense.blogspot.com/2025/07/pla-infantry-squad-toe-update-july-2025.html",
+      "img": "arms-qjy201"
+    },
+    {
+      "id": "pla-qjy201",
+      "side": "PLA",
+      "name": "QJY-201 通用机枪（7.62×51 mm）",
+      "cat": "机枪与榴弹",
+      "level": "排",
+      "origin": "中国（北方工业）",
+      "specs": [
+        [
+          "口径",
+          "7.62×51 mm（DJP201）"
+        ],
+        [
+          "有效射程",
+          "约 800–1,000 m（外界）"
+        ],
+        [
+          "特点",
+          "轻量化、带两脚架，开膛供弹；出口型 CS/LM22"
+        ]
+      ],
+      "targets": "人员群、掩体射孔、轻型车辆",
+      "goal": "排级火力与车载同轴",
+      "conf": "reported",
+      "src": "Ronin's Grips；英文维基",
+      "url": "https://blog.roninsgrips.com/chinas-pla-modernizes-the-shift-to-type-20-small-arms/",
+      "img": "arms-qjy201"
+    },
+    {
+      "id": "pla-hmg",
+      "side": "PLA",
+      "name": "QJZ-89 / QJZ-171 重机枪（12.7×108 mm）；QJG-02（14.5 mm）",
+      "cat": "机枪与榴弹",
+      "level": "连",
+      "origin": "中国",
+      "specs": [
+        [
+          "QJZ-89",
+          "12.7×108 mm 轻量化高平两用重机枪"
+        ],
+        [
+          "QJZ-171",
+          "超轻型，替代 QJZ-89"
+        ],
+        [
+          "QJG-02",
+          "14.5×114 mm 高射机枪（阵地）"
+        ],
+        [
+          "编配",
+          "营火力连机枪排：3 个机枪班（每班 4 人 + 猛士车），排共约 16 人，主用 QJZ-89"
+        ]
+      ],
+      "targets": "轻型装甲车辆、低空慢速目标、工事",
+      "goal": "连/营火力与车载",
+      "conf": "reported",
+      "src": "The PLA Brief；英文维基",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms"
+    },
+    {
+      "id": "pla-gl35",
+      "side": "PLA",
+      "name": "QLG-10 / QLU-11 / QLZ-87 35 mm 榴弹发射器",
+      "cat": "机枪与榴弹",
+      "level": "班",
+      "origin": "中国",
+      "specs": [
+        [
+          "QLG-10",
+          "35 mm 枪挂榴弹发射器（挂 QBZ-95 系列）"
+        ],
+        [
+          "QLU-11",
+          "半自动直射可编程，弹鼓供弹，高精度空爆弹"
+        ],
+        [
+          "QLZ-87",
+          "35 mm 6 发弹鼓，单兵便携自动榴弹发射器；最大射程约 1,750 m、有效约 600 m（公开资料）"
+        ]
+      ],
+      "targets": "人员群、轻型车辆、堑壕；空爆弹对掩体后目标",
+      "goal": "班/排火力支援",
+      "conf": "reported",
+      "src": "英文维基 PLAGF 装备表；China Defense Blog",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "arms-qlz87"
+    },
+    {
+      "id": "pla-qlz04",
+      "side": "PLA",
+      "name": "QLZ-04 / QLZ-201 连用自动榴弹发射器（35 mm）",
+      "cat": "机枪与榴弹",
+      "level": "连",
+      "origin": "中国",
+      "specs": [
+        [
+          "口径",
+          "35×32 mm"
+        ],
+        [
+          "供弹",
+          "50 发弹箱"
+        ],
+        [
+          "QLZ-201",
+          "QLZ-04 的后继型，乘组操作"
+        ]
+      ],
+      "targets": "人员群、轻型装甲、阵地",
+      "goal": "营火力连、车载",
+      "conf": "reported",
+      "src": "英文维基 PLAGF 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force"
+    },
+    {
+      "id": "pla-pf89",
+      "side": "PLA",
+      "name": "PF-89 / PF-97 / PF-11 一次性火箭筒；PF-08 破障型",
+      "cat": "反装甲",
+      "level": "单兵",
+      "origin": "中国",
+      "specs": [
+        [
+          "PF-89",
+          "80 mm 一次性；破甲约 500–600 mm 级（公开估计）"
+        ],
+        [
+          "PF-97",
+          "93 mm 反人员/反装甲，约 3.7 kg（含战斗部，外界称 8.15 磅）"
+        ],
+        [
+          "PF-11",
+          "PF-97 的后继，战斗部包括 DZP151 破甲、DZS151 杀爆、DZG141 破障多用途、烟幕、温压、燃烧等"
+        ],
+        [
+          "PF-08",
+          "约 7.6 kg（16.7 磅），破障弹，用于工事"
+        ]
+      ],
+      "targets": "轻型装甲、工事与掩体、人员（温压）",
+      "goal": "按任务临时分发到步兵班；PF-08 在火力排",
+      "conf": "reported",
+      "src": "China Defense Blog 2017；英文维基",
+      "url": "http://china-defense.blogspot.com/2017/11/cool-pictures-of-plas-infantry-support.html"
+    },
+    {
+      "id": "pla-pf98",
+      "side": "PLA",
+      "name": "PF-98 / PF-98A 120 mm 可复用火箭筒",
+      "cat": "反装甲",
+      "level": "班",
+      "origin": "中国",
+      "specs": [
+        [
+          "口径/重量",
+          "120 mm；发射器约 10 kg 级（外界称 22 磅）；2 人组"
+        ],
+        [
+          "射程",
+          "有效约 800 m"
+        ],
+        [
+          "穿甲",
+          "破甲弹对硬化钢约 800 mm（外界）"
+        ],
+        [
+          "火控型",
+          "连级配激光测距 + 弹道计算机的火控型"
+        ],
+        [
+          "编配",
+          "外界观察 2025-03：步兵班内设 2 人 PF-98A 组（射手 + 弹药手）"
+        ]
+      ],
+      "targets": "装甲车辆、碉堡与工事、建筑物",
+      "goal": "班级反装甲/反工事，替代 PF-78 无后坐炮",
+      "conf": "reported",
+      "src": "Ronin's Grips；China Defense Blog；英文维基",
+      "url": "https://blog.roninsgrips.com/chinas-pla-modernizes-the-shift-to-type-20-small-arms/",
+      "img": "arms-pf97"
+    },
+    {
+      "id": "pla-hj12",
+      "side": "PLA",
+      "name": "红箭-12（HJ-12）便携反坦克导弹",
+      "cat": "反装甲",
+      "level": "排",
+      "origin": "中国",
+      "specs": [
+        [
+          "制导",
+          "红外成像，发射后不管；可发射前/后锁定"
+        ],
+        [
+          "射程",
+          "外界称约 4,000 m"
+        ],
+        [
+          "战斗部",
+          "串联聚能，顶攻能力（类似标枪）"
+        ],
+        [
+          "编配",
+          "合成营火力排/反装甲分队"
+        ]
+      ],
+      "targets": "主战坦克、装甲车辆、低速直升机",
+      "goal": "营/连火力排配属，随新型合成营扩大",
+      "conf": "unverified",
+      "src": "英文维基；Ronin's Grips",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "arms-hj12"
+    },
+    {
+      "id": "pla-hj8",
+      "side": "PLA",
+      "name": "红箭-8（HJ-8 / HJ-8E）反坦克导弹",
+      "cat": "反装甲",
+      "level": "营",
+      "origin": "中国",
+      "specs": [
+        [
+          "口径",
+          "120 mm"
+        ],
+        [
+          "制导",
+          "有线半自动指令（SACLOS）"
+        ],
+        [
+          "射程",
+          "HJ-8E 约 4,000 m 级（外界）"
+        ],
+        [
+          "编配",
+          "营火力连反装甲排：3 个反装甲班（每班 5 人 + 猛士车），排共约 20 人"
+        ],
+        [
+          "载具",
+          "AFT-8 导弹发射车等"
+        ]
+      ],
+      "targets": "装甲车辆、工事",
+      "goal": "营属反装甲；HJ-11/HJ-16 为新一代",
+      "conf": "reported",
+      "src": "The PLA Brief；英文维基",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms"
+    },
+    {
+      "id": "pla-manpads",
+      "side": "PLA",
+      "name": "QW-2 / QW-3 / QW-4 / FN-6 / HN-6 便携防空导弹",
+      "cat": "便携防空",
+      "level": "班",
+      "origin": "中国",
+      "specs": [
+        [
+          "口径",
+          "72 mm 系列"
+        ],
+        [
+          "QW-2 / FN-6",
+          "双波段红外制导；FN-6 射程约 0.5–6 km、升限约 3.5 km（出口资料）"
+        ],
+        [
+          "QW-3",
+          "半主动激光制导"
+        ],
+        [
+          "QW-4",
+          "成像红外制导"
+        ],
+        [
+          "HN-6B",
+          "准成像红外"
+        ]
+      ],
+      "targets": "低空固定翼、武装直升机、无人机",
+      "goal": "营/旅防空班、防空排配属；亦装于 PGZ-95/09 伴随防空车",
+      "conf": "reported",
+      "src": "英文维基 PLAGF 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "arms-fn6"
+    },
+    {
+      "id": "pla-qn202",
+      "side": "PLA",
+      "name": "QN-202 微型导弹（40 mm）",
+      "cat": "便携防空",
+      "level": "班",
+      "origin": "中国",
+      "specs": [
+        [
+          "口径",
+          "40 mm"
+        ],
+        [
+          "设计用途",
+          "对付无人机、直升机、轻型车辆与工事"
+        ],
+        [
+          "性能数据",
+          "公开资料很少，射程等待核实"
+        ]
+      ],
+      "targets": "小型无人机、直升机、轻型车辆",
+      "goal": "班级低成本反无人机与多用途火力（外界解读）",
+      "conf": "unverified",
+      "src": "英文维基 PLAGF 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force"
+    },
+    {
+      "id": "pla-uavsquad",
+      "side": "PLA",
+      "name": "合成营侦察排无人机班（小型旋翼 / 固定翼）",
+      "cat": "无人机与巡飞弹",
+      "level": "班",
+      "origin": "中国",
+      "specs": [
+        [
+          "编配",
+          "侦察排约 30 人：3 个侦察班 + 1 个无人机班"
+        ],
+        [
+          "操作",
+          "通常 2 人：1 人操作无人机、1 人操作地面导控站"
+        ],
+        [
+          "任务",
+          "侦察、监视、火力引导"
+        ]
+      ],
+      "targets": "校射、观察、战场态势；火力引导",
+      "goal": "轻型合成营均设；在旅属炮兵、侦察营另有更多无人机",
+      "conf": "reported",
+      "src": "The PLA Brief 2026-10",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms"
+    },
+    {
+      "id": "pla-ch901",
+      "side": "PLA",
+      "name": "CH-901 管式发射巡飞弹",
+      "cat": "无人机与巡飞弹",
+      "level": "排",
+      "origin": "中国（航天彩虹）",
+      "specs": [
+        [
+          "重量",
+          "约 9 kg"
+        ],
+        [
+          "航程/续航",
+          "约 15 km / 约 2 小时"
+        ],
+        [
+          "战斗部",
+          "约 1 kg 级"
+        ]
+      ],
+      "targets": "人员、轻型车辆、小目标",
+      "goal": "排连级近程打击，军方采用情况有限（待核实）",
+      "conf": "unverified",
+      "src": "公开资料综述"
+    },
+    {
+      "id": "pla-robotdog",
+      "side": "PLA",
+      "name": "班级四足机器人（试验）",
+      "cat": "无人机与巡飞弹",
+      "level": "班",
+      "origin": "中国",
+      "specs": [
+        [
+          "2024-05",
+          "中柬「金龙-2024」联合演习展示背载步枪的机器狗（官方画面）"
+        ],
+        [
+          "2025-03",
+          "外界观察到 76 集团军试验在 9 人班内加入 3 台四足机器人（待核实）"
+        ],
+        [
+          "任务",
+          "侦察、驮运、前出探路"
+        ]
+      ],
+      "targets": "近距离侦察与随队驮运；火力配置属试验",
+      "goal": "试验阶段，未形成规模列装",
+      "conf": "unverified",
+      "src": "China Defense Blog 2025；官方演习画面",
+      "url": "http://china-defense.blogspot.com/2025/07/pla-infantry-squad-toe-update-july-2025.html"
+    },
+    {
+      "id": "pla-mortar60",
+      "side": "PLA",
+      "name": "PP-89 / PBP-201 60 mm 迫击炮",
+      "cat": "迫击炮",
+      "level": "排",
+      "origin": "中国",
+      "specs": [
+        [
+          "PP-89",
+          "60 mm 轻型，步兵排/连使用，替代 63 式"
+        ],
+        [
+          "PBP-201",
+          "改进扳机、激光测距、综合火控与反射瞄准镜（火力排）"
+        ],
+        [
+          "编配",
+          "轻型合成营摩步连火力排设 60 mm 迫击炮班（5 人）"
+        ]
+      ],
+      "targets": "人员、轻装甲、堑壕",
+      "goal": "排/连级火力支援",
+      "conf": "reported",
+      "src": "英文维基；The PLA Brief",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "arms-mortar"
+    },
+    {
+      "id": "pla-mortar82",
+      "side": "PLA",
+      "name": "PP-87 / PCP-001 82 mm 迫击炮",
+      "cat": "迫击炮",
+      "level": "营",
+      "origin": "中国",
+      "specs": [
+        [
+          "PP-87",
+          "82 mm；约 2,880 门（英文维基）"
+        ],
+        [
+          "PCP-001",
+          "82 mm 速射迫击炮；营火力连设迫击炮排：排部 4 人 + 4 个炮班（每班 4 人），4 门，约 20 人，配猛士车"
+        ]
+      ],
+      "targets": "人员、轻型车辆、阵地",
+      "goal": "营火力连基本迫击炮",
+      "conf": "reported",
+      "src": "英文维基；The PLA Brief",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms"
+    },
+    {
+      "id": "pla-pll05",
+      "side": "PLA",
+      "name": "PLL-05 120 mm 自行迫榴炮",
+      "cat": "迫击炮",
+      "level": "营",
+      "origin": "中国",
+      "specs": [
+        [
+          "口径",
+          "120 mm 迫榴炮"
+        ],
+        [
+          "射程",
+          "约 8–9 km 级（普通弹，公开资料）"
+        ],
+        [
+          "编配",
+          "营火力连 120 mm 迫榴炮排：排部 8 人 + 6 个炮班（每班 5 人），6 部载车，约 38 人"
+        ]
+      ],
+      "targets": "人员、轻型车辆、阵地；可直瞄",
+      "goal": "营属间瞄火力",
+      "conf": "reported",
+      "src": "The PLA Brief",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms"
+    },
+    {
+      "id": "pla-mengshi",
+      "side": "PLA",
+      "name": "猛士（Mengshi）轻型突击车",
+      "cat": "装甲与战车",
+      "level": "排",
+      "origin": "中国（东风）",
+      "specs": [
+        [
+          "载员",
+          "约 10 人/辆（外界）"
+        ],
+        [
+          "编配",
+          "轻型合成营摩步排配 3 辆；机枪/反装甲/迫击炮分队以猛士为载具"
+        ],
+        [
+          "武装",
+          "12.7 mm 机枪、HJ-8/12、迫击炮载具等多种型"
+        ]
+      ],
+      "targets": "战场机动、直升机机降、轻装甲",
+      "goal": "轻型合成旅主力载具",
+      "conf": "reported",
+      "src": "The PLA Brief；英文维基",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms",
+      "img": "arms-mengshi"
+    },
+    {
+      "id": "pla-ifv",
+      "side": "PLA",
+      "name": "ZBD-04A / ZBL-08 / ZBD-05 / ZTL-11 步战车与突击炮",
+      "cat": "装甲与战车",
+      "level": "连",
+      "origin": "中国",
+      "specs": [
+        [
+          "ZBD-04A",
+          "履带步战车：100 mm 低压炮 + 30 mm 机炮 + 7.62 mm 并列机枪（车载 HQ-73C 反坦克导弹）；步兵班 9 人，下车 7 人"
+        ],
+        [
+          "ZBL-08",
+          "8×8 轮式步战车，30 mm 机炮"
+        ],
+        [
+          "ZBD-05",
+          "两栖步战车（海军陆战队、两栖合成旅）"
+        ],
+        [
+          "ZTL-11",
+          "8×8 突击炮，105 mm 炮；轻型合成营「突击炮连」"
+        ]
+      ],
+      "targets": "装甲车辆、工事、步兵（含载运）",
+      "goal": "重/中/轻型合成营的主战车辆",
+      "conf": "reported",
+      "src": "英文维基 PLAGF；China Defense Blog 2025",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "arms-zbd04a"
+    },
+    {
+      "id": "pla-tanks",
+      "side": "PLA",
+      "name": "ZTZ-99A 主战坦克 / ZTQ-15 轻型坦克",
+      "cat": "装甲与战车",
+      "level": "营",
+      "origin": "中国",
+      "specs": [
+        [
+          "ZTZ-99A",
+          "125 mm 滑膛炮；约 54 t 级；重型合成营每坦克连 14 辆"
+        ],
+        [
+          "ZTQ-15",
+          "105 mm 炮；约 33 t，轻型/山地合成旅"
+        ]
+      ],
+      "targets": "装甲目标、工事、火力点",
+      "goal": "重型合成旅：2 个坦克连 + 2 个机步连（每连 14 辆）",
+      "conf": "reported",
+      "src": "英文维基；Wikipedia PLAGF",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "pla7-t99a"
+    },
+    {
+      "id": "pla-plz05",
+      "side": "PLA",
+      "name": "PLZ-05 / PCL-181 155 mm 榴弹炮",
+      "cat": "火炮与火箭炮",
+      "level": "旅及以上",
+      "origin": "中国",
+      "specs": [
+        [
+          "PLZ-05",
+          "155 mm/52 倍径自行榴弹炮；射程约 39 km 级（普通弹），增程弹更远"
+        ],
+        [
+          "PCL-181",
+          "车载 155 mm/52 倍径，6×6 卡车平台，射程约 40 km 级"
+        ],
+        [
+          "PLZ-07 / PLL-09",
+          "122 mm 自行炮 / 轮式榴弹炮，合成旅炮兵营"
+        ]
+      ],
+      "targets": "杀伤人员、压制炮兵与阵地、登陆滩头纵深",
+      "goal": "集团军炮兵旅与合成旅炮兵营",
+      "conf": "reported",
+      "src": "英文维基 PLAGF",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "arms-plz05"
+    },
+    {
+      "id": "pla-mrl",
+      "side": "PLA",
+      "name": "PHL-03 / PHL-16 / PCL-191 远程火箭炮",
+      "cat": "火炮与火箭炮",
+      "level": "旅及以上",
+      "origin": "中国",
+      "specs": [
+        [
+          "PHL-03",
+          "300 mm 12 管，射程约 70–150 km 级（外界估计）"
+        ],
+        [
+          "PHL-16",
+          "370 mm 多管，射程约 150–200 km 级（外界估计）"
+        ],
+        [
+          "PCL-191",
+          "远程箱式火箭炮，2025-04 陆军首次东海实弹（见「解放军东部战区 · 武器与部署」）"
+        ]
+      ],
+      "targets": "区域目标、远程火力打击",
+      "goal": "集团军远程火箭旅；各型射程来源差异大",
+      "conf": "unverified",
+      "src": "英文维基 PLAGF；本站 plaWeapons",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "pla-phl03"
+    },
+    {
+      "id": "pla-pgz",
+      "side": "PLA",
+      "name": "PGZ-09 / PGZ-95 弹炮结合防空系统；HQ-17A / HQ-16",
+      "cat": "防空与陆航",
+      "level": "营",
+      "origin": "中国",
+      "specs": [
+        [
+          "PGZ-09",
+          "2×35 mm 炮 + 可选 4 枚 FN-6 导弹"
+        ],
+        [
+          "PGZ-95",
+          "4×25 mm 炮 + 4 枚 QW-2 / FN-6 导弹"
+        ],
+        [
+          "HQ-17A",
+          "近程防空导弹（射程十余公里级）"
+        ],
+        [
+          "HQ-16",
+          "中程防空导弹（约 40 km 级，B 型更远）"
+        ]
+      ],
+      "targets": "低空固定翼、直升机、无人机、巡航导弹",
+      "goal": "合成旅防空营与集团军防空旅",
+      "conf": "reported",
+      "src": "英文维基 PLAGF",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "img": "arms-pgz09"
+    },
+    {
+      "id": "pla-heli",
+      "side": "PLA",
+      "name": "陆航：武直-10 / 直-20",
+      "cat": "防空与陆航",
+      "level": "旅及以上",
+      "origin": "中国",
+      "specs": [
+        [
+          "武直-10",
+          "30 mm 机炮、HJ-10 等反坦克导弹、空空导弹（反装甲、对地）"
+        ],
+        [
+          "直-20",
+          "10 吨级通用直升机，空中突击、机降"
+        ]
+      ],
+      "targets": "装甲目标、空中机动与机降",
+      "goal": "集团军陆航旅，为轻型合成营提供空中机动",
+      "conf": "reported",
+      "src": "公开资料综述",
+      "img": "pla-z10"
+    }
+  ],
+  "tw": [
+    {
+      "id": "tw-helmet",
+      "side": "TW",
+      "name": "EMBH105 战斗头盔 / PASGT 式头盔",
+      "cat": "防护与装具",
+      "level": "单兵",
+      "origin": "台湾地区（参照美式 PASGT 系统）",
+      "specs": [
+        [
+          "现役标配",
+          "EMBH105 战斗头盔；台制 PASGT 式仍在使用"
+        ],
+        [
+          "车组",
+          "CVCH 车组人员头盔（坦克/装甲车乘员）"
+        ],
+        [
+          "训练与仪仗",
+          "M1 钢盔用于训练、后备与仪仗"
+        ],
+        [
+          "防护等级",
+          "台方未统一公布数值（待核实）"
+        ]
+      ],
+      "targets": "枪弹破片、近爆弹片；非抵御步枪弹直射",
+      "goal": "陆军标准配发；后备部队多用旧型",
+      "note": "头盔外观与美式相近，台方近年推动换装并加装夜视镜座。",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "arms-tw-soldier"
+    },
+    {
+      "id": "tw-vest",
+      "side": "TW",
+      "name": "CV105 II 插板背心 / MBAV 式 / 炮兵防弹衣",
+      "cat": "防护与装具",
+      "level": "单兵",
+      "origin": "台湾地区",
+      "specs": [
+        [
+          "现役",
+          "CV105 II 插板载具（取代 MBAV/IOTV 式）"
+        ],
+        [
+          "旧型",
+          "MBAV/IOTV 式；Flak vest 供炮兵、后备使用"
+        ],
+        [
+          "迷彩",
+          "DCCU 数位迷彩（2013 起）；空降与特战为 MultiCam"
+        ],
+        [
+          "夜视与光学",
+          "TS113 夜视器；TS112 4× 近战镜与红点镜"
+        ]
+      ],
+      "targets": "手枪弹、破片；插板用于抵御步枪弹（台方未公布统一等级）",
+      "goal": "新型背心逐步换装，后备旅换装较慢",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-t91",
+      "side": "TW",
+      "name": "T91 步枪（5.56×45 mm）",
+      "cat": "枪械",
+      "level": "单兵",
+      "origin": "台湾地区（T86 衍生）",
+      "specs": [
+        [
+          "口径",
+          "5.56×45 mm 北约弹"
+        ],
+        [
+          "全重",
+          "约 3.4 kg 级（空枪，各来源略异）"
+        ],
+        [
+          "射速",
+          "约 650–850 发/分"
+        ],
+        [
+          "有效射程",
+          "约 400–500 m 级"
+        ],
+        [
+          "附件",
+          "T85 40 mm 枪挂榴弹发射器；T91 CQC 短枪管型"
+        ]
+      ],
+      "targets": "无防护或轻防护人员、轻型车辆",
+      "goal": "现役制式步枪，正由 T112 逐步替代",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "tw-t112"
+    },
+    {
+      "id": "tw-t112",
+      "side": "TW",
+      "name": "T112 步枪（5.56×45 mm）",
+      "cat": "枪械",
+      "level": "单兵",
+      "origin": "台湾地区",
+      "specs": [
+        [
+          "口径",
+          "5.56×45 mm 北约弹"
+        ],
+        [
+          "首批",
+          "2025 年陆军首批 25,000 支"
+        ],
+        [
+          "规划总量",
+          "英文维基估算 86,114 支（外界估计，待核实）"
+        ],
+        [
+          "配套",
+          "TS112 光学瞄具、TS113 夜视器"
+        ]
+      ],
+      "targets": "同 T91：人员与轻型车辆",
+      "goal": "2025 年起列装，替换 T91 / T65K2；规划总量见上",
+      "note": "另有 T112 重型狙击步枪（12.7×99 mm），配属特战部队；与步枪同名不同型。",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表；Defense News 2024-04",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "tw-t112"
+    },
+    {
+      "id": "tw-t65",
+      "side": "TW",
+      "name": "T65K2 步枪（AR-18 衍生）",
+      "cat": "枪械",
+      "level": "单兵",
+      "origin": "台湾地区 / 美国",
+      "specs": [
+        [
+          "口径",
+          "5.56×45 mm"
+        ],
+        [
+          "在役数量",
+          "联合报 2025-09 引陆军数据：65,057 支仍在服役（以英文维基转述为准）"
+        ],
+        [
+          "使用者",
+          "后备、海空军基地防卫、部分支援部队"
+        ]
+      ],
+      "targets": "人员目标",
+      "goal": "随 T112 换装逐步退出一线",
+      "note": "后备旅教召仍可见 T65K1 / T65K2，后备部队枪械代差是台方审计与媒体常提的短板。",
+      "conf": "reported",
+      "src": "英文维基（联合报 2025-09）",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-marksman",
+      "side": "TW",
+      "name": "T93 / T108 狙击步枪、M24 SWS、Mk 14 EBR",
+      "cat": "枪械",
+      "level": "班",
+      "origin": "台湾地区 / 美国",
+      "specs": [
+        [
+          "口径",
+          "7.62×51 mm"
+        ],
+        [
+          "T93",
+          "与美制 M24 SWS 关系密切"
+        ],
+        [
+          "指定射手",
+          "Mk 14 Mod 0 EBR；LWRC R.E.P.R. MKII"
+        ],
+        [
+          "有效射程",
+          "栓动狙击步枪约 800 m 级（同类型参考值）"
+        ]
+      ],
+      "targets": "单个人员、指挥与观察人员",
+      "goal": "配属步兵连/营狙击与特战单位；总量未公布",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-amr",
+      "side": "TW",
+      "name": "M107A1 / M82A1 / T112 重型狙击步枪（12.7×99 mm）",
+      "cat": "枪械",
+      "level": "排",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "口径",
+          "12.7×99 mm（.50 BMG）"
+        ],
+        [
+          "用途",
+          "反器材、远距精确打击"
+        ],
+        [
+          "有效射程",
+          "约 1,500 m 级（同类型参考值）"
+        ]
+      ],
+      "targets": "轻型车辆、雷达/通信器材、无防护装备",
+      "goal": "特战与陆军特种部队；数量未公布",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-t75k3",
+      "side": "TW",
+      "name": "T75K3 手枪（9×19 mm）",
+      "cat": "枪械",
+      "level": "单兵",
+      "origin": "台湾地区（贝瑞塔 92 衍生）",
+      "specs": [
+        [
+          "口径",
+          "9×19 mm"
+        ],
+        [
+          "服役",
+          "2019 年起为步兵制式手枪（来源待核实）"
+        ],
+        [
+          "特战",
+          "格洛克 17/19/26、SIG MPX、MP5、P90 等"
+        ]
+      ],
+      "targets": "近距离人员",
+      "goal": "军官、车组与后勤人员自卫武器",
+      "conf": "unverified",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-t75",
+      "side": "TW",
+      "name": "T75 轻机枪 / M249 班用自动武器（5.56 mm）",
+      "cat": "机枪与榴弹",
+      "level": "班",
+      "origin": "比利时 / 台湾地区",
+      "specs": [
+        [
+          "口径",
+          "5.56×45 mm"
+        ],
+        [
+          "T75",
+          "结合 FN Minimi 与 T74 的设计；宪兵、陆战队、空军使用"
+        ],
+        [
+          "M249",
+          "美军同型班用自动武器，也有装备"
+        ],
+        [
+          "射速",
+          "约 700–1,000 发/分（Minimi 类，同类型参考）"
+        ]
+      ],
+      "targets": "步兵火力压制",
+      "goal": "班级压制火力；换装进度未公布",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "arms-m249"
+    },
+    {
+      "id": "tw-t74",
+      "side": "TW",
+      "name": "T74 通用机枪 / M240（7.62×51 mm）",
+      "cat": "机枪与榴弹",
+      "level": "排",
+      "origin": "比利时 / 台湾地区",
+      "specs": [
+        [
+          "口径",
+          "7.62×51 mm"
+        ],
+        [
+          "原型",
+          "FN MAG 衍生（T74）；M240 同级"
+        ],
+        [
+          "有效射程",
+          "约 800–1,100 m 级（同类型参考值）"
+        ],
+        [
+          "配载",
+          "步兵与装甲车辆同轴/车载"
+        ]
+      ],
+      "targets": "人员群、轻型车辆、掩体射孔",
+      "goal": "排属火力；车载同轴机枪",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "arms-tw-t75"
+    },
+    {
+      "id": "tw-t90",
+      "side": "TW",
+      "name": "T90 重机枪 / M2HB（12.7×99 mm）",
+      "cat": "机枪与榴弹",
+      "level": "连",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "口径",
+          "12.7×99 mm"
+        ],
+        [
+          "射速",
+          "约 450–600 发/分（M2HB 同类型参考）"
+        ],
+        [
+          "有效射程",
+          "约 1,800 m 级（点目标 约 1,500 m）"
+        ],
+        [
+          "配载",
+          "车载、固定阵地、舰载；M109A7 案随附 M2A1"
+        ]
+      ],
+      "targets": "轻型装甲、车辆、低空慢速目标",
+      "goal": "连/营火力与车载武器",
+      "conf": "reported",
+      "src": "英文维基；TSM（2025-12 案随附 M2A1）",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "arms-m2"
+    },
+    {
+      "id": "tw-agl",
+      "side": "TW",
+      "name": "T85 枪挂榴弹发射器 / Mk 19 / T91 自动榴弹发射器（40 mm）",
+      "cat": "机枪与榴弹",
+      "level": "排",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "T85",
+          "40×46 mm，M203 衍生，挂于 T65/T91 枪下"
+        ],
+        [
+          "Mk 19 Mod 3",
+          "40×53 mm 自动榴弹发射器，全重约 35 kg，射速约 325–375 发/分"
+        ],
+        [
+          "Mk 19 射程",
+          "最大约 2,200 m，有效约 1,500 m（点目标）"
+        ],
+        [
+          "其他",
+          "M79、MGL Mk-1 转轮榴弹发射器"
+        ]
+      ],
+      "targets": "人员群、轻型车辆、堑壕与掩体",
+      "goal": "排/连级火力；车载与固定阵地",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "arms-mk19"
+    },
+    {
+      "id": "tw-kestrel",
+      "side": "TW",
+      "name": "红隼（Kestrel）火箭筒",
+      "cat": "反装甲",
+      "level": "单兵",
+      "origin": "台湾地区（中科院）",
+      "specs": [
+        [
+          "口径/全重",
+          "67 mm；约 5 kg；全长约 110 cm"
+        ],
+        [
+          "有效射程",
+          "破甲弹 400 m；碎甲（HESH）弹 150 m"
+        ],
+        [
+          "穿甲",
+          "破甲弹约 35 cm 装甲；碎甲弹对钢筋混凝土约 20–60 cm"
+        ],
+        [
+          "第二代",
+          "2026-05 公布：CNA 称 96 mm、7.4 kg、500 m、穿 67 cm 均质钢；《风传媒》称 67 mm、5.1 kg 且有效射程 220 m。来源冲突，待核实"
+        ]
+      ],
+      "targets": "装甲车辆（破甲弹）、墙体与工事（碎甲弹）",
+      "goal": "2022 年订 5,000 具，2023 年再订 5,962 具；2025-08 台媒称新增采购预算约 12 亿新台币、数量加倍",
+      "note": "红隼为一次性单兵武器，射程短，主要意义是把反装甲能力下放到最低一级。",
+      "conf": "reported",
+      "src": "Wikiwand Kestrel；CNA 2026-05-19；风传媒 2026-05",
+      "url": "https://www.wikiwand.com/en/articles/Kestrel_(rocket_launcher)"
+    },
+    {
+      "id": "tw-m72",
+      "side": "TW",
+      "name": "M72 LAW（台制 66 式）/ M136 AT4 / APILAS",
+      "cat": "反装甲",
+      "level": "单兵",
+      "origin": "美国 / 瑞典 / 法国 / 台湾地区",
+      "specs": [
+        [
+          "M72 / 66 式",
+          "66 mm 一次性；有效射程约 200 m 级；英文维基称在役 30,000+（来源待核实）"
+        ],
+        [
+          "M136 AT4",
+          "84 mm 一次性；约 6.7 kg；有效射程约 300 m；穿甲约 400 mm 级"
+        ],
+        [
+          "APILAS",
+          "112 mm 法制；1998 年前交付逾千具，多部署外岛；穿甲 700 mm 级（同类型参考）"
+        ]
+      ],
+      "targets": "轻型装甲车辆、两栖车辆、工事",
+      "goal": "步兵班/排；外岛守备部队",
+      "note": "这批旧型火箭筒对现代主战坦克正面装甲威力有限，主要面对两栖和轻型车辆。",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "arms-m72"
+    },
+    {
+      "id": "tw-javelin",
+      "side": "TW",
+      "name": "FGM-148F 标枪反坦克导弹",
+      "cat": "反装甲",
+      "level": "排",
+      "origin": "美国",
+      "specs": [
+        [
+          "全系统重",
+          "约 22 kg 级（指挥发射单元 CLU + 导弹）；2025 案含 70 具轻量化 LwCLU"
+        ],
+        [
+          "制导",
+          "红外成像，发射后不管；直射或顶攻两种模式"
+        ],
+        [
+          "射程",
+          "约 2,500 m（F 型资料称可更远）"
+        ],
+        [
+          "战斗部",
+          "串联聚能；穿甲 750 mm 以上均质钢当量（公开估计）"
+        ],
+        [
+          "历次采购",
+          "2019 年案约 400 枚，2024-07 交付；2025-12 DSCA：1,050 枚 FGM-148F + 10 枚验收弹 + 70 具 LwCLU，约 3.75 亿美元"
+        ]
+      ],
+      "targets": "主战坦克、步战车、掩体与低速直升机（顶攻模式）",
+      "goal": "2025-12 案列入台方「韧性与不对称战力特别预算」；资金受立法机构 2026-05 版本约束",
+      "conf": "confirmed",
+      "src": "DSCA 通知；台方防务部门新闻稿；TSM",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/",
+      "img": "javelin"
+    },
+    {
+      "id": "tw-tow",
+      "side": "TW",
+      "name": "BGM-71F TOW-2B 反坦克导弹",
+      "cat": "反装甲",
+      "level": "营",
+      "origin": "美国",
+      "specs": [
+        [
+          "制导",
+          "光学跟踪、有线/无线数据链（RF 型）、飞越顶攻"
+        ],
+        [
+          "最大射程",
+          "约 3,750 m"
+        ],
+        [
+          "载具",
+          "悍马、CM-25（M113 底盘）、AH-1W / OH-58D（空射型）"
+        ],
+        [
+          "历次采购",
+          "2015 与 2019 案共 1,700 枚，2024-12 交付完毕"
+        ],
+        [
+          "2025-12 案",
+          "1,545 枚 TOW-2B + 14–16 枚验收弹 + 24 套改进型目标获取系统（ITAS），约 3.53 亿美元"
+        ]
+      ],
+      "targets": "主战坦克、装甲车辆（车载中远程）",
+      "goal": "营/旅属反装甲；该案同属台方特别预算项目",
+      "conf": "confirmed",
+      "src": "DSCA 通知；TSM；台方防务部门新闻稿",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/",
+      "img": "arms-tow"
+    },
+    {
+      "id": "tw-stinger",
+      "side": "TW",
+      "name": "FIM-92 毒刺（Stinger）便携防空导弹",
+      "cat": "便携防空",
+      "level": "班",
+      "origin": "美国",
+      "specs": [
+        [
+          "制导",
+          "红外/紫外双波段被动寻的，发射后不管"
+        ],
+        [
+          "射程/升限",
+          "Block I 约 4.8 km / 约 3.8 km"
+        ],
+        [
+          "系统重量",
+          "约 15 kg 级（导弹约 10 kg）"
+        ],
+        [
+          "台湾在役",
+          "英文维基汇总 1,800+ 枚（含美方援助旧型）；2018 年 250 枚、2019 年 254 枚 Block I-92 订单"
+        ],
+        [
+          "配套",
+          "M1097 复仇者（Avenger）74 套；双联装 Stinger DMS 116 套"
+        ]
+      ],
+      "targets": "低空固定翼、直升机、无人机（有限能力）",
+      "goal": "中国国防部 2024-02-29 答记者问提及：台方编列 133.7 亿新台币跨年度预算，向美采购 500 枚毒刺导弹",
+      "note": "面对大批量廉价无人机，单价高的便携导弹存在「成本交换比」问题（外界评论）。",
+      "conf": "reported",
+      "src": "英文维基；国防部记者会 2024-02-29",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "stinger"
+    },
+    {
+      "id": "tw-sb300",
+      "side": "TW",
+      "name": "Switchblade 300（弹簧刀 300）巡飞弹",
+      "cat": "无人机与巡飞弹",
+      "level": "班",
+      "origin": "美国（AeroVironment）",
+      "specs": [
+        [
+          "重量",
+          "约 1.7–2.5 kg（来源不一），背包携行，管式发射"
+        ],
+        [
+          "射程/续航",
+          "10–30 km（Block 20 可达约 30 km）/ 15–20 分钟"
+        ],
+        [
+          "战斗部",
+          "相当于 40 mm 榴弹；反人员与反装甲两种"
+        ],
+        [
+          "采购",
+          "DSCA 2024-06：720 枚（含 35 枚验收弹）+ 101 套火控，约 6,020 万美元；陆军称 685 套"
+        ]
+      ],
+      "targets": "人员、轻型车辆、小艇与登陆工具（反装甲型可用于薄装甲）",
+      "goal": "营、连级机动打击；2024–2026 分批交付",
+      "conf": "confirmed",
+      "src": "DSCA；Defense News 2024-06-20；Taiwan News 2024-09",
+      "url": "https://www.defensenews.com/battlefield-tech/2024/06/20/us-approves-loitering-munitions-sale-for-taiwans-porcupine-strategy/",
+      "img": "arms-switchblade"
+    },
+    {
+      "id": "tw-altius600",
+      "side": "TW",
+      "name": "ALTIUS-600M-V 巡飞弹",
+      "cat": "无人机与巡飞弹",
+      "level": "旅及以上",
+      "origin": "美国（Anduril）",
+      "specs": [
+        [
+          "尺寸/重量",
+          "翼展约 2.5 m；约 9–12 kg（视载荷），基础型最大约 27 磅级"
+        ],
+        [
+          "战斗部",
+          "约 3 kg，可换导引头与战斗部"
+        ],
+        [
+          "航程/续航",
+          "约 440 km / 4 小时以上"
+        ],
+        [
+          "发射",
+          "气动发射系统（PILS）+ 拖车，可车载、舰载、空射"
+        ],
+        [
+          "采购",
+          "291 套，约 3 亿美元（DSCA 2024-06）；2025-08 首批交付"
+        ]
+      ],
+      "targets": "水面小型舰艇、两栖装备、雷达与通信节点（外界研判）",
+      "goal": "291 套，2024–2026 分批交付；2025-12 DSCA 另案批准 ALTIUS-700M / ALTIUS-600（约 11 亿美元，数量未公布）",
+      "note": "ALTIUS-700M 打击距离外界称约 160 km、带红外导引头与一体战斗部。",
+      "conf": "confirmed",
+      "src": "DSCA；Janes 2025-08；Defense Express",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/taiwan-acquires-first-batch-of-altius-600m-loitering-munitions",
+      "img": "altius"
+    },
+    {
+      "id": "tw-cots",
+      "side": "TW",
+      "name": "军规商用无人机五型（A–E）· 约 48,750 架",
+      "cat": "无人机与巡飞弹",
+      "level": "班",
+      "origin": "台湾地区（国造，禁用陆资零件）",
+      "specs": [
+        [
+          "A 型 多旋翼/FPV",
+          "控制距离约 6 km；34,000 架（2026 年 7,500 + 2027 年 26,500）；排/班级近程侦察与攻击"
+        ],
+        [
+          "B 型",
+          "约 25 km 通信距离；约 4,300 架（深侦）"
+        ],
+        [
+          "C 型 固定翼",
+          "约 90 km、2 小时；约 3,950 架"
+        ],
+        [
+          "D 型",
+          "约 30 km、满载 30 分钟；约 5,800 架"
+        ],
+        [
+          "E 型 垂直起降固定翼",
+          "约 100 km、2.5 小时、时速约 80 km；约 700 架（海岸侦察）"
+        ],
+        [
+          "另一种分法（Taiwan News）",
+          "FPV 34,000 + 轰炸型 4,140 + 中程巡飞 4,040 + 小型巡飞 5,860 + 海岸侦察 710"
+        ]
+      ],
+      "targets": "侦察校射、近程人员与车辆、登陆工具",
+      "goal": "2026–2027 年采购约 48,750 架，约 500 亿新台币；2026-05 立法机构通过的特别条例版本删除了国造无人机相关经费，落实存在不确定性",
+      "note": "两种分类口径的总数一致（48,750），子类数量不同；以 Armaments Bureau 最终招标文件为准。",
+      "conf": "reported",
+      "src": "Taiwan News 2025-11-24/27；Visioner（X）转述招标",
+      "url": "https://www.taiwannews.com.tw/news/6250984",
+      "img": "tw-drone"
+    },
+    {
+      "id": "tw-mortar60",
+      "side": "TW",
+      "name": "60 mm（T75/M224 级）与 81 mm（M29/T75）迫击炮",
+      "cat": "迫击炮",
+      "level": "连",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "60 mm",
+          "T75（M224 衍生）；M224 最大射程约 3.5 km、约 21 kg（同类型参考）"
+        ],
+        [
+          "81 mm",
+          "M29 在役 160+ 门；T75 81 mm（M29 衍生）；M29A1 射程约 4.5–5 km 级"
+        ],
+        [
+          "载具",
+          "CM-23（81 mm 迫击炮车）、M125（72 辆）"
+        ]
+      ],
+      "targets": "杀伤人员、压制堑壕与掩体",
+      "goal": "步兵连/营火力排",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表（IISS）",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "arms-mortar"
+    },
+    {
+      "id": "tw-mortar120",
+      "side": "TW",
+      "name": "107 mm（M30）与 120 mm（T63）重迫击炮",
+      "cat": "迫击炮",
+      "level": "营",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "120 mm T63",
+          "700+ 门"
+        ],
+        [
+          "107 mm M30",
+          "旧型，数量未公布"
+        ],
+        [
+          "载具",
+          "M106A2（107 mm，90 辆）、CM-22（107/120 mm 迫击炮车）"
+        ],
+        [
+          "射程",
+          "120 mm 级约 7–9 km（同级参考值）"
+        ]
+      ],
+      "targets": "杀伤人员、压制阵地、烟幕",
+      "goal": "机步/装甲旅火力连与炮兵营补充",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-hmmwv",
+      "side": "TW",
+      "name": "悍马（HMMWV）与武装型（TOW / M2 / Mk 19）",
+      "cat": "装甲与战车",
+      "level": "排",
+      "origin": "美国",
+      "specs": [
+        [
+          "在役",
+          "英文维基汇总 9,500+ 辆（多种型号）"
+        ],
+        [
+          "武装",
+          "TOW 2A/2B 发射型、M2 重机枪型、Mk 19 型"
+        ],
+        [
+          "2025-12 案",
+          "另含 39 辆 HMMWV（随 HIMARS 案）"
+        ]
+      ],
+      "targets": "机动反装甲、火力支援、侦察联络",
+      "goal": "陆军与陆战队通用轻型战术车",
+      "conf": "reported",
+      "src": "英文维基；TSM",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "arms-tw-hmmwv"
+    },
+    {
+      "id": "tw-cm32",
+      "side": "TW",
+      "name": "CM-32/33/34 云豹 8×8 轮式装甲车",
+      "cat": "装甲与战车",
+      "level": "营",
+      "origin": "台湾地区（联合设计）",
+      "specs": [
+        [
+          "在役",
+          "第一批 CM32 与 CM33 共 378 辆；CM34 约 305 辆"
+        ],
+        [
+          "CM-34",
+          "30 mm 链炮型，另 2020 年追加宪兵 21 辆"
+        ],
+        [
+          "载员",
+          "乘员 3 + 载员约 8（CM-32 运兵型）"
+        ],
+        [
+          "衍生",
+          "规划机动炮、自行榴弹炮与核生化侦察车"
+        ]
+      ],
+      "targets": "运兵、直瞄火力支援、轻型装甲目标",
+      "goal": "机步旅与宪兵；CM34 追加订购 284 辆（2018）",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "tw-cm32"
+    },
+    {
+      "id": "tw-tracked",
+      "side": "TW",
+      "name": "CM-21 / M113 / V-150 装甲运兵车族",
+      "cat": "装甲与战车",
+      "level": "营",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "CM-21",
+          "约 1,025+ 辆（1982–2009 生产，多种变型）"
+        ],
+        [
+          "M113",
+          "约 650 辆（A1/A2）"
+        ],
+        [
+          "V-150S",
+          "约 300 辆（333 旅等）"
+        ],
+        [
+          "变型",
+          "CM-22 迫击炮车、CM-23 81 mm 迫击炮车、CM-25 TOW 车、CM-26 指挥车"
+        ]
+      ],
+      "targets": "载运与伴随步兵、指挥与迫击炮机动",
+      "goal": "装甲旅/机步旅",
+      "note": "这批车辆服役时间长，护甲与机动对现代反装甲火力和无人机存活力有限（外界评论）。",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-tanks",
+      "side": "TW",
+      "name": "M1A2T / M60A3 TTS / CM-11 勇虎 主战坦克",
+      "cat": "装甲与战车",
+      "level": "旅及以上",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "M1A2T 艾布兰",
+          "108 辆全部到台（2026-04 台媒报道最后 28 辆）；120 mm 滑膛炮；约 60 t 级；首个坦克营 2025-10-31 宣布成军"
+        ],
+        [
+          "M60A3 TTS",
+          "约 460 辆，105 mm 线膛炮；中科院 2022–2024 升级火控"
+        ],
+        [
+          "CM-11",
+          "约 450 辆（M48 炮塔 + M60 底盘，105 mm）"
+        ]
+      ],
+      "targets": "装甲目标、工事、登陆滩头集结的重装备",
+      "goal": "装甲旅（台方称「反登陆」使用）；M1A2T 2019 订 108 辆，较原计划迟交约 2 年",
+      "conf": "reported",
+      "src": "英文维基；中国国防部网转述数据",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "m1a2t"
+    },
+    {
+      "id": "tw-tube-art",
+      "side": "TW",
+      "name": "M109A2/A5 · M110A2 · 牵引榴弹炮（105/155/203 mm）",
+      "cat": "火炮与火箭炮",
+      "level": "旅及以上",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "M109（155 mm 自行）",
+          "约 225 门（A2/A5）"
+        ],
+        [
+          "M110A2（203 mm 自行）",
+          "约 70 门"
+        ],
+        [
+          "牵引",
+          "M101A1/T-63 105 mm 650 门；T-65/M114A1 155 mm 约 450 门；M59A2 30 门；M115 203 mm 70 门"
+        ],
+        [
+          "M109A7 新案",
+          "2025-12：60 门 + 60 辆弹药车 + 13 辆 M88A2 + 4,080 套精确制导组件，约 40.3 亿美元；系 120 门原计划的一半"
+        ]
+      ],
+      "targets": "杀伤人员、压制阵地、反登陆集结",
+      "goal": "炮兵指挥部与各旅炮兵营；M109A7 属 2025-12 案",
+      "note": "台方 2022 年因「乌克兰战事延迟」取消原 M109A6 订单，2025-12 以 A7 型重启。",
+      "conf": "confirmed",
+      "src": "TSM；英文维基（IISS）",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/",
+      "img": "m109a7"
+    },
+    {
+      "id": "tw-himars",
+      "side": "TW",
+      "name": "M142 海马斯（HIMARS）与 ATACMS",
+      "cat": "火炮与火箭炮",
+      "level": "旅及以上",
+      "origin": "美国",
+      "specs": [
+        [
+          "已交付",
+          "11 具（2024 年）；2022 年追加 18 具预计 2026 年交付"
+        ],
+        [
+          "2025-12 案",
+          "82 具发射车、420 枚 ATACMS、756 个 GMLRS-U 火箭巢、447 个 GMLRS-AW 火箭巢、39 辆 HMMWV；约 40.5 亿美元"
+        ],
+        [
+          "射程",
+          "GMLRS 约 70–80 km；M57 ATACMS 约 300 km（公开资料）"
+        ],
+        [
+          "装填",
+          "单车一个 6 联装火箭巢或 1 枚 ATACMS"
+        ]
+      ],
+      "targets": "炮兵阵地、集结地域、重要节点",
+      "goal": "炮兵指挥部；落实受 2026-05 特别条例资金与交付期限制（本站既有条目：合同 2026-04，预计 2032 年完成）",
+      "note": "射程覆盖台湾海峡及对岸沿海——这正是中国政府强烈反对的原因之一（见「中国政府表态」）。",
+      "conf": "confirmed",
+      "src": "DSCA 通知；TSM；本站 equipment 条目",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/",
+      "img": "himars"
+    },
+    {
+      "id": "tw-rt2000",
+      "side": "TW",
+      "name": "雷霆 2000（RT/LT-2000）多管火箭炮",
+      "cat": "火炮与火箭炮",
+      "level": "旅及以上",
+      "origin": "台湾地区",
+      "specs": [
+        [
+          "口径",
+          "117 / 180 / 227 mm 多种"
+        ],
+        [
+          "在役",
+          "约 100 套（IISS 汇总）"
+        ],
+        [
+          "载具",
+          "轮式"
+        ]
+      ],
+      "targets": "区域覆盖火力",
+      "goal": "炮兵指挥部与旅属炮兵",
+      "conf": "reported",
+      "src": "英文维基（IISS）",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-avenger",
+      "side": "TW",
+      "name": "M1097 复仇者 · 羚羊 · Stinger DMS 车载防空",
+      "cat": "防空与陆航",
+      "level": "营",
+      "origin": "美国 / 台湾地区",
+      "specs": [
+        [
+          "复仇者",
+          "74 套，北部与中部军团；8 枚待发毒刺 + 12.7 mm 机枪；随 1,299 枚毒刺订购"
+        ],
+        [
+          "羚羊",
+          "车载 4 联装 TC-1L 近程导弹"
+        ],
+        [
+          "Stinger DMS",
+          "116 套双联装"
+        ],
+        [
+          "配套雷达",
+          "CS/MPQ-90 蜂眼 23 部；CS/MPQ-112X 11 部（2022–2026 分批）"
+        ]
+      ],
+      "targets": "低空直升机、固定翼、无人机",
+      "goal": "军团与旅属近程防空",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "id": "tw-aviation",
+      "side": "TW",
+      "name": "陆航：AH-64E / AH-1W / OH-58D / UH-60M",
+      "cat": "防空与陆航",
+      "level": "旅及以上",
+      "origin": "美国",
+      "specs": [
+        [
+          "AH-64E 阿帕奇",
+          "29 架（IISS 汇总；已装 AGM-114L 约 1,000 枚、AIM-92 毒刺空空型 173 枚）"
+        ],
+        [
+          "AH-1W 眼镜蛇",
+          "61 架；2025-12 案含 9,600 万美元零附件"
+        ],
+        [
+          "OH-58D / UH-60M",
+          "37 架 / 30 架"
+        ],
+        [
+          "武器",
+          "AGM-114C/K3/L 地狱火；TOW-2A/B；AIM-9S"
+        ]
+      ],
+      "targets": "装甲车辆、登陆工具、低空空中目标",
+      "goal": "陆航与特战指挥部",
+      "conf": "reported",
+      "src": "英文维基 ROCA 装备表；DSCA",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "img": "ah64e"
+    }
+  ],
+  "toe": [
+    {
+      "level": "单兵",
+      "size": "1 人",
+      "pla": [
+        "QBZ-191 / 192 步枪 + QMK-152 3× 镜",
+        "QSZ-92 手枪（车组、弹药手等）",
+        "QGF-11 头盔、19 式携行具与插板",
+        "PF-89 / PF-97 / PF-11 一次性火箭筒（按任务分发）",
+        "单兵数字化终端 + 夜视"
+      ],
+      "tw": [
+        "T91 → T112 步枪 + TS112 光学镜",
+        "EMBH105 头盔、CV105 II 插板背心",
+        "红隼 / M72 / AT4 一次性火箭筒",
+        "TS113 夜视器",
+        "T75K3 手枪（军官、车组）"
+      ]
+    },
+    {
+      "level": "班",
+      "size": "解放军轻/中型合成营摩步班 9 人",
+      "pla": [
+        "班长、副班长、驾驶员、车载机枪手、班机枪手、反装甲手 + 副射手、2 名弹药/步枪手",
+        "2 挺 QJB-201 班用机枪（外界观察，部分仍用 QBB-95）",
+        "1 支 QBU-191 精确射手步枪（QMK-191 变倍镜）",
+        "2 人 PF-98A 120 mm 火箭筒组",
+        "电台约 3 部；无人机/机器人属试验（76 集团军观察）"
+      ],
+      "tw": [
+        "步枪为主，班用机枪 T75 / M249，枪挂 T85 40 mm 榴弹发射器",
+        "红隼 / M72 / AT4 一次性火箭筒（单兵层）",
+        "T93 / M14 类指定射手（部分单位）",
+        "毒刺导弹由营/连防空班或专门防空单位持有",
+        "班/排级小型无人机：A 型多旋翼 / FPV 计划 34,000 架（2026–2027）"
+      ]
+    },
+    {
+      "level": "排",
+      "size": "摩步排 29 人 · 3 辆猛士（每辆载 10 人）",
+      "pla": [
+        "排部：排长 + 通信员 + 3 个摩步班",
+        "QJY-201 通用机枪",
+        "HJ-12 / HJ-8 反装甲小组（排至连）",
+        "QLG-10 / QLU-11 / QLZ-87 35 mm 榴弹发射器",
+        "小型旋翼无人机（营侦察排统筹，随任务配属）"
+      ],
+      "tw": [
+        "T74 / M240 通用机枪",
+        "Javelin（标枪）反坦克小组（营连配属）",
+        "Mk 19 / T91 自动榴弹发射器、60 mm 迫击炮",
+        "悍马 TOW 型、M2 重机枪型",
+        "ALTIUS / Switchblade 巡飞弹小组（营以上控制，机动配属）"
+      ]
+    },
+    {
+      "level": "连",
+      "size": "摩步连约 134 人（连部 20 + 3 摩步排 + 火力排）",
+      "pla": [
+        "连部组含 2 名通信员、2 名卫生员、4 名狙击手；战时炊事班 8 人",
+        "火力排：2 个机枪班（约 10 人）+ 60 mm 迫击炮班（5 人）等，含车组约 30 人级",
+        "QJZ-89 / QJZ-171 重机枪、QLZ-04 / QLZ-201 自动榴弹发射器",
+        "QBU-10 / QBU-201 12.7 mm 反器材步枪",
+        "PBP-201 60 mm 迫击炮；PF-98A 火控型"
+      ],
+      "tw": [
+        "60 mm / 81 mm 迫击炮（连火力排）",
+        "T90 / M2HB 重机枪、Mk 19",
+        "Javelin / TOW 反装甲分队",
+        "Kestrel 火箭筒、M72 大量配发",
+        "A–E 型商用无人机（A 型 6 km 控制距离）"
+      ]
+    },
+    {
+      "level": "营",
+      "size": "轻型合成营 750–850 人；重型合成营 4 个战斗连 + 火力连",
+      "pla": [
+        "营部 + 3 摩步连 + 突击炮连（ZTL-11，随任务编组）+ 火力连 + 战斗支援连 + 勤务保障连",
+        "火力连约 130 人：机枪排（16 人，4 辆猛士）、反装甲排（20 人，HJ-8）、狙击排（18 人，QBU-10）、82 mm 速射迫击炮排（20 人，4 门 PCP-001）、120 mm 迫榴炮排（38 人，6 部 PLL-05）",
+        "战斗支援连：侦察排（3 个侦察班 + 1 个无人机班，约 30 人）、通信排、工兵排",
+        "营部伴随防空：便携式防空导弹（QW / FN 系列）",
+        "重型合成营：2 个坦克连（各 14 辆）+ 2 个机步连（各 14 辆）+ 火力连（外界）"
+      ],
+      "tw": [
+        "81 / 107 / 120 mm 迫击炮（营火力连）",
+        "TOW-2B（CM-25、悍马）",
+        "云豹 CM-32/33/34 或 CM-21 / M113 运载",
+        "Stinger 防空班；复仇者（军团/旅）",
+        "Altius / Switchblade 营级机动打击"
+      ]
+    },
+    {
+      "level": "旅及以上",
+      "size": "合成旅约 4,000–5,000 人 · 集团军约 6 个合成旅 + 直属",
+      "pla": [
+        "合成旅：4 个合成营 + 炮兵营 + 防空营 + 侦察营 + 保障营 + 勤务保障营",
+        "集团军直属：炮兵旅（PLZ-05、PCL-181）、远程火箭炮旅（PHL-03/16、PCL-191）、防空旅（HQ-16）、陆航旅、特战旅、工化/勤务旅",
+        "第 61 基地等火箭军导弹旅（战役战术导弹，本表不涉及）"
+      ],
+      "tw": [
+        "军团：装甲旅（M1A2T / M60A3 / CM-11）、机步旅（CM-32/33/34）、炮兵指挥部（M109、HIMARS、雷霆 2000）",
+        "陆航：AH-64E 29 架、AH-1W 61 架、UH-60M 30 架",
+        "后备旅：T65K2、旧型装备（审计与媒体常见批评点）"
+      ]
+    }
+  ],
+  "compare": [
+    {
+      "item": "制式步枪",
+      "pla": "QBZ-191（5.8×42 mm），QBZ-95 逐步退出",
+      "tw": "T91 → T112（5.56×45 mm）；后备 T65K2"
+    },
+    {
+      "item": "班用机枪",
+      "pla": "QJB-201（5.8 mm，弹链）",
+      "tw": "T75 / M249（5.56 mm）"
+    },
+    {
+      "item": "通用机枪",
+      "pla": "QJY-201（7.62×51 mm）",
+      "tw": "T74 / M240（7.62×51 mm）"
+    },
+    {
+      "item": "重机枪",
+      "pla": "QJZ-89 / QJZ-171（12.7×108 mm）",
+      "tw": "T90 / M2HB（12.7×99 mm）"
+    },
+    {
+      "item": "精确射手",
+      "pla": "QBU-191（班级）、QBU-88",
+      "tw": "Mk 14 EBR、LWRC REPR、M14（部分）"
+    },
+    {
+      "item": "狙击 / 反器材",
+      "pla": "QBU-141/203（7.62）；QBU-10/201（12.7）",
+      "tw": "T93 / T108（7.62）；M107A1 / T112 重狙（12.7×99）"
+    },
+    {
+      "item": "班排榴弹",
+      "pla": "QLG-10 / QLU-11 / QLZ-87（35 mm）",
+      "tw": "T85 枪挂榴弹（40 mm）、Mk 19"
+    },
+    {
+      "item": "单兵反装甲",
+      "pla": "PF-89 / PF-97 / PF-11；PF-98A（班级 120 mm 可复用）",
+      "tw": "红隼、M72 / 66 式、AT4、APILAS"
+    },
+    {
+      "item": "反坦克导弹",
+      "pla": "HJ-12（便携）、HJ-8、HJ-11 / HJ-16",
+      "tw": "Javelin FGM-148F、TOW-2B"
+    },
+    {
+      "item": "便携防空",
+      "pla": "QW-2/3/4、FN-6、HN-6；QN-202 微型",
+      "tw": "FIM-92 Stinger"
+    },
+    {
+      "item": "头盔 / 防弹",
+      "pla": "QGF-03 / 11；06、15、19 式携行具",
+      "tw": "EMBH105；CV105 II 插板背心"
+    },
+    {
+      "item": "迫击炮",
+      "pla": "PP-89 / PBP-201（60）、PP-87 / PCP-001（82）、PLL-05（120 迫榴）",
+      "tw": "T75 60 / 81 mm、M30 107 mm、T63 120 mm"
+    },
+    {
+      "item": "班排无人机",
+      "pla": "营侦察排无人机班（2 人组）；机器狗试验",
+      "tw": "A–E 型约 48,750 架（2026–2027 采购）；Switchblade 300（班/排）"
+    },
+    {
+      "item": "巡飞弹",
+      "pla": "CH-901 等（采用情况待核实）",
+      "tw": "Switchblade 300（720）、ALTIUS-600M（291）、ALTIUS-700M（数量未公布）"
+    },
+    {
+      "item": "数字化",
+      "pla": "单兵作战系统（平板 + 夜视，IFF）",
+      "tw": "台湾战术网络与 TAK（约 10.1 亿美元，2025-12 案）"
+    }
+  ],
+  "targets": [
+    {
+      "target": "无防护/轻防护人员",
+      "pla": "QBZ-191、QJB-201、QLZ-87 / QLU-11、60/82 mm 迫击炮",
+      "tw": "T91 / T112、T75、T85、60/81 mm 迫击炮"
+    },
+    {
+      "target": "轻型装甲与两栖车辆",
+      "pla": "PF-98A、PF-89、ZBD-04A 30 mm、HJ-8",
+      "tw": "红隼、M72、AT4、TOW、Switchblade 300（反装甲型）、云豹 30 mm"
+    },
+    {
+      "target": "主战坦克",
+      "pla": "HJ-12、HJ-8E、PF-98A 破甲弹、ZTZ-99A 125 mm",
+      "tw": "Javelin、TOW-2B、M1A2T、Hellfire（AH-64E）"
+    },
+    {
+      "target": "碉堡/工事/建筑",
+      "pla": "PF-08 破障弹、PF-11 多用途、ZTL-11 105 mm",
+      "tw": "红隼 HESH 碎甲弹、M109A7、Mk 19"
+    },
+    {
+      "target": "低空无人机",
+      "pla": "QBA-221 霰弹枪、QN-202、PGZ-09 / PGZ-95",
+      "tw": "Stinger、复仇者、羚羊；步兵小口径枪械"
+    },
+    {
+      "target": "直升机/低空固定翼",
+      "pla": "QW-2/3/4、FN-6、HQ-17A",
+      "tw": "Stinger、AIM-9S（空射型）"
+    },
+    {
+      "target": "炮兵与纵深目标",
+      "pla": "PLZ-05、PCL-181、PHL-03/16、PCL-191",
+      "tw": "M109A7、HIMARS（GMLRS / ATACMS）、雷霆 2000"
+    },
+    {
+      "target": "水面小型舰艇与登陆工具",
+      "pla": "舰炮与反舰导弹（本表不展开）",
+      "tw": "ALTIUS-600M、Switchblade 300、TOW、HIMARS（对海使用设想）"
+    }
+  ],
+  "twGoals": [
+    {
+      "item": "T112 步枪",
+      "target": "首批 25,000 支（2025）；外界估计总量 86,114 支",
+      "status": "2025 起列装，替换 T91",
+      "conf": "reported",
+      "src": "英文维基 / Defense News",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army"
+    },
+    {
+      "item": "红隼火箭筒",
+      "target": "2022 年 5,000 具 + 2023 年 5,962 具；2025-08 台媒称新增预算约 12 亿新台币、数量加倍",
+      "status": "二代版 2026-05 公布，参数来源冲突",
+      "conf": "reported",
+      "src": "Wikiwand / 自由时报 / CNA",
+      "url": "https://www.wikiwand.com/en/articles/Kestrel_(rocket_launcher)"
+    },
+    {
+      "item": "FGM-148F 标枪",
+      "target": "1,050 枚 + 10 枚验收弹 + 70 具 LwCLU（约 3.75 亿美元）",
+      "status": "2025-12-17 通知国会；属特别预算项目",
+      "conf": "confirmed",
+      "src": "DSCA / 台方防务部门",
+      "url": "https://www.mnd.gov.tw/en/news/pressrelease/85704/436"
+    },
+    {
+      "item": "TOW-2B",
+      "target": "1,545 枚 + 验收弹 + 24 套 ITAS（约 3.53 亿美元）",
+      "status": "2025-12-17 通知国会；此前 1,700 枚于 2024-12 交付完毕",
+      "conf": "confirmed",
+      "src": "DSCA / TSM",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/"
+    },
+    {
+      "item": "FIM-92 毒刺",
+      "target": "2024 年台方编列 133.7 亿新台币跨年度预算采购 500 枚（据中国国防部转述）",
+      "status": "另有既有订单与美方援助旧型",
+      "conf": "reported",
+      "src": "国防部记者会 2024-02-29",
+      "url": "https://m.bjnews.com.cn/detail/1709192782129053.html"
+    },
+    {
+      "item": "Switchblade 300",
+      "target": "720 枚（含 35 枚验收弹）+ 101 套火控；陆军称 685 套",
+      "status": "2024–2026 分批交付",
+      "conf": "confirmed",
+      "src": "DSCA / Defense News",
+      "url": "https://www.defensenews.com/battlefield-tech/2024/06/20/us-approves-loitering-munition-sale-for-taiwans-porcupine-strategy/"
+    },
+    {
+      "item": "ALTIUS-600M-V",
+      "target": "291 套（约 3 亿美元）；2025-08 首批交付",
+      "status": "2025-12 另案 ALTIUS-700M / 600（约 11 亿美元，数量未公布）",
+      "conf": "confirmed",
+      "src": "Janes / TSM",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/taiwan-acquires-first-batch-of-altius-600m-loitering-munitions"
+    },
+    {
+      "item": "军规商用无人机（A–E 型）",
+      "target": "约 48,750 架 / 约 500 亿新台币（2026–2027）：FPV 约 34,000；另有轰炸型、中程与小型巡飞、海岸侦察",
+      "status": "招标阶段；立法机构 2026-05 通过的特别条例版本删除国造无人机经费，资金存疑",
+      "conf": "reported",
+      "src": "Taiwan News 2025-11",
+      "url": "https://www.taiwannews.com.tw/news/6250984"
+    },
+    {
+      "item": "M109A7",
+      "target": "60 门 + 60 辆弹药车 + 4,080 套精确制导组件（约 40.3 亿美元）",
+      "status": "属特别预算项目",
+      "conf": "confirmed",
+      "src": "DSCA / TSM",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/"
+    },
+    {
+      "item": "HIMARS",
+      "target": "82 具 + 420 ATACMS + 1,203 个 GMLRS 火箭巢（约 40.5 亿美元）",
+      "status": "2022 案 18 具待 2026 交付；新案合同 2026-04",
+      "conf": "confirmed",
+      "src": "DSCA / TSM",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/"
+    },
+    {
+      "item": "台湾战术网络与 TAK",
+      "target": "约 10.1 亿美元（软件、通信、无人机系统、云与融合服务）",
+      "status": "2025-12 案之一",
+      "conf": "confirmed",
+      "src": "DSCA / TSM",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/"
+    }
+  ],
+  "plaGoals": [
+    {
+      "item": "新型合成旅",
+      "status": "各集团军改编为合成旅（重/中/轻/两栖/山地）；每旅约 4 个合成营，另有炮兵、防空、侦察、保障营；轻型合成营约 750–850 人",
+      "conf": "reported",
+      "src": "The PLA Brief / 英文维基",
+      "url": "https://en.wikipedia.org/wiki/People's_Liberation_Army_Ground_Force"
+    },
+    {
+      "item": "191 系列单兵枪械",
+      "status": "2019 年国庆阅兵亮相；一线合成旅与海军陆战队优先换装，95 式仍大量在用",
+      "conf": "reported",
+      "src": "Ronin's Grips / China Defense Blog",
+      "url": "https://blog.roninsgrips.com/chinas-pla-modernizes-the-shift-to-type-20-small-arms/"
+    },
+    {
+      "item": "班级反装甲能力下放",
+      "status": "PF-98A 120 mm 火箭筒组进入步兵班；PF-89 按任务分发；HJ-12 / HJ-8 在排连营",
+      "conf": "reported",
+      "src": "China Defense Blog",
+      "url": "http://china-defense.blogspot.com/2025/07/pla-infantry-squad-toe-update-july-2025.html"
+    },
+    {
+      "item": "班排营无人化",
+      "status": "营侦察排设无人机班；2024–2025 年出现机器狗试验、反无人机霰弹枪与微型导弹 QN-202 等；规模未公布",
+      "conf": "unverified",
+      "src": "The PLA Brief / 英文维基",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms"
+    },
+    {
+      "item": "远程火力",
+      "status": "PCL-181、PHL-16、PCL-191 等陆军远火进入集团军炮兵旅；2025-04 首次东海实弹（见东部战区页）",
+      "conf": "reported",
+      "src": "本站 pla.ts",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Theater_Command"
+    }
+  ],
+  "voices": [
+    {
+      "date": "2025-12-18",
+      "who": "外交部发言人 郭嘉昆",
+      "text": "美方公然宣布巨额售台先进武器计划，严重违反一个中国原则和中美三个联合公报，严重损害中国主权安全和领土完整，严重破坏台海和平稳定，向“台独”分裂势力发出严重错误信号。中方对此坚决反对、强烈谴责。……台湾问题是中国核心利益中的核心，是中美关系第一条不可逾越的红线。",
+      "src": "央视新闻 / 证券时报网",
+      "url": "https://www.stcn.com/article/detail/3546685.html"
+    },
+    {
+      "date": "2025-12-18",
+      "who": "国务院台办发言人 陈斌华",
+      "text": "要求美方立即停止“武装台湾”，停止纵容支持“台独”分裂势力，恪守一个中国原则和中美三个联合公报，落实美国领导人所作承诺，慎之又慎处理台湾问题。……祖国统一势不可挡，如果“台独”分裂势力胆敢突破红线，我们必将迎头痛击。",
+      "src": "新华网",
+      "url": "https://www.news.cn/tw/20251218/f669a647c5fc40f78a0e28932ee3a63f/c.html"
+    },
+    {
+      "date": "2025-12-19",
+      "who": "国防部新闻发言人 蒋斌",
+      "text": "中国实现完全统一，是任何势力都无法阻挡的历史大势。“台独”分裂势力不惜以台湾同胞的安全福祉为代价，用老百姓的血汗钱养肥美国的军火商，妄图“以武谋独”，最终只能是飞蛾扑火、自取灭亡。……中国人民解放军将持续加强练兵备战，采取有力措施捍卫国家主权和领土完整，坚决挫败“台独”分裂和外部干涉图谋。",
+      "src": "国防部网",
+      "url": "https://5g.dahe.cn/news/202512192034069"
+    },
+    {
+      "date": "2025-12-19",
+      "who": "外交部发言人 郭嘉昆",
+      "text": "无论向台湾卖多少先进武器，都阻挡不了中国终将统一、也必将统一的历史大势。中方将采取一切必要措施维护国家主权和领土完整。……任何武装台湾的行径都将面临严重后果。",
+      "src": "观察者网 / 北京日报",
+      "url": "https://www.guancha.cn/internation/2025_12_19_800986.shtml"
+    },
+    {
+      "date": "2025-12-25",
+      "who": "国防部新闻发言人 张晓刚",
+      "text": "美方涉台消极法案粗暴干涉中国内政，向“台独”分裂势力发出严重错误信号，严重破坏台海和平稳定。……“以台制华”注定失败，“以武谋独”自取灭亡。我们敦促美方……停止以任何方式武装台湾，以实际行动维护两国两军关系大局。",
+      "src": "央视新闻客户端 / 福州新闻网",
+      "url": "https://m.fznews.com.cn/taigangao/20251225/dX90BkoutN.shtml"
+    },
+    {
+      "date": "2025-07-08",
+      "who": "国防部新闻发言人 蒋斌（回应汉光 41 号）",
+      "text": "“汉光”演习不过是民进党当局虚张声势、自欺欺人的把戏，企图将台湾老百姓绑上“台独”战车，为一党之私害台毁台。……无论怎么演、用什么武器，都抵挡不住解放军的反“独”利剑，阻挡不了祖国必然统一的历史大势。",
+      "src": "中国台湾网",
+      "url": "http://depts.taiwan.cn/news/202507/t20250708_12711118.htm"
+    },
+    {
+      "date": "2024-02-29",
+      "who": "国防部新闻发言人 张晓刚（回应台方采购 500 枚毒刺）",
+      "text": "花老百姓血汗钱购买多少武器，也改变不了台湾是中国的台湾的基本事实，更无法阻挡祖国统一的历史大势。我们正告民进党当局：“以武谋独”没有出路，只会将台湾推向兵凶战危的极度危险境地。",
+      "src": "新京报",
+      "url": "https://m.bjnews.com.cn/detail/1709192782129053.html"
+    }
+  ],
+  "sources": [
+    {
+      "name": "DSCA / 台方防务部门 2025-12-18 新闻稿",
+      "url": "https://www.mnd.gov.tw/en/news/pressrelease/85704/436",
+      "note": "八案总额 111.054 亿美元，其中 5 案属特别预算"
+    },
+    {
+      "name": "Taiwan Security Monitor（乔治·梅森大学）",
+      "url": "https://tsm.schar.gmu.edu/new-arms-sales-for-taiwan-details-and-reactions/",
+      "note": "各案数量与金额明细"
+    },
+    {
+      "name": "英文维基 · 台军装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Republic_of_China_Army",
+      "note": "数量多引自 IISS，需注意日期"
+    },
+    {
+      "name": "英文维基 · 解放军陆军装备表",
+      "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_People%27s_Liberation_Army_Ground_Force",
+      "note": "军媒与外界资料综合"
+    },
+    {
+      "name": "The PLA Brief · 轻型合成营",
+      "url": "https://theplabrief.substack.com/p/inside-the-plas-light-combined-arms",
+      "note": "营/连/排/班编成估算"
+    },
+    {
+      "name": "China Defense Blog · 步兵班 2025",
+      "url": "http://china-defense.blogspot.com/2025/07/pla-infantry-squad-toe-update-july-2025.html",
+      "note": "班级装备观察"
+    },
+    {
+      "name": "Ronin's Grips · 191 系列",
+      "url": "https://blog.roninsgrips.com/chinas-pla-modernizes-the-shift-to-type-20-small-arms/",
+      "note": "191/201 系列性能与编配"
+    },
+    {
+      "name": "Defense News · 台方采购巡飞弹",
+      "url": "https://www.defensenews.com/battlefield-tech/2024/06/20/us-approves-loitering-munitions-sale-for-taiwans-porcupine-strategy/",
+      "note": "Switchblade 300 / ALTIUS-600M"
+    },
+    {
+      "name": "Taiwan News · 无人机五型",
+      "url": "https://www.taiwannews.com.tw/news/6250984",
+      "note": "约 48,750 架"
+    },
+    {
+      "name": "CNA 2026-05-19 · 红隼二代",
+      "url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2026/taiwan-260519-cna06.htm",
+      "note": "参数与《风传媒》冲突"
+    }
+  ]
+}
