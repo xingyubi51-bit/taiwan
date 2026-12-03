@@ -2,8 +2,8 @@ import type { Delivery, Deploy, Unit } from "../core";
 
 export const EXTRA_UNITS: Unit[] = [
   // ---- 台湾 ----
-  { site: "mnd-hq", name: "国防部参谋本部", nameEn: "General Staff Headquarters, MND", affiliation: "TW", branch: "联合", echelon: "部", notes: "负责联合作战规划与三军指挥；战时依托衡山指挥所。", confidence: "confirmed" },
-  { site: "ncsist", name: "国家中山科学研究院", nameEn: "NCSIST", affiliation: "TW", branch: "国防科研", echelon: "院", equipmentSummary: "雄风、天弓、天剑系列导弹；国造无人机、雷达与电子战", notes: "国防部所属研究机构，导弹年产能扩张是近年特别预算重点。", confidence: "confirmed", img: "s-ncsist" },
+  { site: "mnd-hq", name: "台湾地区防务部门参谋本部", nameEn: "General Staff Headquarters, MND", affiliation: "TW", branch: "联合", echelon: "部", notes: "负责联合作战规划与三军指挥；战时依托衡山指挥所。", confidence: "confirmed" },
+  { site: "ncsist", name: "国家中山科学研究院", nameEn: "NCSIST", affiliation: "TW", branch: "国防科研", echelon: "院", equipmentSummary: "雄风、天弓、天剑系列导弹；国造无人机、雷达与电子战", notes: "台湾地区防务部门所属研究机构，导弹年产能扩张是近年特别预算重点。", confidence: "confirmed", img: "s-ncsist" },
   { site: "fengshan-academy", name: "陆军官校", nameEn: "ROC Military Academy", affiliation: "TW", branch: "陆军", echelon: "学校", notes: "陆军军官养成；前身黄埔军校。", confidence: "confirmed" },
   { site: "gangshan-ab", name: "空军官校 (飞行训练)", nameEn: "ROC Air Force Academy", affiliation: "TW", branch: "空军", echelon: "学校", equipmentSummary: "T-5 勇鹰、AT-3 教练机", notes: "T-5 勇鹰自 2020 年起交付，用于取代 AT-3 与 F-5。", confidence: "reported" },
   // ---- 美军 ----

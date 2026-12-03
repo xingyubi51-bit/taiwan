@@ -10,7 +10,7 @@ export const RECORDS: RecordItem[] = [
   r("equipment", "f16v", "2025-03", "首架 Block 70 在美国举行出厂仪式", "reported", "仪式在美国举行，抵台时间当时尚未确定。"),
   r("equipment", "f16v", "2026-02", "洛马获 3.285 亿美元合同，为台湾 F-16 提供 IRST21 Legion-ES 红外搜索跟踪系统", "reported", undefined, "https://www.twz.com/air/taiwans-first-f-16-block-70s-have-finally-arrived"),
   r("equipment", "f16v", "2026-08-17", "首批两架自美国格林维尔起飞，在夏威夷停留逾一个月", "reported", "原因报道包括检查与加油机调度、电子战系统尚未完全就绪。"),
-  r("equipment", "f16v", "2026-10-02", "首批 2 架 (6727/6728) 经关岛抵志航基地", "confirmed", "未随机装载 AN/ALQ-254(V)1 Viper Shield，国防部称测试进度正常。", "https://focustaiwan.tw/politics/202610020020"),
+  r("equipment", "f16v", "2026-10-02", "首批 2 架 (6727/6728) 经关岛抵志航基地", "confirmed", "未随机装载 AN/ALQ-254(V)1 Viper Shield，台湾地区防务部门称测试进度正常。", "https://focustaiwan.tw/politics/202610020020"),
   r("equipment", "f16v", "2026-11-08", "第二批 3 架 (6729/6731/6732) 抵台，累计 5/66", "confirmed", "空军称已建立稳定的生产与交付流程；其中一位飞行员据报为台湾首批女性 F-16 飞行员之一。", "https://focustaiwan.tw/politics/202611080004"),
   // ---- M1A2T ----
   r("equipment", "m1a2t", "2019-07-08", "美国批准 108 辆 M1A2T 销售", "confirmed", "含 M2 机枪、M240 机枪及训练支持。"),
@@ -20,12 +20,12 @@ export const RECORDS: RecordItem[] = [
   // ---- HCDS ----
   r("equipment", "hcds", "2020-10-26", "美国批准 HCDS 军售", "confirmed", "含 100 具发射车、400 枚导弹、25 套雷达。"),
   r("equipment", "hcds", "2026-03", "DSCA 署长在众院听证会确认对台交付优先于沙特", "reported"),
-  r("equipment", "hcds", "2026-08-04", "国防部决标美国至台湾运输合同", "confirmed", "新台币 2.5 亿元，履约 2026-08-01 至 2028-07-31，显示交付到 2028 年中结束。", "https://tsm.schar.gmu.edu/category/arms-sales-backlog/"),
+  r("equipment", "hcds", "2026-08-04", "台湾地区防务部门决标美国至台湾运输合同", "confirmed", "新台币 2.5 亿元，履约 2026-08-01 至 2028-07-31，显示交付到 2028 年中结束。", "https://tsm.schar.gmu.edu/category/arms-sales-backlog/"),
   // ---- HIMARS ----
   r("equipment", "himars", "2024", "首批 11 具抵台", "reported", "较原计划提前交付。"),
-  r("equipment", "himars", "2025-03-20", "国防部称第二批 18 具将提前至 2026 年交付", "reported", "原定 2027 年；共购 29 具。", "https://www.globalsecurity.org/wmd/library/news/taiwan/2025/taiwan-250320-cna02.htm"),
+  r("equipment", "himars", "2025-03-20", "台湾地区防务部门称第二批 18 具将提前至 2026 年交付", "reported", "原定 2027 年；共购 29 具。", "https://www.globalsecurity.org/wmd/library/news/taiwan/2025/taiwan-250320-cna02.htm"),
   r("equipment", "himars-2025", "2025-12-17", "美国批准 82 具 HIMARS 追加军售", "confirmed", "含 1,203 枚精准火箭、420 枚战术导弹。"),
-  r("equipment", "himars-2025", "2026-04", "国防部向 AIT 发出 39.2 亿美元合同", "confirmed", "预计 2032-12 完成。"),
+  r("equipment", "himars-2025", "2026-04", "台湾地区防务部门向 AIT 发出 39.2 亿美元合同", "confirmed", "预计 2032-12 完成。"),
   r("equipment", "himars-2025", "2026-07-15", "美陆军授出 4.39 亿美元 ATACMS 合同", "confirmed", "预计 2031-02 完成。"),
   // ---- 海鲲 ----
   r("equipment", "hai-kun", "2020-04-24", "签署建造合约", "reported"),
@@ -44,10 +44,10 @@ export const RECORDS: RecordItem[] = [
   r("equipment", "mq-9b", "2026-09-14", "一架 MQ-9B 在花莲基地附近首飞", "reported"),
   // ---- M109A7 ----
   r("equipment", "m109a7", "2025-12-17", "美国批准 60 门 M109A7", "confirmed"),
-  r("equipment", "m109a7", "2026-05", "自由时报：交付最早 2030 年", "reported", "国防部同时规划提高 202 厂 155mm 炮弹产能。"),
+  r("equipment", "m109a7", "2026-05", "自由时报：交付最早 2030 年", "reported", "台湾地区防务部门同时规划提高 202 厂 155mm 炮弹产能。"),
   // ---- 特别预算 ----
-  r("equipment", "tw-drones", "2026-06", "行政院提出 2,100 亿新台币国产无人机专案", "confirmed", "208,200 架滨海攻击无人机、1,446 架侦察无人机、1,320 艘无人艇。"),
-  r("equipment", "strong-bow", "2025-10-10", "赖清德提出「台湾之盾」", "confirmed"),
+  r("equipment", "tw-drones", "2026-06", "台湾地区行政机构提出 2,100 亿新台币国产无人机专案", "confirmed", "208,200 架滨海攻击无人机、1,446 架侦察无人机、1,320 艘无人艇。"),
+  r("equipment", "strong-bow", "2025-10-10", "台湾地区领导人赖清德提出「台湾之盾」", "confirmed"),
   r("equipment", "strong-bow", "2025-09", "中科院与 Anduril 签署 Barracuda-500 巡航导弹与水下无人载具共同生产协议", "reported", "首个与美企正式共同生产的台湾机构。"),
   // ---- 日本 ----
   r("equipment", "jp-tomahawk", "2023-11-17", "美国批准向日本出售 400 枚战斧", "confirmed"),

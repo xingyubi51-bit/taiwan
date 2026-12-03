@@ -40,7 +40,7 @@ export default function Sites() {
     <div>
       <PageHeader
         title="兵力部署与防线"
-        sub="台湾空军/海军基地、外岛、陆军、雷达、导弹阵地、滩岸防线，以及美军、日本自卫队在第一岛链上的相关基地。坐标均为公开地图近似位置。"
+        sub="台军空军/海军基地、外岛、陆军、雷达、导弹阵地、滩岸防线，以及美军、日本自卫队在第一岛链上的相关基地。坐标均为公开地图近似位置。"
         right={
           <Link to={`/map`} className="shrink-0 rounded-lg bg-sky-600 px-4 py-2 text-sm font-medium text-white hover:bg-sky-500">
             在 3D 地图查看 →

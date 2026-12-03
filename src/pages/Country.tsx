@@ -76,7 +76,7 @@ export default function CountryPage({ code }: { code: "US" | "JP" | "CN" | "TW" 
                   </tbody>
                 </table>
               </div>
-              <p className="mt-2 text-xs text-slate-500">各来源统计口径不同（台湾国防部通报、ASPI、ISW、路透），数字仅供对照。</p>
+              <p className="mt-2 text-xs text-slate-500">各来源统计口径不同（台湾地区防务部门通报、ASPI、ISW、路透），数字仅供对照。</p>
             </section>
           )}
 

@@ -10,7 +10,7 @@ import { Card, FilterPill, PageHeader, SectionTitle } from "../components/ui";
 
 const SOURCES: { name: string; url: string; use: string }[] = [
   { name: "Focus Taiwan / CNA", url: "https://focustaiwan.tw/", use: "台湾官方通讯社：F-16V 交付、特别预算、2027 预算、海鲲号" },
-  { name: "Taipei Times / Taiwan News", url: "https://www.taipeitimes.com/", use: "汉光42号、选举、国防部通报、海警动态" },
+  { name: "Taipei Times / Taiwan News", url: "https://www.taipeitimes.com/", use: "汉光42号、选举、台湾地区防务部门通报、海警动态" },
   { name: "Taiwan Security Monitor (GMU)", url: "https://tsm.schar.gmu.edu/category/arms-sales-backlog/", use: "对台军售积压月报、NDAA、特别预算" },
   { name: "Congressional Research Service", url: "https://www.congress.gov/crs-product/IF12481", use: "美国对台政策与国防议题综述 (IF12481 / IF10275)" },
   { name: "ISW / AEI China-Taiwan Update", url: "https://understandingwar.org/research/china-taiwan/", use: "2026-10/11 解放军大规模行动评估" },

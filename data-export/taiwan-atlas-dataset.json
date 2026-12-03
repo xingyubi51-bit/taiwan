@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-03T06:32:14.914Z",
+  "exportedAt": "2026-12-03T07:22:10.939Z",
   "note": "台海态势图谱公开信息数据集。所有条目均带可信度标签，请以权威来源核对。",
   "sites": [
     {
@@ -370,7 +370,7 @@
       "lat": 24.9,
       "lng": 121.045,
       "summary": "陆军装甲兵训练与装甲部队驻地，M1A2T 的接装/训练地点。",
-      "details": "108 辆 M1A2T 已于 2026-04 全数抵台，据 TSM 综述将进行转换训练与战备测评，最快年底形成战力。2025-10 总统出席装甲第584旅联兵三营换装成军典礼（据总统府影像标题，驻地待核实）。（坐标为公开地图近似位置，非精确营区边界）",
+      "details": "108 辆 M1A2T 已于 2026-04 全数抵台，据 TSM 综述将进行转换训练与战备测评，最快年底形成战力。2025-10 台湾地区领导人出席装甲第584旅联兵三营换装成军典礼（据台湾地区领导人办公室影像标题，驻地待核实）。（坐标为公开地图近似位置，非精确营区边界）",
       "status": "现役",
       "confidence": "reported",
       "img": "s-hukou",
@@ -385,7 +385,7 @@
       "region": "台北",
       "lat": 25.085,
       "lng": 121.545,
-      "summary": "国防部联合作战指挥中心，战时全军指挥节点。",
+      "summary": "台湾地区防务部门联合作战指挥中心，战时全军指挥节点。",
       "details": "位置依公开报道标注，仅示意。",
       "status": "现役",
       "confidence": "unverified",
@@ -417,7 +417,7 @@
       "lat": 22.2,
       "lng": 120.88,
       "summary": "国防单位导弹试射与训练基地，天弓、雄风等导弹试射常于此举行。",
-      "details": "2026 年 9 月举行「115 年三军联合精准飞弹射击」，总统到场视导（据总统府公开影像标题）。（坐标为公开地图近似位置，非精确营区边界）",
+      "details": "2026 年 9 月举行「115 年三军联合精准飞弹射击」，台湾地区领导人到场视导（据台湾地区领导人办公室公开影像标题）。（坐标为公开地图近似位置，非精确营区边界）",
       "status": "现役",
       "confidence": "confirmed",
       "img": "s-jiupeng",
@@ -1020,16 +1020,16 @@
     },
     {
       "slug": "senkaku",
-      "name": "尖阁诸岛 (钓鱼岛)",
+      "name": "钓鱼岛及其附属岛屿（日方称「尖阁诸岛」）",
       "nameEn": "Senkaku / Diaoyu Islands",
       "affiliation": "JP",
       "type": "island",
       "region": "冲绳石垣",
       "lat": 25.744,
       "lng": 123.475,
-      "summary": "日本实际管辖、中方主张主权的争议岛屿，是中日海警对峙的焦点。",
-      "details": "2026-11 下旬中国海警称驱离进入钓鱼岛海域的日本渔船。此条目仅标示地理位置，中日对其主权存在争议。",
-      "status": "争议",
+      "summary": "钓鱼岛及其附属岛屿是中国固有领土，目前被日方非法实际控制；中国海警依法在钓鱼岛海域开展巡航执法，维护国家主权。",
+      "details": "2026-11 下旬中国海警称驱离进入钓鱼岛海域的日本渔船。钓鱼岛是中国固有领土，此条目仅标示地理位置，中方对其拥有不容争辩的主权。",
+      "status": "中国固有领土",
       "confidence": "reported",
       "sourceUrl": "https://en.wikipedia.org/wiki/Senkaku_Islands"
     },
@@ -1135,7 +1135,7 @@
       "region": "高雄",
       "lat": 22.629,
       "lng": 120.352,
-      "summary": "台湾陆军军官养成教育机构，位于高雄凤山，前身为黄埔军校。",
+      "summary": "台军陆军军官养成教育机构，位于高雄凤山，前身为黄埔军校。",
       "details": "陆军官校 1924 年创校于广州黄埔，1950 年于凤山复校，是陆军干部培育核心。（坐标为公开地图近似位置，非精确营区边界）",
       "status": "现役/教育",
       "confidence": "confirmed",
@@ -1143,15 +1143,15 @@
     },
     {
       "slug": "mnd-hq",
-      "name": "国防部 (台北)",
+      "name": "台湾地区防务部门 (台北)",
       "nameEn": "Ministry of National Defense, ROC",
       "affiliation": "TW",
       "type": "hq",
       "region": "台北",
       "lat": 25.0445,
       "lng": 121.5115,
-      "summary": "台湾国防事务主管机关，下辖参谋本部、陆海空军司令部、军备局、后备指挥部等；战时指挥体系以衡山指挥所为核心。",
-      "details": "每日「共机军情动态」「即时军情」均由国防部对外发布。国防部长自 2024-05 起由顾立雄担任。（坐标为公开地图近似位置，非精确营区边界）",
+      "summary": "台湾地区防务事务主管机关，下辖参谋本部、陆海空军司令部、军备局、后备指挥部等；战时指挥体系以衡山指挥所为核心。",
+      "details": "每日「解放军军机军情动态」「即时军情」均由台湾地区防务部门对外发布。台湾地区防务部门长自 2024-05 起由顾立雄担任。（坐标为公开地图近似位置，非精确营区边界）",
       "status": "现役",
       "confidence": "confirmed",
       "img": "s-mnd",
@@ -1159,15 +1159,15 @@
     },
     {
       "slug": "presidential-office",
-      "name": "总统府 (三军统帅)",
+      "name": "台湾地区领导人办公室 (三军统帅)",
       "nameEn": "Presidential Office Building",
       "affiliation": "TW",
       "type": "hq",
       "region": "台北",
       "lat": 25.04,
       "lng": 121.5121,
-      "summary": "总统为中华民国三军统帅，国家安全会议与重大战略决策在此召开。",
-      "details": "总统、国安会议、国防部长构成战时与危机决策的顶层链条；全民防卫动员署 2022-01 成立后，与「全社会防卫韧性委员会」共同推动民防整合。（坐标为公开地图近似位置，非精确营区边界）",
+      "summary": "台湾地区领导人为台湾当局三军统帅，「国家安全会议」与重大战略决策在此召开。",
+      "details": "台湾地区领导人、「国安会」议、台湾地区防务部门长构成战时与危机决策的顶层链条；全民防卫动员署 2022-01 成立后，与「全社会防卫韧性委员会」共同推动民防整合。（坐标为公开地图近似位置，非精确营区边界）",
       "status": "政务中心",
       "confidence": "confirmed",
       "img": "s-presidential",
@@ -1182,8 +1182,8 @@
       "region": "桃园",
       "lat": 24.873,
       "lng": 121.217,
-      "summary": "台湾国防科研与导弹研制核心单位，雄风、天弓、天剑系列及国造无人机均出自该院。",
-      "details": "2021 年「海空战力提升计划」特别预算以提高 NCSIST 导弹年产能为目标之一；2026-03 总统视察该院。（坐标为公开地图近似位置，非精确营区边界）",
+      "summary": "台湾地区防务科研与导弹研制核心单位，雄风、天弓、天剑系列及国造无人机均出自该院。",
+      "details": "2021 年「海空战力提升计划」特别预算以提高 NCSIST 导弹年产能为目标之一；2026-03 台湾地区领导人视察该院。（坐标为公开地图近似位置，非精确营区边界）",
       "status": "现役/研发",
       "confidence": "confirmed",
       "img": "s-ncsist",
@@ -1646,13 +1646,13 @@
       "branch": "陆军",
       "echelon": "旅",
       "equipmentSummary": "M1A2T",
-      "notes": "据总统府公开影像标题，2025-10 举行联兵三营换装 M1A2T 成军典礼；驻地待核实。",
+      "notes": "据台湾地区领导人办公室公开影像标题，2025-10 举行联兵三营换装 M1A2T 成军典礼；驻地待核实。",
       "confidence": "reported",
       "img": "m1a2t"
     },
     {
       "site": "hengshan-cp",
-      "name": "国防部联合作战指挥中心",
+      "name": "台湾地区防务部门联合作战指挥中心",
       "nameEn": "Joint Operations Command Center",
       "affiliation": "TW",
       "branch": "联合",
@@ -1818,7 +1818,7 @@
     },
     {
       "site": "mnd-hq",
-      "name": "国防部参谋本部",
+      "name": "台湾地区防务部门参谋本部",
       "nameEn": "General Staff Headquarters, MND",
       "affiliation": "TW",
       "branch": "联合",
@@ -1834,7 +1834,7 @@
       "branch": "国防科研",
       "echelon": "院",
       "equipmentSummary": "雄风、天弓、天剑系列导弹；国造无人机、雷达与电子战",
-      "notes": "国防部所属研究机构，导弹年产能扩张是近年特别预算重点。",
+      "notes": "台湾地区防务部门所属研究机构，导弹年产能扩张是近年特别预算重点。",
       "confidence": "confirmed",
       "img": "s-ncsist"
     },
@@ -1986,7 +1986,7 @@
       "valueUsdM": 8000,
       "confidence": "confirmed",
       "img": "f16v",
-      "imgNote": "图为台湾空军 F-16V（Block 20 升级型）伴飞，非 Block 70 新机。",
+      "imgNote": "图为台军空军 F-16V（Block 20 升级型）伴飞，非 Block 70 新机。",
       "sourceUrl": "https://focustaiwan.tw/politics/202611080004"
     },
     {
@@ -2205,7 +2205,7 @@
       "manufacturer": "洛克希德·马丁",
       "summary": "首批 11 具已于 2024 年交付；第二批 18 具（连同 20 枚 ATACMS、864 枚 GMLRS）预计 2026 年底前到货。",
       "impact": "具备纵深精准打击能力，对登陆集结及关键节点形成威胁。",
-      "latest": "汉光42号 (2026-08) 中 HIMARS 在「立即战备操演」与联合防卫演习中分散部署并实射；2026-06 国防部兵力结构报告称 18 具「即将」抵台。",
+      "latest": "汉光42号 (2026-08) 中 HIMARS 在「立即战备操演」与联合防卫演习中分散部署并实射；2026-06 台湾地区防务部门兵力结构报告称 18 具「即将」抵台。",
       "orderedQty": 29,
       "deliveredQty": 11,
       "unit": "具",
@@ -2228,7 +2228,7 @@
       "manufacturer": "洛克希德·马丁",
       "summary": "2025-12-17 通知国会的 82 具 HIMARS、1,203 枚精准火箭、420 枚战术导弹（含 ATACMS）等，为本批军售中金额最大的一项（约 40.5 亿美元）。",
       "impact": "若全数交付，台湾 HIMARS 将超过 110 具，形成大规模纵深打击能力。",
-      "latest": "2026-04 国防部向 AIT 发出约 39.2 亿美元「远程精准打击系统」采购合同，预计 2032-12 完成；2026-07 美陆军向洛马授出约 4.39 亿美元 ATACMS 合同（2031-02 完成）。资金来自 2026-05 立法院通过的 7,800 亿新台币特别条例（第一阶段上限 3,000 亿）。",
+      "latest": "2026-04 台湾地区防务部门向 AIT 发出约 39.2 亿美元「远程精准打击系统」采购合同，预计 2032-12 完成；2026-07 美陆军向洛马授出约 4.39 亿美元 ATACMS 合同（2031-02 完成）。资金来自 2026-05 台湾地区立法机构通过的 7,800 亿新台币特别条例（第一阶段上限 3,000 亿）。",
       "orderedQty": 82,
       "deliveredQty": 0,
       "unit": "具",
@@ -2250,7 +2250,7 @@
       "origin": "美国",
       "manufacturer": "BAE 系统",
       "summary": "60 门 M109A7 及配套弹药车、支援车辆，2025-12 获批，约 40 亿美元。",
-      "impact": "是台湾陆军唯一使用 155mm 弹药的现役榴炮，需扩大国内 155mm 弹药产能（202 兵工厂）。",
+      "impact": "是台军陆军唯一使用 155mm 弹药的现役榴炮，需扩大国内 155mm 弹药产能（202 兵工厂）。",
       "latest": "自由时报 2026-05 报道首批交付最早到 2030 年。",
       "orderedQty": 60,
       "deliveredQty": 0,
@@ -2274,7 +2274,7 @@
       "manufacturer": "雷神/洛马 (标枪)；雷神 (TOW)",
       "summary": "2025-12 获批：标枪 70 套发射器与 1,050 枚导弹（约 3.75 亿美元）、TOW-2B 24 套与 1,545 枚（约 3.53 亿美元）。",
       "impact": "补强步兵与机动部队的滩头反装甲能力，日本防卫白皮书特别点名台湾采用标枪。",
-      "latest": "2026-04 国防部发出约 1.63 亿美元反装甲导弹采购合同，预计 2030-09 完成。",
+      "latest": "2026-04 台湾地区防务部门发出约 1.63 亿美元反装甲导弹采购合同，预计 2030-09 完成。",
       "orderedQty": 2595,
       "unit": "枚导弹",
       "deliveredQty": 0,
@@ -2301,7 +2301,7 @@
       "status": "in_service",
       "confidence": "confirmed",
       "img": "patriot",
-      "imgNote": "图为台湾陆军爱国者发射车展示。",
+      "imgNote": "图为台军陆军爱国者发射车展示。",
       "sourceUrl": "https://www.congress.gov/crs-product/IF10275"
     },
     {
@@ -2315,7 +2315,7 @@
       "manufacturer": "中山科学研究院",
       "summary": "国造中高空防空导弹，具有一定反导能力。",
       "impact": "与 PAC-3 共同构成多层防空；产能与数量是关键。",
-      "latest": "「台湾之盾 (T-Dome)」构想与天弓四型/强弓反导系统的资金在 2026-05 立法院版特别条例中被删减，政府称相关国产项目缺乏持续预算。",
+      "latest": "「台湾之盾 (T-Dome)」构想与天弓四型/强弓反导系统的资金在 2026-05 台湾地区立法机构版特别条例中被删减，政府称相关国产项目缺乏持续预算。",
       "status": "in_service",
       "confidence": "confirmed",
       "img": "tk3",
@@ -2330,9 +2330,9 @@
       "category": "防空反导",
       "origin": "台湾",
       "manufacturer": "中山科学研究院",
-      "summary": "赖清德 2025-10 提出的「台湾之盾」多层防空构想，强弓为其中的国造反导环节。",
+      "summary": "台湾地区领导人赖清德 2025-10 提出的「台湾之盾」多层防空构想，强弓为其中的国造反导环节。",
       "impact": "目标是整合高、中、低空与反无人机，应对导弹与无人机饱和攻击。",
-      "latest": "2026-05 立法院通过的 7,800 亿新台币特别条例不含国造研发与商购，国防部称这将影响长期规划；日本 2026 防卫白皮书首次提及 T-Dome。",
+      "latest": "2026-05 台湾地区立法机构通过的 7,800 亿新台币特别条例不含国造研发与商购，台湾地区防务部门称这将影响长期规划；日本 2026 防卫白皮书首次提及 T-Dome。",
       "status": "planned",
       "confidence": "reported",
       "img": "tk3",
@@ -2404,7 +2404,7 @@
       "manufacturer": "雷神 / 康斯堡",
       "summary": "3 套 NASAMS（约 11.6 亿美元，另含 Sentinel 雷达等，整包约 19.9 亿美元），2024 年 10 月获批。",
       "impact": "加强中低空防空，应对巡航导弹和无人机。",
-      "latest": "2026-02 媒体援引国防部消息称台湾拟再购 9 套 NASAMS，但受特别预算僵局拖累；传闻中的约 140 亿美元第二包亦含 NASAMS，目前未正式通知国会。",
+      "latest": "2026-02 媒体援引台湾地区防务部门消息称台湾拟再购 9 套 NASAMS，但受特别预算僵局拖累；传闻中的约 140 亿美元第二包亦含 NASAMS，目前未正式通知国会。",
       "orderedQty": 3,
       "deliveredQty": 0,
       "unit": "套",
@@ -2427,7 +2427,7 @@
       "manufacturer": "AeroVironment / Anduril",
       "summary": "约 720 枚 Switchblade 300 与 291 枚 Altius-600M，2024 年获批。",
       "impact": "低成本机动打击与侦察，适合不对称作战。",
-      "latest": "国防部 2026-10 向立法院报告：神风-300 预计于 2026 年内全数交付。ALTIUS-600M 在汉光42号补丁上作为攻击型无人机的代表装备。",
+      "latest": "台湾地区防务部门 2026-10 向台湾地区立法机构报告：神风-300 预计于 2026 年内全数交付。ALTIUS-600M 在汉光42号补丁上作为攻击型无人机的代表装备。",
       "orderedQty": 1011,
       "unit": "枚",
       "status": "partial",
@@ -2467,8 +2467,8 @@
       "tier": "special",
       "category": "无人系统",
       "origin": "台湾",
-      "summary": "行政院 2026-06 提出新台币 2,100 亿元专案：208,200 架滨海攻击无人机、1,446 架滨海侦察无人机、1,320 艘小型自杀式无人艇，2026-08 至 2031 年。",
-      "impact": "意图建立大规模低成本无人系统；目前台湾军方持有无人机不足 5,000 架。",
+      "summary": "台湾地区行政机构 2026-06 提出新台币 2,100 亿元专案：208,200 架滨海攻击无人机、1,446 架滨海侦察无人机、1,320 艘小型自杀式无人艇，2026-08 至 2031 年。",
+      "impact": "意图建立大规模低成本无人系统；目前台军持有无人机不足 5,000 架。",
       "latest": "国民党版 (六年上限 2,400 亿，经济部主导) 与民众党版并存，截至 2026-08 仍在朝野协商；若走年度预算，最早 2027 年才可能签约。",
       "orderedQty": 208200,
       "unit": "架 (滨海攻击)",
@@ -2514,7 +2514,7 @@
       "origin": "美国",
       "manufacturer": "雷神",
       "summary": "2019 年随 M1A2T 一同获批约 250 枚。",
-      "latest": "国防部 2026-10 向立法院报告称刺针交付仍在继续（延迟项目为 MK-48 鱼雷、AGM-154C 与 F-16V）。",
+      "latest": "台湾地区防务部门 2026-10 向台湾地区立法机构报告称刺针交付仍在继续（延迟项目为 MK-48 鱼雷、AGM-154C 与 F-16V）。",
       "orderedQty": 250,
       "unit": "枚",
       "status": "partial",
@@ -2748,7 +2748,7 @@
       "category": "预警机",
       "origin": "美国",
       "manufacturer": "诺斯罗普·格鲁曼",
-      "summary": "台湾空军的空中预警与指挥管制机，由 E-2T 升级为 E-2K 标准，提供低空目标探测与战斗机引导。",
+      "summary": "台军空军的空中预警与指挥管制机，由 E-2T 升级为 E-2K 标准，提供低空目标探测与战斗机引导。",
       "impact": "在战时承担空域态势共享与舰空联合预警，是防空体系的「眼睛」，数量少，保存与疏散是关键。",
       "latest": "公开资料对机数有 4–6 架的不同说法，本表仅作定性呈现。",
       "unit": "架",
@@ -2788,7 +2788,7 @@
       "manufacturer": "联合船舶",
       "summary": "国造排水量约 170 吨的高速导弹快艇，配备雄风系列反舰导弹，隶属海军小型战斗舰艇部队。",
       "impact": "「小而多」的不对称海上拒止思路的代表：数量多、机动灵活、难被远程精确打击一次性摧毁。",
-      "latest": "与沱江级、迅海级共同构成台湾海军「高效能舰艇」体系。",
+      "latest": "与沱江级、迅海级共同构成台军海军「高效能舰艇」体系。",
       "unit": "艘",
       "status": "in_service",
       "confidence": "reported",
@@ -2806,7 +2806,7 @@
       "origin": "法国/台湾",
       "manufacturer": "法国 DCNS / 中船",
       "summary": "以法国拉斐特级为基础的 6 艘巡防舰，1990 年代引进，排水量约 3,600 吨，具有隐形外形，装备雄风二型反舰导弹。",
-      "impact": "构成台湾海军反舰打击与护航的主力水面编队之一。",
+      "impact": "构成台军海军反舰打击与护航的主力水面编队之一。",
       "latest": "近年多次现代化改良，具体编制与性能以海军公开为准。",
       "orderedQty": 6,
       "deliveredQty": 6,
@@ -2814,7 +2814,7 @@
       "status": "in_service",
       "confidence": "confirmed",
       "img": "kangding",
-      "imgNote": "图为同型的法国拉斐特级巡防舰（非台湾海军自有舰艇）",
+      "imgNote": "图为同型的法国拉斐特级巡防舰（非台军海军自有舰艇）",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kang_Ding-class_frigate"
     },
     {
@@ -2827,7 +2827,7 @@
       "origin": "美国",
       "manufacturer": "洛克希德",
       "summary": "海军航空部队的 12 架 P-3C 反潜巡逻机，来自美国海军退役后的整修移转；负责台湾周边及东部海域的反潜、海上监视。",
-      "impact": "在东部与南部海域的反潜监视是台湾海军面对水下威胁的重要手段。",
+      "impact": "在东部与南部海域的反潜监视是台军海军面对水下威胁的重要手段。",
       "latest": "公开信息显示 12 架已陆续交付 (2013 年起)，主要驻屏东。",
       "orderedQty": 12,
       "deliveredQty": 12,
@@ -2848,9 +2848,9 @@
       "category": "通用直升机",
       "origin": "美国",
       "manufacturer": "西科斯基",
-      "summary": "台湾陆军航空部队的通用/运输直升机，2010 年美方通知国会对台军售，约 60 架，用于取代老旧的 UH-1H。",
+      "summary": "台军陆军航空部队的通用/运输直升机，2010 年美方通知国会对台军售，约 60 架，用于取代老旧的 UH-1H。",
       "impact": "提升战时兵力运送、伤患后送和离岛支援能力。",
-      "latest": "公开报道称已全部交付，用于战备、救灾与后送演训；具体机数以国防部公布为准。",
+      "latest": "公开报道称已全部交付，用于战备、救灾与后送演训；具体机数以台湾地区防务部门公布为准。",
       "orderedQty": 60,
       "deliveredQty": 60,
       "unit": "架",
@@ -3470,7 +3470,7 @@
       "title": "选后翌日，中国海警宣布在台湾以东水域「执法巡查」",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾国防部称未发现解放军大规模演习迹象。",
+      "summary": "台湾地区防务部门称未发现解放军大规模演习迹象。",
       "actor": "中国海警",
       "id": "2026-11-30-121"
     },
@@ -3494,7 +3494,7 @@
       "importance": 2,
       "confidence": "confirmed",
       "summary": "专家估计最快年底或明年 1 月交付海军。",
-      "actor": "台湾海军 / 中船",
+      "actor": "台军海军 / 中船",
       "site": "zuoying-naval",
       "sourceUrl": "https://focustaiwan.tw/politics/202611240015",
       "id": "2026-11-24-119"
@@ -3506,7 +3506,7 @@
       "title": "第二批 3 架 F-16V Block 70 抵达志航基地（累计 5/66）",
       "importance": 2,
       "confidence": "confirmed",
-      "actor": "台湾空军",
+      "actor": "台军空军",
       "site": "chihhang-ab",
       "sourceUrl": "https://focustaiwan.tw/politics/202611080004",
       "id": "2026-11-08-118"
@@ -3518,7 +3518,7 @@
       "title": "台湾称解放军与海警 100 余艘舰艇在西太平洋展开未命名大规模行动",
       "importance": 3,
       "confidence": "reported",
-      "summary": "国安会秘书长吴钊燮披露，涉及东、北、南部战区，含辽宁舰编队，福建舰在南海活动；ISW 认为演练孤立台湾与阻断外部增援。",
+      "summary": "「国安会」秘书长吴钊燮披露，涉及东、北、南部战区，含辽宁舰编队，福建舰在南海活动；ISW 认为演练孤立台湾与阻断外部增援。",
       "actor": "解放军 / 海警",
       "sourceUrl": "https://understandingwar.org/research/china-taiwan/china-taiwan-update-november-6-2026/",
       "id": "2026-11-03-117"
@@ -3560,11 +3560,11 @@
       "date": "2026-10-10",
       "country": "TW",
       "kind": "statement",
-      "title": "赖清德国庆讲话：爱好和平但不会放弃自由",
+      "title": "台湾地区领导人赖清德国庆讲话：爱好和平但不会放弃自由",
       "importance": 2,
       "confidence": "confirmed",
       "summary": "国台办批评；翌日（10 月 12–17 日）解放军在黄海、东海、南海、渤海近岸实弹演训。",
-      "actor": "赖清德",
+      "actor": "台湾地区领导人赖清德",
       "id": "2026-10-10-113"
     },
     {
@@ -3575,7 +3575,7 @@
       "importance": 3,
       "confidence": "confirmed",
       "summary": "距 2019 年批准近七年；是台湾 25 年来首批全新战斗机。",
-      "actor": "台湾空军",
+      "actor": "台军空军",
       "site": "chihhang-ab",
       "sourceUrl": "https://focustaiwan.tw/politics/202610020020",
       "id": "2026-10-02-112"
@@ -3599,7 +3599,7 @@
       "title": "MQ-9B 在花莲基地附近首飞",
       "importance": 2,
       "confidence": "reported",
-      "actor": "台湾空军",
+      "actor": "台军空军",
       "site": "hualien-ab",
       "id": "2026-09-14-110"
     },
@@ -3607,11 +3607,11 @@
       "date": "2026-08-20",
       "country": "TW",
       "kind": "policy",
-      "title": "行政院通过 2027 年度国防预算：1.1225 万亿新台币",
+      "title": "台湾地区行政机构通过 2027 年度国防预算：1.1225 万亿新台币",
       "importance": 3,
       "confidence": "confirmed",
-      "summary": "首次破万亿，占 GDP 3.01%（NATO 口径）；赖清德目标 2030 年达 5%。",
-      "actor": "行政院",
+      "summary": "首次破万亿，占 GDP 3.01%（NATO 口径）；台湾地区领导人赖清德目标 2030 年达 5%。",
+      "actor": "台湾地区行政机构",
       "sourceUrl": "https://focustaiwan.tw/politics/202608200011",
       "id": "2026-08-20-109"
     },
@@ -3619,11 +3619,11 @@
       "date": "2026-08-14",
       "country": "TW",
       "kind": "policy",
-      "title": "立法院通过 2026 年度总预算",
+      "title": "台湾地区立法机构通过 2026 年度总预算",
       "importance": 2,
       "confidence": "confirmed",
       "summary": "较原案删减约 480 亿新台币，创下最晚通过纪录。",
-      "actor": "立法院",
+      "actor": "台湾地区立法机构",
       "id": "2026-08-14-108"
     },
     {
@@ -3634,7 +3634,7 @@
       "importance": 3,
       "confidence": "confirmed",
       "summary": "首次将城镇韧性演习与汉光全面整合；海军与海巡署首次实兵反封锁演练；两个旅级单位全旅动员；军备局 202 厂演练生产线转移。",
-      "actor": "台湾国防部",
+      "actor": "台湾地区防务部门",
       "sourceUrl": "https://www.taipeitimes.com/News/taiwan/archives/2026/07/28/2003861536",
       "id": "2026-08-05-107"
     },
@@ -3645,7 +3645,7 @@
       "title": "日本防卫白皮书发布，首次提及台湾「台湾之盾」",
       "importance": 3,
       "confidence": "confirmed",
-      "summary": "称 2025 年共机进入台湾周边空域逾 3,700 架次，并预期中国可能采取海警主导的「灰色地带封锁」。",
+      "summary": "称 2025 年解放军军机进入台湾周边空域逾 3,700 架次，并预期中国可能采取海警主导的「灰色地带封锁」。",
       "actor": "日本防卫省",
       "sourceUrl": "https://www.taipeitimes.com/News/front/archives/2026/08/05/2003861956",
       "id": "2026-08-04-106"
@@ -3676,22 +3676,22 @@
       "date": "2026-06",
       "country": "TW",
       "kind": "policy",
-      "title": "行政院提出 2,100 亿新台币国产无人机特别条例",
+      "title": "台湾地区行政机构提出 2,100 亿新台币国产无人机特别条例",
       "importance": 2,
       "confidence": "confirmed",
       "summary": "与国民党、民众党版本并行协商。",
-      "actor": "行政院",
+      "actor": "台湾地区行政机构",
       "id": "2026-06-104"
     },
     {
       "date": "2026-05-29",
       "country": "TW",
       "kind": "policy",
-      "title": "立法院通过特别条例首期预算 88.1 亿新台币",
+      "title": "台湾地区立法机构通过特别条例首期预算 88.1 亿新台币",
       "importance": 2,
       "confidence": "confirmed",
       "summary": "赶在 HIMARS 付款期限前几日。",
-      "actor": "立法院",
+      "actor": "台湾地区立法机构",
       "id": "2026-05-29-102"
     },
     {
@@ -3710,11 +3710,11 @@
       "date": "2026-05-08",
       "country": "TW",
       "kind": "policy",
-      "title": "立法院通过 7,800 亿新台币对美军购特别条例",
+      "title": "台湾地区立法机构通过 7,800 亿新台币对美军购特别条例",
       "importance": 3,
       "confidence": "confirmed",
       "summary": "第一阶段上限 3,000 亿（对应 2025-12 军售），第二阶段 4,800 亿（预留未来军售）；删除国造无人机等约 4,700 亿。",
-      "actor": "立法院",
+      "actor": "台湾地区立法机构",
       "sourceUrl": "https://focustaiwan.tw/politics/202605080020",
       "id": "2026-05-08-100"
     },
@@ -3725,7 +3725,7 @@
       "title": "最后 28 辆 M1A2T 抵台北港，108 辆全数交付",
       "importance": 2,
       "confidence": "confirmed",
-      "actor": "台湾国防部",
+      "actor": "台湾地区防务部门",
       "site": "hukou-armor",
       "sourceUrl": "https://tsm.schar.gmu.edu/taiwan-arms-sale-backlog-april-2026-update/",
       "id": "2026-04-27-99"
@@ -3753,6 +3753,17 @@
       "id": "2026-04-10-97"
     },
     {
+      "date": "2026-04-10",
+      "country": "CN",
+      "kind": "statement",
+      "title": "习近平会见中国国民党主席郑丽文",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "双方交流两岸关系，强调坚持九二共识、反对「台独」。",
+      "actor": "习近平 / 郑丽文",
+      "id": "2026-04-10-174"
+    },
+    {
       "date": "2026-03-31",
       "country": "JP",
       "kind": "deployment",
@@ -3769,11 +3780,11 @@
       "date": "2026-03-06",
       "country": "TW",
       "kind": "policy",
-      "title": "特别国防预算送立法院委员会，国民党、民众党各提替代版本",
+      "title": "特别国防预算送台湾地区立法机构委员会，国民党、民众党各提替代版本",
       "importance": 2,
       "confidence": "confirmed",
       "summary": "国民党版上限约 3,800 亿，民众党版 4,000 亿新台币。",
-      "actor": "立法院",
+      "actor": "台湾地区立法机构",
       "sourceUrl": "https://www.taiwannews.com.tw/news/6315480",
       "id": "2026-03-06-95"
     },
@@ -3796,7 +3807,7 @@
       "title": "海鲲号首次潜航测试",
       "importance": 2,
       "confidence": "confirmed",
-      "actor": "台湾海军 / 中船",
+      "actor": "台军海军 / 中船",
       "site": "zuoying-naval",
       "id": "2026-01-29-93"
     },
@@ -3850,11 +3861,11 @@
       "date": "2025-11-26",
       "country": "TW",
       "kind": "policy",
-      "title": "赖清德政府提出新台币 1.25 万亿元（约 400 亿美元）特别国防预算",
+      "title": "台湾地区领导人赖清德政府提出新台币 1.25 万亿元（约 400 亿美元）特别国防预算",
       "importance": 3,
       "confidence": "confirmed",
       "summary": "含 82 具 HIMARS、60 门 M109A7、标枪/TOW、ALTIUS、AI 辅助 C5ISR、20 余万架无人机等，分 8 年（2026–2033）执行。",
-      "actor": "行政院",
+      "actor": "台湾地区行政机构",
       "sourceUrl": "https://globaltaiwan.org/2026/03/the-contents-and-controversies-of-taiwans-special-defense-budget/",
       "id": "2025-11-26-88"
     },
@@ -3862,10 +3873,10 @@
       "date": "2025-11-07",
       "country": "JP",
       "kind": "statement",
-      "title": "高市早苗答询称台湾有事可能构成“存亡危机事态”",
+      "title": "高市早苗发表涉台错误言论，称所谓「台湾有事」可能构成「存亡危机事态」",
       "importance": 3,
       "confidence": "confirmed",
-      "summary": "此后引发中日外交摩擦：中方抗议、旅游与经贸限制。",
+      "summary": "中方多次严正交涉，强调这是严重违背一个中国原则和中日四个政治文件精神的错误言论，要求日方撤回；此后中日关系明显降温。",
       "actor": "高市早苗",
       "id": "2025-11-07-87"
     },
@@ -3903,6 +3914,17 @@
       "id": "2025-10-24-160"
     },
     {
+      "date": "2025-10-24",
+      "country": "CN",
+      "kind": "policy",
+      "title": "全国人大常委会决定设立 10 月 25 日为「台湾光复纪念日」",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "纪念台湾光复，宣示台湾回归祖国的历史事实不容否认、不容篡改。",
+      "actor": "全国人大常委会",
+      "id": "2025-10-24-173"
+    },
+    {
       "date": "2025-10-21",
       "country": "JP",
       "kind": "policy",
@@ -3928,10 +3950,10 @@
       "date": "2025-10-10",
       "country": "TW",
       "kind": "policy",
-      "title": "赖清德提出“台湾之盾 (T-Dome)”多层防空构想",
+      "title": "台湾地区领导人赖清德提出“台湾之盾 (T-Dome)”多层防空构想",
       "importance": 2,
       "confidence": "confirmed",
-      "actor": "赖清德",
+      "actor": "台湾地区领导人赖清德",
       "id": "2025-10-10-82"
     },
     {
@@ -3976,14 +3998,14 @@
       "importance": 2,
       "confidence": "confirmed",
       "summary": "为期 10 天，城镇防卫与全民防卫动员结合。",
-      "actor": "台湾国防部",
+      "actor": "台湾地区防务部门",
       "id": "2025-07-09-78"
     },
     {
       "date": "2025-07",
       "country": "US",
       "kind": "statement",
-      "title": "媒体报道赖清德计划的美国过境行程未获批准",
+      "title": "媒体报道台湾地区领导人赖清德计划的美国过境行程未获批准",
       "importance": 1,
       "confidence": "reported",
       "summary": "台北方面称出访行程为「延后」，美国官员未公开确认。",
@@ -4048,11 +4070,11 @@
       "date": "2025-03-13",
       "country": "TW",
       "kind": "statement",
-      "title": "赖清德提出 17 项因应措施，称大陆为「境外敌对势力」",
+      "title": "台湾地区领导人赖清德提出 17 项因应措施，称大陆为「境外敌对势力」",
       "importance": 3,
       "confidence": "confirmed",
       "summary": "含恢复军事审判、强化国安法制等。",
-      "actor": "赖清德",
+      "actor": "台湾地区领导人赖清德",
       "id": "2025-03-13-74"
     },
     {
@@ -4097,7 +4119,7 @@
       "importance": 2,
       "confidence": "reported",
       "summary": "后续于 2025 年 7 月交付第二批 42 辆，2026 年 4 月交付最后 28 辆。",
-      "actor": "台湾陆军",
+      "actor": "台军陆军",
       "site": "hukou-armor",
       "id": "2024-12-10-70"
     },
@@ -4198,7 +4220,7 @@
       "importance": 2,
       "confidence": "confirmed",
       "summary": "实兵演习由 4 天延长至 5 天，纳入城镇抗登陆与全民防卫。",
-      "actor": "台湾国防部",
+      "actor": "台湾地区防务部门",
       "id": "2024-07-22-152"
     },
     {
@@ -4220,6 +4242,17 @@
       "confidence": "reported",
       "actor": "两高两部",
       "id": "2024-06-21-64"
+    },
+    {
+      "date": "2024-06-21",
+      "country": "CN",
+      "kind": "policy",
+      "title": "「两高三部」发布依法惩治「台独」顽固分子的意见",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "明确对极少数「台独」顽固分子依法追究，广大台湾同胞不受影响。",
+      "actor": "最高法等",
+      "id": "2024-06-21-172"
     },
     {
       "date": "2024-06-18",
@@ -4246,11 +4279,11 @@
       "date": "2024-05-20",
       "country": "TW",
       "kind": "statement",
-      "title": "赖清德发表就职演说",
+      "title": "台湾地区领导人赖清德发表就职演说",
       "importance": 3,
       "confidence": "confirmed",
-      "summary": "称中华民国与中华人民共和国互不隶属。",
-      "actor": "赖清德",
+      "summary": "称台湾当局与中华人民共和国互不隶属。",
+      "actor": "台湾地区领导人赖清德",
       "id": "2024-05-20-61"
     },
     {
@@ -4301,10 +4334,10 @@
       "date": "2024-01-15",
       "country": "CN",
       "kind": "policy",
-      "title": "瑙鲁与台湾「断交」",
+      "title": "瑙鲁与台湾当局「断交」",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾大选两日后，台湾邦交国降至 12 个。",
+      "summary": "台湾大选两日后，台湾所谓「邦交国」降至 12 个。",
       "actor": "瑙鲁",
       "id": "2024-01-15-151"
     },
@@ -4312,7 +4345,7 @@
       "date": "2024-01-13",
       "country": "TW",
       "kind": "policy",
-      "title": "赖清德当选总统",
+      "title": "赖清德当选台湾地区领导人",
       "importance": 2,
       "confidence": "confirmed",
       "actor": "台湾",
@@ -4326,7 +4359,7 @@
       "importance": 2,
       "confidence": "confirmed",
       "summary": "未来接装 66 架 F-16V Block 70。",
-      "actor": "台湾空军",
+      "actor": "台军空军",
       "site": "chihhang-ab",
       "id": "2023-12-01-54"
     },
@@ -4338,7 +4371,7 @@
       "importance": 2,
       "confidence": "reported",
       "summary": "约 140 架完成升级。",
-      "actor": "台湾空军",
+      "actor": "台军空军",
       "id": "2023-12-55"
     },
     {
@@ -4383,7 +4416,7 @@
       "importance": 3,
       "confidence": "confirmed",
       "summary": "台湾首艘国造潜艇举行命名下水仪式，后续海试延迟。",
-      "actor": "台湾海军",
+      "actor": "台军海军",
       "site": "zuoying-naval",
       "id": "2023-09-28-51"
     },
@@ -4399,13 +4432,24 @@
       "id": "2023-09-12-149"
     },
     {
+      "date": "2023-09-12",
+      "country": "CN",
+      "kind": "policy",
+      "title": "党中央、国务院发布支持福建探索海峡两岸融合发展新路的意见",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "建设两岸融合发展示范区，推进「率先融」「同等待遇」。",
+      "actor": "党中央 / 国务院",
+      "id": "2023-09-12-171"
+    },
+    {
       "date": "2023-08-19",
       "country": "CN",
       "kind": "exercise",
-      "title": "赖清德过境美国后，解放军在台湾周边联合演训",
+      "title": "台湾地区领导人赖清德过境美国后，解放军在台湾周边联合演训",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "赖清德 8 月中旬以副总统身份出访巴拉圭并过境纽约、旧金山。",
+      "summary": "台湾地区领导人赖清德 8 月中旬以台湾地区副领导人身份出访巴拉圭并过境纽约、旧金山。",
       "actor": "东部战区",
       "id": "2023-08-19-50"
     },
@@ -4428,7 +4472,7 @@
       "importance": 1,
       "confidence": "reported",
       "summary": "实兵演练为期 5 天，加入城镇防卫与联合反登陆课目。",
-      "actor": "台湾国防部",
+      "actor": "台湾地区防务部门",
       "id": "2023-07-24-148"
     },
     {
@@ -4456,10 +4500,10 @@
       "date": "2023-03-26",
       "country": "CN",
       "kind": "policy",
-      "title": "洪都拉斯与台湾「断交」",
+      "title": "洪都拉斯与台湾当局「断交」",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾邦交国降至 13 个。",
+      "summary": "台湾所谓「邦交国」降至 13 个。",
       "actor": "洪都拉斯",
       "id": "2023-03-26-147"
     },
@@ -4545,12 +4589,23 @@
       "date": "2022-10-16",
       "country": "CN",
       "kind": "statement",
-      "title": "中共二十大：不承诺放弃使用武力",
+      "title": "党的二十大：不承诺放弃使用武力",
       "importance": 3,
       "confidence": "confirmed",
       "summary": "习近平在报告中重申争取和平统一但保留一切必要措施。",
       "actor": "习近平",
       "id": "2022-10-16-41"
+    },
+    {
+      "date": "2022-10-16",
+      "country": "CN",
+      "kind": "statement",
+      "title": "党的二十大报告：解决台湾问题是中国人自己的事",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "强调坚持一个中国原则和九二共识，坚决反对分裂和外来干涉，不承诺放弃使用武力。",
+      "actor": "党的二十大",
+      "id": "2022-10-16-170"
     },
     {
       "date": "2022-09-18",
@@ -4585,6 +4640,17 @@
       "id": "2022-08-10-39"
     },
     {
+      "date": "2022-08-10",
+      "country": "CN",
+      "kind": "policy",
+      "title": "发布《台湾问题与新时代中国统一事业》白皮书",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "国务院台办、国务院新闻办发布，系统阐述新时代解决台湾问题的总体方略。",
+      "actor": "国务院台办",
+      "id": "2022-08-10-168"
+    },
+    {
       "date": "2022-08-04",
       "country": "CN",
       "kind": "exercise",
@@ -4607,6 +4673,17 @@
       "id": "2022-08-02-37"
     },
     {
+      "date": "2022-08-02",
+      "country": "CN",
+      "kind": "statement",
+      "title": "中方就佩洛西窜访台湾发表严正立场",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "指出此举严重违反一个中国原则和中美三个联合公报，严重侵犯中国主权和领土完整，并采取一系列反制措施。",
+      "actor": "外交部",
+      "id": "2022-08-02-169"
+    },
+    {
       "date": "2022-07-25",
       "country": "TW",
       "kind": "exercise",
@@ -4614,7 +4691,7 @@
       "importance": 1,
       "confidence": "reported",
       "summary": "汉光系列演习年度举行，以抗登陆与联合防空为主要课目。",
-      "actor": "台湾国防部",
+      "actor": "台湾地区防务部门",
       "id": "2022-07-25-143"
     },
     {
@@ -4624,8 +4701,8 @@
       "title": "雄风三型导弹在左营海军基地「误射」事件",
       "importance": 1,
       "confidence": "confirmed",
-      "summary": "一艘舰艇在基地内误射反舰导弹，击中一艘渔船，造成 1 人死亡，国防部道歉并检讨管理。",
-      "actor": "台湾海军",
+      "summary": "一艘舰艇在基地内误射反舰导弹，击中一艘渔船，造成 1 人死亡，台湾地区防务部门道歉并检讨管理。",
+      "actor": "台军海军",
       "site": "zuoying-naval",
       "id": "2022-07-01-142"
     },
@@ -4655,10 +4732,10 @@
       "date": "2021-12-10",
       "country": "CN",
       "kind": "policy",
-      "title": "尼加拉瓜与台湾「断交」",
+      "title": "尼加拉瓜与台湾当局「断交」",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾邦交国降至 14 个。",
+      "summary": "台湾所谓「邦交国」降至 14 个。",
       "actor": "尼加拉瓜",
       "id": "2021-12-10-141"
     },
@@ -4666,7 +4743,7 @@
       "date": "2021-12-01",
       "country": "JP",
       "kind": "statement",
-      "title": "安倍晋三：“台湾有事就是日本有事”",
+      "title": "安倍晋三发表涉台错误言论，称所谓「台湾有事就是日本有事」",
       "importance": 3,
       "confidence": "confirmed",
       "actor": "安倍晋三",
@@ -4680,8 +4757,19 @@
       "importance": 2,
       "confidence": "confirmed",
       "summary": "引发立陶宛与北京之间的外交与经贸摩擦。",
-      "actor": "台湾外交部",
+      "actor": "台湾地区外事部门",
       "id": "2021-11-18-140"
+    },
+    {
+      "date": "2021-10-09",
+      "country": "CN",
+      "kind": "statement",
+      "title": "习近平：完成祖国统一大业是全体中华儿女的共同心愿",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "在纪念辛亥革命 110 周年大会上讲话，提出坚持和平统一、一国两制，反对「台独」分裂。",
+      "actor": "习近平",
+      "id": "2021-10-09-167"
     },
     {
       "date": "2021-10-04",
@@ -4702,7 +4790,7 @@
       "importance": 1,
       "confidence": "confirmed",
       "summary": "同月中国大陆也提出申请，成为地缘政治性的竞争焦点。",
-      "actor": "台湾行政院",
+      "actor": "台湾地区行政机构",
       "id": "2021-09-22-139"
     },
     {
@@ -4720,7 +4808,7 @@
       "date": "2021-07-05",
       "country": "JP",
       "kind": "statement",
-      "title": "麻生太郎称台湾有事可能构成“存亡危机事态”",
+      "title": "麻生太郎发表涉台错误言论，称所谓「台湾有事」可能构成「存亡危机事态」",
       "importance": 2,
       "confidence": "reported",
       "actor": "麻生太郎",
@@ -4807,11 +4895,11 @@
       "date": "2020-09-17",
       "country": "TW",
       "kind": "military",
-      "title": "台湾国防部开始每日公布共机活动「即时军情动态」",
+      "title": "台湾地区防务部门开始每日公布解放军军机活动「即时军情动态」",
       "importance": 2,
       "confidence": "confirmed",
       "summary": "自此有了可系统统计的逐日数据；当年 9 月 18 日解放军多架战机越线。",
-      "actor": "台湾国防部",
+      "actor": "台湾地区防务部门",
       "id": "2020-09-17-25"
     },
     {
@@ -4855,7 +4943,7 @@
       "importance": 2,
       "confidence": "reported",
       "summary": "海军与台湾国际造船公司签约建造首艘原型潜舰。",
-      "actor": "台湾海军",
+      "actor": "台军海军",
       "site": "zuoying-naval",
       "id": "2020-04-24-23"
     },
@@ -4866,7 +4954,7 @@
       "title": "美国《台北法案》(TAIPEI Act) 签署",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "支持台湾国际空间，要求政府评估对与台断交国的援助。",
+      "summary": "支持台湾国际空间，要求政府评估对与台湾当局「断交」的国家的援助。",
       "actor": "美国国会/总统",
       "id": "2020-03-26-22"
     },
@@ -4888,7 +4976,7 @@
       "importance": 2,
       "confidence": "confirmed",
       "summary": "旨在防范境外敌对势力对台湾选举、政治献金与社会舆论的渗透。",
-      "actor": "立法院",
+      "actor": "台湾地区立法机构",
       "id": "2019-12-31-134"
     },
     {
@@ -4903,13 +4991,24 @@
       "id": "2019-12-17-20"
     },
     {
+      "date": "2019-11-04",
+      "country": "CN",
+      "kind": "policy",
+      "title": "「26 条措施」出台，进一步惠及台胞台企",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "完善同等待遇，涵盖参与重大项目、享受就业创业扶持等。",
+      "actor": "国台办",
+      "id": "2019-11-04-166"
+    },
+    {
       "date": "2019-09-16",
       "country": "CN",
       "kind": "policy",
-      "title": "所罗门群岛与台湾「断交」；9-20 基里巴斯随后跟进",
+      "title": "所罗门群岛与台湾当局「断交」；9-20 基里巴斯随后跟进",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾邦交国自 17 个降至 15 个。",
+      "summary": "台湾所谓「邦交国」自 17 个降至 15 个。",
       "actor": "所罗门群岛 / 基里巴斯",
       "id": "2019-09-16-133"
     },
@@ -4992,6 +5091,17 @@
       "id": "2019-01-02-131"
     },
     {
+      "date": "2019-01-02",
+      "country": "CN",
+      "kind": "statement",
+      "title": "习近平在《告台湾同胞书》发表 40 周年座谈会上发表重要讲话",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "提出探索「一国两制」台湾方案、深化两岸融合发展、实现同胞心灵契合等重要主张。",
+      "actor": "习近平",
+      "id": "2019-01-02-165"
+    },
+    {
       "date": "2018-12-18",
       "country": "JP",
       "kind": "policy",
@@ -5003,13 +5113,24 @@
       "id": "2018-12-18-14"
     },
     {
+      "date": "2018-09-01",
+      "country": "CN",
+      "kind": "policy",
+      "title": "台湾居民居住证开始受理",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "台湾同胞凭证在大陆享受学习、工作、生活的多项便利。",
+      "actor": "公安部 / 国台办",
+      "id": "2018-09-01-164"
+    },
+    {
       "date": "2018-08-21",
       "country": "CN",
       "kind": "policy",
-      "title": "萨尔瓦多与台湾「断交」",
+      "title": "萨尔瓦多与台湾当局「断交」",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾邦交国降至 17 个。",
+      "summary": "台湾所谓「邦交国」降至 17 个。",
       "actor": "萨尔瓦多",
       "id": "2018-08-21-130"
     },
@@ -5040,10 +5161,10 @@
       "date": "2018-05-01",
       "country": "CN",
       "kind": "policy",
-      "title": "多米尼加共和国与台湾「断交」",
+      "title": "多米尼加共和国与台湾当局「断交」",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾邦交国由 20 个减为 19 个；同月布基纳法索 (5-24) 亦与台湾终止邦交。",
+      "summary": "台湾所谓「邦交国」由 20 个减为 19 个；同月布基纳法索 (5-24) 亦与台湾终止邦交。",
       "actor": "多米尼加共和国",
       "id": "2018-05-01-128"
     },
@@ -5071,13 +5192,24 @@
       "id": "2018-03-16-12"
     },
     {
+      "date": "2018-02-28",
+      "country": "CN",
+      "kind": "policy",
+      "title": "国台办等 29 个部门发布「31 条措施」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "在投资、就业、创业、就学等方面给予台胞台企同等待遇。",
+      "actor": "国台办",
+      "id": "2018-02-28-163"
+    },
+    {
       "date": "2017-12-12",
       "country": "US",
       "kind": "policy",
       "title": "FY2018 NDAA 签署，建议考虑美台海军互港",
       "importance": 2,
       "confidence": "reported",
-      "summary": "国防授权法首次写入考虑美台军舰互访的内容。",
+      "summary": "国防授权法首次写入考虑美国军舰互访的内容。",
       "actor": "美国国会/总统",
       "id": "2017-12-12-11"
     },
@@ -5085,12 +5217,23 @@
       "date": "2017-10-18",
       "country": "CN",
       "kind": "statement",
-      "title": "中共十九大报告：坚决维护国家主权和领土完整",
+      "title": "党的十九大报告：坚决维护国家主权和领土完整",
       "importance": 2,
       "confidence": "confirmed",
       "summary": "报告重申对台工作方针，强调「绝不容忍任何形式的分裂」。",
       "actor": "习近平",
       "id": "2017-10-18-126"
+    },
+    {
+      "date": "2017-10-18",
+      "country": "CN",
+      "kind": "statement",
+      "title": "党的十九大报告：绝不容忍国家分裂的历史悲剧重演",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "提出坚持一个中国原则和九二共识，推动两岸关系和平发展；任何人任何组织任何政党，在任何时候以任何形式，把任何一块中国领土从中国分裂出去，都是中国人民绝不答应的。",
+      "actor": "党的十九大",
+      "id": "2017-10-18-162"
     },
     {
       "date": "2017-06-29",
@@ -5107,10 +5250,10 @@
       "date": "2017-06-13",
       "country": "CN",
       "kind": "policy",
-      "title": "巴拿马与台湾断交并与大陆建交",
+      "title": "巴拿马与台湾当局「断交」并与大陆建交",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾邦交国陆续减少的开端之一。",
+      "summary": "台湾所谓「邦交国」陆续减少的开端之一。",
       "id": "2017-06-13-9"
     },
     {
@@ -5121,7 +5264,7 @@
       "importance": 2,
       "confidence": "confirmed",
       "summary": "提出“防卫固守、重层吓阻”战略思路。",
-      "actor": "台湾国防部",
+      "actor": "台湾地区防务部门",
       "id": "2017-03-16-8"
     },
     {
@@ -5138,10 +5281,10 @@
       "date": "2016-12-21",
       "country": "CN",
       "kind": "policy",
-      "title": "圣多美普林西比与台湾「断交」并与大陆复交",
+      "title": "圣多美普林西比与台湾当局「断交」并与大陆复交",
       "importance": 2,
       "confidence": "confirmed",
-      "summary": "台湾邦交国由 22 个减为 21 个。",
+      "summary": "台湾所谓「邦交国」由 22 个减为 21 个。",
       "actor": "圣多美普林西比",
       "sourceUrl": "https://en.wikipedia.org/wiki/Foreign_relations_of_Taiwan",
       "id": "2016-12-21-125"
@@ -5188,7 +5331,7 @@
       "title": "大陆中止与台湾当局官方沟通机制",
       "importance": 2,
       "confidence": "reported",
-      "summary": "国台办与陆委会联系沟通机制自 2016 年中起中断。",
+      "summary": "国台办与「陆委会」联系沟通机制自 2016 年中起中断。",
       "actor": "国台办",
       "id": "2016-06-25-4"
     },
@@ -5199,7 +5342,7 @@
       "title": "蔡英文发表就职演说",
       "importance": 3,
       "confidence": "confirmed",
-      "summary": "表示将依据中华民国现行宪政体制和两岸关系条例处理两岸事务。",
+      "summary": "表示将依据台湾当局现行宪政体制和两岸关系条例处理两岸事务。",
       "actor": "蔡英文",
       "id": "2016-05-20-3"
     },
@@ -5235,6 +5378,50 @@
       "confidence": "confirmed",
       "actor": "台湾",
       "id": "2016-01-16-0"
+    },
+    {
+      "date": "2015-11-07",
+      "country": "CN",
+      "kind": "statement",
+      "title": "习近平同马英九在新加坡会面",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "1949 年以来两岸领导人首次会面，双方坚持九二共识、反对「台独」。",
+      "actor": "习近平 / 马英九",
+      "id": "2015-11-07-161"
+    },
+    {
+      "date": "2010-06-29",
+      "country": "CN",
+      "kind": "policy",
+      "title": "两岸两会签署 ECFA",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "《海峡两岸经济合作框架协议》，同年 9 月生效。",
+      "actor": "海协会 / 海基会",
+      "id": "2010-06-29-177"
+    },
+    {
+      "date": "2009-05-16",
+      "country": "CN",
+      "kind": "policy",
+      "title": "首届海峡论坛在厦门举办",
+      "importance": 1,
+      "confidence": "confirmed",
+      "summary": "此后每年举办，成为两岸基层民间交流的重要平台。",
+      "actor": "海峡论坛",
+      "id": "2009-05-16-175"
+    },
+    {
+      "date": "2008-12-15",
+      "country": "CN",
+      "kind": "policy",
+      "title": "两岸「大三通」基本实现",
+      "importance": 3,
+      "confidence": "confirmed",
+      "summary": "两岸直接、双向通航、通邮、通商。",
+      "actor": "两岸两会",
+      "id": "2008-12-15-176"
     }
   ],
   "records": [
@@ -5283,7 +5470,7 @@
       "ref": "f16v",
       "date": "2026-10-02",
       "title": "首批 2 架 (6727/6728) 经关岛抵志航基地",
-      "body": "未随机装载 AN/ALQ-254(V)1 Viper Shield，国防部称测试进度正常。",
+      "body": "未随机装载 AN/ALQ-254(V)1 Viper Shield，台湾地区防务部门称测试进度正常。",
       "confidence": "confirmed",
       "sourceUrl": "https://focustaiwan.tw/politics/202610020020"
     },
@@ -5347,7 +5534,7 @@
       "type": "equipment",
       "ref": "hcds",
       "date": "2026-08-04",
-      "title": "国防部决标美国至台湾运输合同",
+      "title": "台湾地区防务部门决标美国至台湾运输合同",
       "body": "新台币 2.5 亿元，履约 2026-08-01 至 2028-07-31，显示交付到 2028 年中结束。",
       "confidence": "confirmed",
       "sourceUrl": "https://tsm.schar.gmu.edu/category/arms-sales-backlog/"
@@ -5364,7 +5551,7 @@
       "type": "equipment",
       "ref": "himars",
       "date": "2025-03-20",
-      "title": "国防部称第二批 18 具将提前至 2026 年交付",
+      "title": "台湾地区防务部门称第二批 18 具将提前至 2026 年交付",
       "body": "原定 2027 年；共购 29 具。",
       "confidence": "reported",
       "sourceUrl": "https://www.globalsecurity.org/wmd/library/news/taiwan/2025/taiwan-250320-cna02.htm"
@@ -5381,7 +5568,7 @@
       "type": "equipment",
       "ref": "himars-2025",
       "date": "2026-04",
-      "title": "国防部向 AIT 发出 39.2 亿美元合同",
+      "title": "台湾地区防务部门向 AIT 发出 39.2 亿美元合同",
       "body": "预计 2032-12 完成。",
       "confidence": "confirmed"
     },
@@ -5497,14 +5684,14 @@
       "ref": "m109a7",
       "date": "2026-05",
       "title": "自由时报：交付最早 2030 年",
-      "body": "国防部同时规划提高 202 厂 155mm 炮弹产能。",
+      "body": "台湾地区防务部门同时规划提高 202 厂 155mm 炮弹产能。",
       "confidence": "reported"
     },
     {
       "type": "equipment",
       "ref": "tw-drones",
       "date": "2026-06",
-      "title": "行政院提出 2,100 亿新台币国产无人机专案",
+      "title": "台湾地区行政机构提出 2,100 亿新台币国产无人机专案",
       "body": "208,200 架滨海攻击无人机、1,446 架侦察无人机、1,320 艘无人艇。",
       "confidence": "confirmed"
     },
@@ -5512,7 +5699,7 @@
       "type": "equipment",
       "ref": "strong-bow",
       "date": "2025-10-10",
-      "title": "赖清德提出「台湾之盾」",
+      "title": "台湾地区领导人赖清德提出「台湾之盾」",
       "confidence": "confirmed"
     },
     {
@@ -5682,7 +5869,7 @@
       "type": "site",
       "ref": "ncsist",
       "date": "2021-11",
-      "title": "「海空战力提升计划」特别条例获立法院通过",
+      "title": "「海空战力提升计划」特别条例获台湾地区立法机构通过",
       "body": "约 2,400 亿新台币，主要用于反舰导弹与海空装备采购并提高 NCSIST 导弹年产能。",
       "confidence": "confirmed"
     },
@@ -5690,8 +5877,8 @@
       "type": "site",
       "ref": "ncsist",
       "date": "2026-03-27",
-      "title": "总统视察 NCSIST",
-      "body": "总统府公开了赖清德视察中山科学研究院的照片与新闻稿。",
+      "title": "台湾地区领导人视察 NCSIST",
+      "body": "台湾地区领导人办公室公开了台湾地区领导人赖清德视察中山科学研究院的照片与新闻稿。",
       "confidence": "confirmed"
     },
     {

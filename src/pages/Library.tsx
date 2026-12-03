@@ -39,7 +39,9 @@ export default function Library() {
 }
 
 function Briefs() {
-  const [open, setOpen] = useState<string>(BRIEFS[0].id);
+  const { query: bq } = useRoute();
+  const want = bq.get("brief");
+  const [open, setOpen] = useState<string>(BRIEFS.some((b) => b.id === want) ? want! : BRIEFS[0].id);
   const cur = BRIEFS.find((b) => b.id === open) ?? BRIEFS[0];
   return (
     <div className="grid gap-6 lg:grid-cols-[260px_1fr]">
@@ -96,7 +98,7 @@ function Briefs() {
   );
 }
 
-const CATS: Term["cat"][] = ["地理/法律", "政策/机制", "装备", "军演/行动", "机构/部队"];
+const CATS: Term["cat"][] = ["历史/法理", "两岸交流", "地理/法律", "政策/机制", "装备", "军演/行动", "机构/部队"];
 
 function Glossary() {
   const [q, setQ] = useState("");

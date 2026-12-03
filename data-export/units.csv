@@ -14,8 +14,8 @@ matsu-defense,马祖防卫指挥部,Matsu Defense Command,TW,陆军,防卫部,,,
 longtan-army,陆军司令部,ROC Army Command HQ,TW,陆军,司令部,,,confirmed,
 longtan-army,陆军航空特战指挥部 / 第601航空旅,Army Aviation & Special Forces Command,TW,陆军,指挥部,AH-64E、UH-60M、OH-58D、特战部队,,confirmed,uh60m
 hukou-armor,陆军装甲兵训练指挥部,Armor Training Command,TW,陆军,指挥部,M60A3、CM-11、M1A2T (训练/接装),,reported,cm11
-hukou-armor,陆军装甲第584旅 (M1A2T 换装),584th Armored Brigade,TW,陆军,旅,M1A2T,据总统府公开影像标题，2025-10 举行联兵三营换装 M1A2T 成军典礼；驻地待核实。,reported,m1a2t
-hengshan-cp,国防部联合作战指挥中心,Joint Operations Command Center,TW,联合,指挥中心,,,unverified,
+hukou-armor,陆军装甲第584旅 (M1A2T 换装),584th Armored Brigade,TW,陆军,旅,M1A2T,据台湾地区领导人办公室公开影像标题，2025-10 举行联兵三营换装 M1A2T 成军典礼；驻地待核实。,reported,m1a2t
+hengshan-cp,台湾地区防务部门联合作战指挥中心,Joint Operations Command Center,TW,联合,指挥中心,,,unverified,
 kadena,第18联队,18th Wing,US,空军,联队,F-15C/D (逐步退役)、KC-135、E-3、轮换战机,近年有 F-15EX 等新机型换装与轮换部署计划。,reported,f15ex
 yokosuka,第7舰队,U.S. 7th Fleet,US,海军,舰队,前沿部署航母打击群、宙斯盾驱逐舰,,confirmed,
 yokota,驻日美军司令部 / 第五空军,USFJ / 5th Air Force,US,联合,司令部,,正推进升级为联合部队司令部。,confirmed,
@@ -31,8 +31,8 @@ naha,第9航空团,9th Air Wing,JP,航空自卫队,航空团,F-15J,,confirmed,f2
 kengun,第5地对舰导弹联队,5th Surface-to-Ship Missile Regiment,JP,陆上自卫队,联队,25 式地对舰导弹（改良型 12 式）,2026-03-31 起形成战力。,confirmed,type12
 katsuren,第7地对舰导弹联队,7th Surface-to-Ship Missile Regiment,JP,陆上自卫队,联队,,据报道为改良型 12 式后续换装单位之一。,reported,
 yokosuka-jmsdf,自卫舰队司令部,Self-Defense Fleet,JP,海上自卫队,司令部,出云级、爱宕/摩耶级宙斯盾舰,,confirmed,izumo
-mnd-hq,国防部参谋本部,"General Staff Headquarters, MND",TW,联合,部,,负责联合作战规划与三军指挥；战时依托衡山指挥所。,confirmed,
-ncsist,国家中山科学研究院,NCSIST,TW,国防科研,院,雄风、天弓、天剑系列导弹；国造无人机、雷达与电子战,国防部所属研究机构，导弹年产能扩张是近年特别预算重点。,confirmed,s-ncsist
+mnd-hq,台湾地区防务部门参谋本部,"General Staff Headquarters, MND",TW,联合,部,,负责联合作战规划与三军指挥；战时依托衡山指挥所。,confirmed,
+ncsist,国家中山科学研究院,NCSIST,TW,国防科研,院,雄风、天弓、天剑系列导弹；国造无人机、雷达与电子战,台湾地区防务部门所属研究机构，导弹年产能扩张是近年特别预算重点。,confirmed,s-ncsist
 fengshan-academy,陆军官校,ROC Military Academy,TW,陆军,学校,,陆军军官养成；前身黄埔军校。,confirmed,
 gangshan-ab,空军官校 (飞行训练),ROC Air Force Academy,TW,空军,学校,T-5 勇鹰、AT-3 教练机,T-5 勇鹰自 2020 年起交付，用于取代 AT-3 与 F-5。,reported,
 camp-zama,驻日美陆军司令部,U.S. Army Japan (USARJ),US,陆军,司令部,,负责陆军在日本的指挥、与陆上自卫队的联合训练协调。,confirmed,s-zama

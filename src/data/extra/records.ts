@@ -3,8 +3,8 @@ import type { RecordItem } from "../core";
 const r = (type: RecordItem["type"], ref: string, date: string, title: string, confidence: RecordItem["confidence"], body?: string, sourceUrl?: string): RecordItem => ({ type, ref, date, title, body, confidence, sourceUrl });
 
 export const EXTRA_RECORDS: RecordItem[] = [
-  r("site", "ncsist", "2021-11", "「海空战力提升计划」特别条例获立法院通过", "confirmed", "约 2,400 亿新台币，主要用于反舰导弹与海空装备采购并提高 NCSIST 导弹年产能。"),
-  r("site", "ncsist", "2026-03-27", "总统视察 NCSIST", "confirmed", "总统府公开了赖清德视察中山科学研究院的照片与新闻稿。"),
+  r("site", "ncsist", "2021-11", "「海空战力提升计划」特别条例获台湾地区立法机构通过", "confirmed", "约 2,400 亿新台币，主要用于反舰导弹与海空装备采购并提高 NCSIST 导弹年产能。"),
+  r("site", "ncsist", "2026-03-27", "台湾地区领导人视察 NCSIST", "confirmed", "台湾地区领导人办公室公开了台湾地区领导人赖清德视察中山科学研究院的照片与新闻稿。"),
   r("site", "taipei-port", "2024-12-10", "首批 38 辆 M1A2T 抵达台湾", "confirmed", "M1A2T 自美国海运抵台，卸载于台北港并运往湖口装甲基地。"),
   r("site", "taipei-port", "2026-04-27", "最后 28 辆 M1A2T 抵达台北港", "confirmed", "108 辆全数交付，美方案件结案。"),
   r("site", "camp-zama", "2024-07-28", "日美「2+2」宣布驻日美军升级为联合部队司令部", "confirmed", "座间的美陆军司令部作为陆军组成部分与新联合司令部协同。"),

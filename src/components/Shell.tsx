@@ -8,15 +8,16 @@ import { cn } from "../utils/cn";
 
 export const NAV: { to: string; label: string; match: string; icon: string }[] = [
   { to: "/", label: "首页", match: "", icon: "◎" },
+  { to: "/mainland", label: "两岸专题", match: "mainland", icon: "🤝" },
   { to: "/map", label: "3D 地图", match: "map", icon: "🗺" },
-  { to: "/sites", label: "兵力与防线", match: "sites", icon: "🛡" },
+  { to: "/sites", label: "防务点位", match: "sites", icon: "🛡" },
   { to: "/equipment", label: "装备", match: "equipment", icon: "🚀" },
   { to: "/timeline", label: "时间线", match: "timeline", icon: "⏱" },
   { to: "/stats", label: "数据图表", match: "stats", icon: "📊" },
-  { to: "/taiwan", label: "台湾", match: "taiwan", icon: "🇹🇼" },
+  { to: "/taiwan", label: "台湾地区", match: "taiwan", icon: "🇹🇼" },
   { to: "/us", label: "美国", match: "us", icon: "🇺🇸" },
   { to: "/japan", label: "日本", match: "japan", icon: "🇯🇵" },
-  { to: "/china", label: "大陆", match: "china", icon: "🇨🇳" },
+  { to: "/china", label: "大陆方针", match: "china", icon: "🇨🇳" },
   { to: "/library", label: "资料库", match: "library", icon: "📚" },
   { to: "/data", label: "数据中心", match: "data", icon: "🗂" },
 ];
@@ -59,7 +60,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <div className="mx-auto flex h-14 max-w-[1400px] items-center gap-3 px-3 sm:px-5">
           <Link to="/" className="flex shrink-0 items-center gap-2 font-bold text-white">
             <span className="grid h-7 w-7 place-items-center rounded-lg bg-gradient-to-br from-sky-500 to-emerald-500 text-sm">台</span>
-            <span className="hidden sm:inline">台海态势图谱</span>
+            <span className="hidden sm:inline">台海态势 · 两岸专题</span>
           </Link>
           <nav className="hidden flex-1 items-center gap-0.5 overflow-x-auto lg:flex" aria-label="主导航">
             {NAV.map((n) => (

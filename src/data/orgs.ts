@@ -18,8 +18,8 @@ export const UNITS: Unit[] = [
   { site: "longtan-army", name: "陆军司令部", nameEn: "ROC Army Command HQ", affiliation: "TW", branch: "陆军", echelon: "司令部", confidence: "confirmed" },
   { site: "longtan-army", name: "陆军航空特战指挥部 / 第601航空旅", nameEn: "Army Aviation & Special Forces Command", affiliation: "TW", branch: "陆军", echelon: "指挥部", equipmentSummary: "AH-64E、UH-60M、OH-58D、特战部队", confidence: "confirmed", img: "uh60m" },
   { site: "hukou-armor", name: "陆军装甲兵训练指挥部", nameEn: "Armor Training Command", affiliation: "TW", branch: "陆军", echelon: "指挥部", equipmentSummary: "M60A3、CM-11、M1A2T (训练/接装)", confidence: "reported", img: "cm11" },
-  { site: "hukou-armor", name: "陆军装甲第584旅 (M1A2T 换装)", nameEn: "584th Armored Brigade", affiliation: "TW", branch: "陆军", echelon: "旅", equipmentSummary: "M1A2T", notes: "据总统府公开影像标题，2025-10 举行联兵三营换装 M1A2T 成军典礼；驻地待核实。", confidence: "reported", img: "m1a2t" },
-  { site: "hengshan-cp", name: "国防部联合作战指挥中心", nameEn: "Joint Operations Command Center", affiliation: "TW", branch: "联合", echelon: "指挥中心", confidence: "unverified" },
+  { site: "hukou-armor", name: "陆军装甲第584旅 (M1A2T 换装)", nameEn: "584th Armored Brigade", affiliation: "TW", branch: "陆军", echelon: "旅", equipmentSummary: "M1A2T", notes: "据台湾地区领导人办公室公开影像标题，2025-10 举行联兵三营换装 M1A2T 成军典礼；驻地待核实。", confidence: "reported", img: "m1a2t" },
+  { site: "hengshan-cp", name: "台湾地区防务部门联合作战指挥中心", nameEn: "Joint Operations Command Center", affiliation: "TW", branch: "联合", echelon: "指挥中心", confidence: "unverified" },
   // ---- 美军 ----
   { site: "kadena", name: "第18联队", nameEn: "18th Wing", affiliation: "US", branch: "空军", echelon: "联队", equipmentSummary: "F-15C/D (逐步退役)、KC-135、E-3、轮换战机", notes: "近年有 F-15EX 等新机型换装与轮换部署计划。", confidence: "reported", img: "f15ex" },
   { site: "yokosuka", name: "第7舰队", nameEn: "U.S. 7th Fleet", affiliation: "US", branch: "海军", echelon: "舰队", equipmentSummary: "前沿部署航母打击群、宙斯盾驱逐舰", confidence: "confirmed" },

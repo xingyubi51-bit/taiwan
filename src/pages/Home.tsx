@@ -9,12 +9,13 @@ import { Card, EventList, Photo, ProgressBar, SectionTitle, StatusBadge } from "
 import { getImg } from "../lib/images";
 
 const ENTRIES = [
+  { to: "/mainland", t: "两岸专题", d: "一个中国原则、历史脉络、同根同源、经贸与惠台措施、宝岛风物", icon: "🤝" },
   { to: "/map", t: "3D 实景地图", d: "地形 / 卫星底图，点位、防线、驻军与实时军用航空器", icon: "🗺" },
   { to: "/sites?aff=TW", t: "台湾兵力与防线", d: "空军基地、海军港口、外岛、雷达、导弹阵地", icon: "🛡" },
   { to: "/equipment?tier=conventional", t: "常规装备", d: "F-16V、M1A2T、AH-64E：订购、到货、布置", icon: "✈" },
   { to: "/equipment?tier=special", t: "特殊装备", d: "岸基反舰、HIMARS、防空反导、潜舰、无人系统", icon: "🚀" },
   { to: "/timeline", t: "时间线 2016–2026", d: "台、美、日、陆的政策、发言、军售、军演", icon: "⏱" },
-  { to: "/stats", t: "数据图表", d: "共机架次、军售积压、预算与演习对照", icon: "📊" },
+  { to: "/stats", t: "数据图表", d: "解放军军机架次、军售积压、预算与演习对照", icon: "📊" },
   { to: "/us", t: "美国", d: "法律框架、对台政策、军售、岛链基地", icon: "🇺🇸" },
   { to: "/japan", t: "日本", d: "安保文件、西南诸岛、反击能力、中日关系", icon: "🇯🇵" },
   { to: "/china", t: "大陆 / 解放军", d: "对台政策、环台军演、海警与装备动向", icon: "🇨🇳" },
@@ -33,18 +34,21 @@ export default function Home() {
   return (
     <div>
       <section className="relative overflow-hidden rounded-2xl border border-slate-800">
-        {hero && <img src={hero.url} alt="国际空间站拍摄的台湾海峡" className="absolute inset-0 h-full w-full object-cover opacity-40" />}
+        {hero && <img src={hero.url} alt="卫星视角下的台湾岛与台湾海峡" className="absolute inset-0 h-full w-full object-cover opacity-40" />}
         <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-slate-950/20" />
         <div className="relative px-5 py-10 sm:px-10 sm:py-14">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-3 py-1 text-xs text-emerald-300">
             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
             数据已更新至 {DATA_AS_OF}
           </div>
-          <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">台海态势 · 公开信息图谱</h1>
+          <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">台海态势 · 两岸专题与公开信息图谱</h1>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
-            基于公开信息整理台湾兵力部署、防线配置、重要装备采购/到货/布置，以及台、美、日、大陆的政策与军事动向（2016 年起至今）。每条数据都带「可信度」标签与来源链接，所有图片附署名。
+            以大陆视角，系统梳理台湾自古属于中国的历史与法理依据、一个中国原则的国际共识、两岸同根同源与融合发展，并基于公开信息整理台湾地区防务动向、外部势力涉台军事动向与政策时间线。每条数据都带「可信度」标签与来源链接，所有图片附署名。
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
+            <Link to="/mainland" className="rounded-lg bg-red-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-red-900/40 transition hover:bg-red-500">
+              进入两岸专题
+            </Link>
             <Link to="/map" className="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-sky-900/40 transition hover:bg-sky-400">
               打开 3D 地图
             </Link>
@@ -122,7 +126,7 @@ export default function Home() {
             ))}
           </div>
           <div className="mt-4">
-            <Photo k="f16v" alt="台湾空军 F-16V 战机" note="台湾空军 F-16V（Block 20 升级型）" />
+            <Photo k="f16v" alt="台军空军 F-16V 战机" note="台军空军 F-16V（Block 20 升级型）" />
           </div>
         </div>
       </div>

@@ -36,3 +36,7 @@ const tables: Record<string, Record<string, unknown>[]> = {
 for (const [name, rows] of Object.entries(tables)) fs.writeFileSync(`${out}/${name}.csv`, toCSV(rows));
 fs.writeFileSync(`${out}/briefs.json`, JSON.stringify(BRIEFS, null, 2));
 console.log(Object.fromEntries(Object.entries(tables).map(([k, v]) => [k, v.length])), "briefs", BRIEFS.length);
+
+// 第三批：两岸专题数据
+import { HISTORY_TIMELINE, SCENERY, QUICK_FACTS } from "../src/data/mainland";
+fs.writeFileSync(`${out}/mainland-history.json`, JSON.stringify({ history: HISTORY_TIMELINE, scenery: SCENERY, quickFacts: QUICK_FACTS }, null, 2));

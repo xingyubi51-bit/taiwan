@@ -8,6 +8,7 @@ import CountryPage from "./pages/Country";
 import Stats from "./pages/Stats";
 import DataCenter from "./pages/DataCenter";
 import Library from "./pages/Library";
+import Mainland from "./pages/Mainland";
 import MapPage from "./pages/MapPage";
 import { Link } from "./lib/router";
 
@@ -19,6 +20,9 @@ export default function App() {
   switch (a) {
     case undefined:
       page = <Home />;
+      break;
+    case "mainland":
+      page = <Mainland />;
       break;
     case "map":
       page = <MapPage />;
@@ -48,7 +52,7 @@ export default function App() {
       page = <CountryPage code="TW" />;
       break;
     case "library":
-      page = <Library key={query.get("tab") ?? ""} />;
+      page = <Library key={(query.get("tab") ?? "") + (query.get("brief") ?? "")} />;
       break;
     case "data":
     case "admin":
