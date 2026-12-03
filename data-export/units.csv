@@ -20,7 +20,7 @@ kadena,第18联队,18th Wing,US,空军,联队,F-15C/D (逐步退役)、KC-135、
 yokosuka,第7舰队,U.S. 7th Fleet,US,海军,舰队,前沿部署航母打击群、宙斯盾驱逐舰,,confirmed,
 yokota,驻日美军司令部 / 第五空军,USFJ / 5th Air Force,US,联合,司令部,,正推进升级为联合部队司令部。,confirmed,
 iwakuni,第5航母航空联队 (CVW-5),Carrier Air Wing Five,US,海军,航空联队,F/A-18E/F、EA-18G、E-2D 等,,confirmed,
-camp-hansen,海军陆战队第12濒海团,12th Marine Littoral Regiment,US,海军陆战队,团,NMESIS 反舰导弹、防空、后勤机动,2023 年 11 月组建，岛链分散作战核心。,confirmed,nmesis
+camp-hansen,海军陆战队第12濒海团,12th Marine Littoral Regiment,US,海军陆战队,团,NMESIS 反舰导弹、防空、后勤机动,2023 年 11 月组建，岛链分散作战核心。,confirmed,us-mlr
 osan,第51战斗机联队,51st Fighter Wing,US,空军,联队,F-16、A-10,,confirmed,
 kunsan,第8战斗机联队 (“狼群”),8th Fighter Wing,US,空军,联队,F-16,,confirmed,
 andersen,第36联队,36th Wing,US,空军,联队,B-52 / B-1 / B-2 轮换部署支援,,confirmed,
@@ -31,3 +31,17 @@ naha,第9航空团,9th Air Wing,JP,航空自卫队,航空团,F-15J,,confirmed,f2
 kengun,第5地对舰导弹联队,5th Surface-to-Ship Missile Regiment,JP,陆上自卫队,联队,25 式地对舰导弹（改良型 12 式）,2026-03-31 起形成战力。,confirmed,type12
 katsuren,第7地对舰导弹联队,7th Surface-to-Ship Missile Regiment,JP,陆上自卫队,联队,,据报道为改良型 12 式后续换装单位之一。,reported,
 yokosuka-jmsdf,自卫舰队司令部,Self-Defense Fleet,JP,海上自卫队,司令部,出云级、爱宕/摩耶级宙斯盾舰,,confirmed,izumo
+mnd-hq,国防部参谋本部,"General Staff Headquarters, MND",TW,联合,部,,负责联合作战规划与三军指挥；战时依托衡山指挥所。,confirmed,
+ncsist,国家中山科学研究院,NCSIST,TW,国防科研,院,雄风、天弓、天剑系列导弹；国造无人机、雷达与电子战,国防部所属研究机构，导弹年产能扩张是近年特别预算重点。,confirmed,s-ncsist
+fengshan-academy,陆军官校,ROC Military Academy,TW,陆军,学校,,陆军军官养成；前身黄埔军校。,confirmed,
+gangshan-ab,空军官校 (飞行训练),ROC Air Force Academy,TW,空军,学校,T-5 勇鹰、AT-3 教练机,T-5 勇鹰自 2020 年起交付，用于取代 AT-3 与 F-5。,reported,
+camp-zama,驻日美陆军司令部,U.S. Army Japan (USARJ),US,陆军,司令部,,负责陆军在日本的指挥、与陆上自卫队的联合训练协调。,confirmed,s-zama
+pearl-harbor,美国太平洋舰队司令部,U.S. Pacific Fleet (PACFLT),US,海军,司令部,,管辖第三、第七舰队；位于珍珠港。,confirmed,
+indopacom-hq,美国印太司令部,U.S. Indo-Pacific Command,US,联合,战区司令部,,统管驻日、驻韩美军及太平洋各军种司令部。,confirmed,
+ainoura,水陆机动团 (ARDB),Amphibious Rapid Deployment Brigade,JP,陆上自卫队,团(旅级),AAV-7 两栖突击车、V-22 协同,2018-03 新编，日本首支专业两栖作战部队。,confirmed,s-ainoura
+kanoya,第 1 航空群,JMSDF 1st Air Group,JP,海上自卫队,航空群,P-1 反潜巡逻机,,reported,jp-p1
+tsuiki,第 8 航空团,JASDF 8th Air Wing,JP,航空自卫队,航空团,F-2 战斗机,,reported,
+chitose,第 2 航空团,JASDF 2nd Air Wing,JP,航空自卫队,航空团,F-15J 战斗机,,reported,
+komatsu,第 6 航空团,JASDF 6th Air Wing,JP,航空自卫队,航空团,F-15J 战斗机,,reported,
+ominato,大凑地方队,Ominato District Force,JP,海上自卫队,地方队,,负责津轻海峡及日本北部海域警戒。,confirmed,
+atsugi,第 4 航空群,JMSDF 4th Air Group,JP,海上自卫队,航空群,,与美国海军共用厚木设施。,reported,

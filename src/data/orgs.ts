@@ -1,4 +1,5 @@
 import type { Delivery, Deploy, Unit } from "./core";
+import { EXTRA_UNITS, EXTRA_DEPLOYMENTS, EXTRA_DELIVERIES } from "./extra/orgs";
 
 export const UNITS: Unit[] = [
   // ---- 台湾 ----
@@ -24,7 +25,7 @@ export const UNITS: Unit[] = [
   { site: "yokosuka", name: "第7舰队", nameEn: "U.S. 7th Fleet", affiliation: "US", branch: "海军", echelon: "舰队", equipmentSummary: "前沿部署航母打击群、宙斯盾驱逐舰", confidence: "confirmed" },
   { site: "yokota", name: "驻日美军司令部 / 第五空军", nameEn: "USFJ / 5th Air Force", affiliation: "US", branch: "联合", echelon: "司令部", notes: "正推进升级为联合部队司令部。", confidence: "confirmed" },
   { site: "iwakuni", name: "第5航母航空联队 (CVW-5)", nameEn: "Carrier Air Wing Five", affiliation: "US", branch: "海军", echelon: "航空联队", equipmentSummary: "F/A-18E/F、EA-18G、E-2D 等", confidence: "confirmed" },
-  { site: "camp-hansen", name: "海军陆战队第12濒海团", nameEn: "12th Marine Littoral Regiment", affiliation: "US", branch: "海军陆战队", echelon: "团", equipmentSummary: "NMESIS 反舰导弹、防空、后勤机动", notes: "2023 年 11 月组建，岛链分散作战核心。", confidence: "confirmed", img: "nmesis" },
+  { site: "camp-hansen", name: "海军陆战队第12濒海团", nameEn: "12th Marine Littoral Regiment", affiliation: "US", branch: "海军陆战队", echelon: "团", equipmentSummary: "NMESIS 反舰导弹、防空、后勤机动", notes: "2023 年 11 月组建，岛链分散作战核心。", confidence: "confirmed", img: "us-mlr" },
   { site: "osan", name: "第51战斗机联队", nameEn: "51st Fighter Wing", affiliation: "US", branch: "空军", echelon: "联队", equipmentSummary: "F-16、A-10", confidence: "confirmed" },
   { site: "kunsan", name: "第8战斗机联队 (“狼群”)", nameEn: "8th Fighter Wing", affiliation: "US", branch: "空军", echelon: "联队", equipmentSummary: "F-16", confidence: "confirmed" },
   { site: "andersen", name: "第36联队", nameEn: "36th Wing", affiliation: "US", branch: "空军", echelon: "联队", equipmentSummary: "B-52 / B-1 / B-2 轮换部署支援", confidence: "confirmed" },
@@ -78,3 +79,6 @@ export const DELIVERIES: Delivery[] = [
   { equipment: "mq-9b", date: "2026-06", qty: 2, note: "两架在台组装测试 (CNA 6/21)；2026-09 首飞。" },
   { equipment: "hcds", date: "2025", note: "5 辆发射车与 1 辆雷达车等支援装备已交付；2026 年底前预计再交付 100 枚导弹。" },
 ];
+UNITS.push(...EXTRA_UNITS);
+DEPLOYMENTS.push(...EXTRA_DEPLOYMENTS);
+DELIVERIES.push(...EXTRA_DELIVERIES);

@@ -7,6 +7,7 @@ import Timeline from "./pages/Timeline";
 import CountryPage from "./pages/Country";
 import Stats from "./pages/Stats";
 import DataCenter from "./pages/DataCenter";
+import Library from "./pages/Library";
 import MapPage from "./pages/MapPage";
 import { Link } from "./lib/router";
 
@@ -45,6 +46,9 @@ export default function App() {
       break;
     case "taiwan":
       page = <CountryPage code="TW" />;
+      break;
+    case "library":
+      page = <Library key={query.get("tab") ?? ""} />;
       break;
     case "data":
     case "admin":

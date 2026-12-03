@@ -1,4 +1,5 @@
 import { APPROX, type Site } from "./core";
+import { EXTRA_SITES } from "./extra/sites";
 
 const W = "https://en.wikipedia.org/wiki/";
 
@@ -83,5 +84,7 @@ export const SITES: Site[] = [
   { slug: "kure", name: "吴 (海自吴地方队)", nameEn: "JMSDF Kure", affiliation: "JP", type: "naval", region: "广岛", lat: 34.239, lng: 132.556, summary: "潜艇和护卫舰重要基地。", details: APPROX, status: "现役", confidence: "reported", img: "s-kure", sourceUrl: W + "Kure,_Hiroshima" },
   { slug: "maizuru", name: "舞鹤 (海自舞鹤地方队)", nameEn: "JMSDF Maizuru", affiliation: "JP", type: "naval", region: "京都", lat: 35.48, lng: 135.37, summary: "日本海侧主要海自基地。", details: APPROX, status: "现役", confidence: "reported", img: "s-maizuru", sourceUrl: W + "Maizuru,_Kyoto" },
 ];
+
+SITES.push(...EXTRA_SITES);
 
 export const SITE_BY_SLUG = Object.fromEntries(SITES.map((s) => [s.slug, s]));

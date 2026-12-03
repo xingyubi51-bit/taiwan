@@ -1,4 +1,5 @@
 import type { RecordItem } from "./core";
+import { EXTRA_RECORDS } from "./extra/records";
 
 const r = (type: RecordItem["type"], ref: string, date: string, title: string, confidence: RecordItem["confidence"], body?: string, sourceUrl?: string): RecordItem => ({ type, ref, date, title, body, confidence, sourceUrl });
 
@@ -72,3 +73,4 @@ export const RECORDS: RecordItem[] = [
   r("site", "keelung-port", "2025-12-29", "官媒称「正义使命」以封控基隆港为课题", "confirmed"),
   r("site", "hukou-armor", "2026-04", "108 辆 M1A2T 全数抵台，进入转换训练", "reported"),
 ];
+RECORDS.push(...EXTRA_RECORDS);

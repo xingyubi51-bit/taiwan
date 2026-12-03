@@ -1,4 +1,4 @@
-import { ADIZ_BY_YEAR, ADIZ_MONTHLY_2024, ADIZ_MONTHLY_2025, BACKLOG, DRILLS, KEY_FIGURES, SORTIES_BY_YEAR } from "../data/stats";
+import { ADIZ_BY_YEAR, ADIZ_MONTHLY_2024, ADIZ_MONTHLY_2025, ALLIES_TIMELINE, BACKLOG, CN_BUDGET, DRILLS, HAN_KUANG, JP_BUDGET, KEY_FIGURES, SORTIES_BY_YEAR, TW_BUDGET_NT, TW_BUDGET_USD } from "../data/stats";
 import { Card, ConfBadge, PageHeader, SectionTitle } from "../components/ui";
 
 function Bars({ data, color = "#38bdf8" }: { data: { year: string; value: number; partial?: boolean }[]; color?: string }) {
@@ -98,6 +98,71 @@ export default function Stats() {
           ))}
         </ul>
       </Card>
+
+      <SectionTitle>国防预算对照（台 / 陆 / 日）</SectionTitle>
+      <div className="grid gap-6 lg:grid-cols-2">
+        <Card>
+          <h2 className="mb-1 font-semibold text-slate-100">台湾国防预算（十亿美元，IISS 口径）</h2>
+          <p className="mb-4 text-xs text-slate-500">来源：IISS《军事平衡》2015–2024。2023–2024 占 GDP 约 2.5%，2020 与 2021 年的跃升与 F-16V Block 70、M1A2T 等采购有关。</p>
+          <Bars data={TW_BUDGET_USD.map((d) => ({ year: d.year, value: d.value }))} color="#22c55e" />
+          <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-slate-500">
+            {TW_BUDGET_USD.map((d) => (
+              <span key={d.year}>{d.year}: {d.pct}%</span>
+            ))}
+          </div>
+        </Card>
+        <Card>
+          <h2 className="mb-1 font-semibold text-slate-100">台湾国防总预算（新台币十亿元）</h2>
+          <p className="mb-4 text-xs text-slate-500">来源：台湾行政院 / 国防部 / CNA。「总预算」含特别预算与其他项目；2025 为内阁提案，2026–2027 为含特别条例的口径，不同年份之间口径并不完全一致。</p>
+          <Bars data={TW_BUDGET_NT.map((d) => ({ year: d.year, value: d.value }))} color="#34d399" />
+          <ul className="mt-3 space-y-0.5 text-[11px] text-slate-500">
+            {TW_BUDGET_NT.map((d) => (
+              <li key={d.year}>{d.year}: {d.note}</li>
+            ))}
+          </ul>
+        </Card>
+        <Card>
+          <h2 className="mb-1 font-semibold text-slate-100">中国官方国防预算（万亿元人民币）</h2>
+          <p className="mb-4 text-xs text-slate-500">来源：历年全国人大政府工作报告 / 财政部预算草案。外界研究认为实际军费高于公布数字。</p>
+          <Bars data={CN_BUDGET} color="#f59e0b" />
+        </Card>
+        <Card>
+          <h2 className="mb-1 font-semibold text-slate-100">日本防卫预算（万亿日元，当初预算约数）</h2>
+          <p className="mb-4 text-xs text-slate-500">来源：防卫省预算概要。2022-12 三份安保文件设定 5 年总额约 43 万亿日元，FY2027 前达 GDP 2% 目标。</p>
+          <Bars data={JP_BUDGET} color="#f43f5e" />
+        </Card>
+      </div>
+
+      <SectionTitle>台湾邦交国数量变化（2016 年起）</SectionTitle>
+      <Card>
+        <ol className="relative ml-2 space-y-2.5 border-l border-slate-700 pl-5">
+          {ALLIES_TIMELINE.map((a) => (
+            <li key={a.date} className="relative">
+              <span className="absolute -left-[27px] top-1 flex h-4 w-4 items-center justify-center rounded-full bg-slate-800 ring-2 ring-amber-500/70" />
+              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+                <span className="text-xs tabular-nums text-slate-500">{a.date}</span>
+                <span className="text-lg font-bold tabular-nums text-white">{a.count}</span>
+                <span className="text-sm text-slate-300">{a.event}</span>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-3 text-xs text-slate-500">来源：台湾外交部与新闻报道汇总。数字为当时台湾「正式邦交国」数量。</p>
+      </Card>
+
+      <SectionTitle>汉光演习年表（台湾年度实兵演习）</SectionTitle>
+      <div className="grid gap-3 md:grid-cols-2">
+        {HAN_KUANG.map((h) => (
+          <Card key={h.name} className="!p-3.5">
+            <div className="flex items-start justify-between gap-2">
+              <h3 className="font-semibold text-slate-100">{h.name}</h3>
+              <ConfBadge c={h.confidence} />
+            </div>
+            <div className="mt-1 text-xs text-slate-500">{h.date}</div>
+            <p className="mt-2 text-[13px] leading-relaxed text-slate-400">{h.notes}</p>
+          </Card>
+        ))}
+      </div>
 
       <SectionTitle>环台重大演习对照</SectionTitle>
       <div className="grid gap-3 md:grid-cols-2">

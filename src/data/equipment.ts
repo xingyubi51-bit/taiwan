@@ -1,4 +1,5 @@
 import type { Equip } from "./core";
+import { EXTRA_EQUIPMENT } from "./extra/equipment";
 
 const TSM = "https://tsm.schar.gmu.edu/category/arms-sales-backlog/";
 
@@ -53,5 +54,7 @@ export const EQUIPMENT: Equip[] = [
   { slug: "us-nmesis", name: "NMESIS 海军陆战队远征舰艇拦截系统", nameEn: "NMESIS", operator: "US", tier: "special", category: "岸基反舰", origin: "美国", manufacturer: "安杜里尔 / 柯林斯", summary: "无人驾驶发射车搭载 NSM 反舰导弹，已在巴丹群岛、冲绳演练。", impact: "岛链机动反舰，威胁海上航线与舰艇编队。", status: "in_service", confidence: "reported", img: "nmesis" },
   { slug: "us-f15ex", name: "F-15EX 鹰 II (嘉手纳换装计划)", nameEn: "F-15EX Eagle II", operator: "US", tier: "conventional", category: "战斗机", origin: "美国", manufacturer: "波音", summary: "美空军计划以 F-15EX 取代嘉手纳退役的 F-15C/D，期间以轮换战机维持兵力。", status: "planned", confidence: "unverified", img: "f15ex" },
 ];
+
+EQUIPMENT.push(...EXTRA_EQUIPMENT);
 
 export const EQUIP_BY_SLUG = Object.fromEntries(EQUIPMENT.map((e) => [e.slug, e]));

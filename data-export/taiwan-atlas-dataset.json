@@ -1,5 +1,6 @@
 {
-  "asOf": "2026-12-03",
+  "exportedAt": "2026-12-03T06:32:14.914Z",
+  "note": "台海态势图谱公开信息数据集。所有条目均带可信度标签，请以权威来源核对。",
   "sites": [
     {
       "slug": "chiayi-ab",
@@ -1093,6 +1094,386 @@
       "confidence": "reported",
       "img": "s-maizuru",
       "sourceUrl": "https://en.wikipedia.org/wiki/Maizuru,_Kyoto"
+    },
+    {
+      "slug": "taichung-port",
+      "name": "台中港",
+      "nameEn": "Port of Taichung",
+      "affiliation": "TW",
+      "type": "naval",
+      "region": "台中",
+      "lat": 24.285,
+      "lng": 120.513,
+      "summary": "台湾中部最大商港，同时设有海巡与海军舰艇停靠设施；近年的军民合用港口韧性、战时物资调度常被研究者讨论。",
+      "details": "台湾本岛西岸有台北港、台中港、高雄港等主要国际港，海上运输占台湾能源与粮食进口的绝大部分，因此港口防护与疏运是「韧性」议题的核心。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "民用为主/军民合用",
+      "confidence": "reported",
+      "img": "s-taichungport",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Port_of_Taichung"
+    },
+    {
+      "slug": "taipei-port",
+      "name": "台北港",
+      "nameEn": "Port of Taipei",
+      "affiliation": "TW",
+      "type": "naval",
+      "region": "新北",
+      "lat": 25.159,
+      "lng": 121.386,
+      "summary": "台湾北部深水商港，位于新北八里；2024–2026 年多批 M1A2T 坦克经此卸载抵台。",
+      "details": "2026-04-27 最后 28 辆 M1A2T 抵达台北港，108 辆全数交付（见装备页与时间线）。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "民用港口",
+      "confidence": "confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taipei_Port"
+    },
+    {
+      "slug": "fengshan-academy",
+      "name": "陆军官校 (凤山)",
+      "nameEn": "Republic of China Military Academy",
+      "affiliation": "TW",
+      "type": "army",
+      "region": "高雄",
+      "lat": 22.629,
+      "lng": 120.352,
+      "summary": "台湾陆军军官养成教育机构，位于高雄凤山，前身为黄埔军校。",
+      "details": "陆军官校 1924 年创校于广州黄埔，1950 年于凤山复校，是陆军干部培育核心。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役/教育",
+      "confidence": "confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Republic_of_China_Military_Academy"
+    },
+    {
+      "slug": "mnd-hq",
+      "name": "国防部 (台北)",
+      "nameEn": "Ministry of National Defense, ROC",
+      "affiliation": "TW",
+      "type": "hq",
+      "region": "台北",
+      "lat": 25.0445,
+      "lng": 121.5115,
+      "summary": "台湾国防事务主管机关，下辖参谋本部、陆海空军司令部、军备局、后备指挥部等；战时指挥体系以衡山指挥所为核心。",
+      "details": "每日「共机军情动态」「即时军情」均由国防部对外发布。国防部长自 2024-05 起由顾立雄担任。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-mnd",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ministry_of_National_Defense_(Taiwan)"
+    },
+    {
+      "slug": "presidential-office",
+      "name": "总统府 (三军统帅)",
+      "nameEn": "Presidential Office Building",
+      "affiliation": "TW",
+      "type": "hq",
+      "region": "台北",
+      "lat": 25.04,
+      "lng": 121.5121,
+      "summary": "总统为中华民国三军统帅，国家安全会议与重大战略决策在此召开。",
+      "details": "总统、国安会议、国防部长构成战时与危机决策的顶层链条；全民防卫动员署 2022-01 成立后，与「全社会防卫韧性委员会」共同推动民防整合。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "政务中心",
+      "confidence": "confirmed",
+      "img": "s-presidential",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Presidential_Office_Building_(Taiwan)"
+    },
+    {
+      "slug": "ncsist",
+      "name": "中山科学研究院 (龙潭)",
+      "nameEn": "NCSIST",
+      "affiliation": "TW",
+      "type": "hq",
+      "region": "桃园",
+      "lat": 24.873,
+      "lng": 121.217,
+      "summary": "台湾国防科研与导弹研制核心单位，雄风、天弓、天剑系列及国造无人机均出自该院。",
+      "details": "2021 年「海空战力提升计划」特别预算以提高 NCSIST 导弹年产能为目标之一；2026-03 总统视察该院。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役/研发",
+      "confidence": "confirmed",
+      "img": "s-ncsist",
+      "sourceUrl": "https://en.wikipedia.org/wiki/National_Chung-Shan_Institute_of_Science_and_Technology"
+    },
+    {
+      "slug": "pengjia",
+      "name": "彭佳屿",
+      "nameEn": "Pengjia Islet",
+      "affiliation": "TW",
+      "type": "island",
+      "region": "基隆",
+      "lat": 25.6264,
+      "lng": 122.0775,
+      "summary": "台湾领土最北端的有人岛屿，位于基隆东北约 56 公里，设气象站与驻守单位；台湾北端海域的前哨。",
+      "details": "与花瓶屿、棉花屿同属基隆市中山区管辖，周边为东海与台湾东北海域监视的重要视野。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "驻守",
+      "confidence": "reported",
+      "img": "s-pengjia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pengjia_Islet"
+    },
+    {
+      "slug": "camp-zama",
+      "name": "座间营区 (驻日美陆军司令部)",
+      "nameEn": "Camp Zama",
+      "affiliation": "US",
+      "type": "hq",
+      "region": "神奈川",
+      "lat": 35.493,
+      "lng": 139.393,
+      "summary": "驻日美陆军司令部所在地 (USARJ)，亦是美陆军驻日支援单位的关联基地。",
+      "details": "美国 2024 年宣布将驻日美军司令部升级为联合部队司令部 (JFHQ)，座间与横田在联合作战协调中扮演不同角色。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-zama",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Camp_Zama"
+    },
+    {
+      "slug": "atsugi",
+      "name": "厚木海军航空设施",
+      "nameEn": "Naval Air Facility Atsugi",
+      "affiliation": "US",
+      "type": "airbase",
+      "region": "神奈川",
+      "lat": 35.4547,
+      "lng": 139.45,
+      "summary": "美海军在日本本州的重要航空设施，同时由海上自卫队共用；航母舰载机联队曾长期在此驻扎，现已移转至岩国。",
+      "details": "2018 年舰载机联队 CVW-5 完成自厚木向岩国的移转。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役/共用",
+      "confidence": "confirmed",
+      "img": "s-atsugi",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Naval_Air_Facility_Atsugi"
+    },
+    {
+      "slug": "pearl-harbor",
+      "name": "珍珠港-希卡姆联合基地",
+      "nameEn": "Joint Base Pearl Harbor-Hickam",
+      "affiliation": "US",
+      "type": "naval",
+      "region": "夏威夷",
+      "lat": 21.35,
+      "lng": -157.97,
+      "summary": "美国太平洋舰队司令部与大量攻击型核潜艇母港，是美军从本土向西太平洋投送兵力的第二岛链后方枢纽。",
+      "details": "太平洋舰队 (PACFLT) 与太平洋空军 (PACAF) 司令部均设在此联合基地。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-pearl",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joint_Base_Pearl_Harbor%E2%80%93Hickam"
+    },
+    {
+      "slug": "indopacom-hq",
+      "name": "印太司令部 (史密斯营)",
+      "nameEn": "INDOPACOM HQ, Camp H.M. Smith",
+      "affiliation": "US",
+      "type": "hq",
+      "region": "夏威夷",
+      "lat": 21.3736,
+      "lng": -157.9158,
+      "summary": "美国印太司令部总部，责任区覆盖约一半地球表面，下辖太平洋舰队、太平洋空军、太平洋陆军、驻日美军与驻韩美军等。",
+      "details": "美军对台湾周边的兵力运用、联合演习与海峡通过均在其统筹下进行。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Indo-Pacific_Command"
+    },
+    {
+      "slug": "subic-bay",
+      "name": "苏比克湾",
+      "nameEn": "Subic Bay",
+      "affiliation": "US",
+      "type": "naval",
+      "region": "菲律宾 · 三描礼士",
+      "lat": 14.795,
+      "lng": 120.28,
+      "summary": "冷战时期美军在西太平洋最大海军后勤基地之一，1992 年交还菲律宾；近年再度成为美、日及盟国舰艇补给、维修与访问港口。",
+      "details": "位于吕宋岛西岸，距离巴士海峡与台湾南端约 800 公里，是第一岛链南段的重要港口。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "民用/盟国舰艇使用",
+      "confidence": "reported",
+      "img": "s-subic",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Subic_Bay"
+    },
+    {
+      "slug": "mactan-benito-ebuen",
+      "name": "麦克坦-贝尼托·埃布恩空军基地 (EDCA)",
+      "nameEn": "Mactan-Benito Ebuen Air Base",
+      "affiliation": "US",
+      "type": "airbase",
+      "region": "菲律宾 · 宿务",
+      "lat": 10.31,
+      "lng": 123.98,
+      "summary": "美菲《加强防务合作协议》(EDCA) 2014 年原定五处场地之一，位于宿务麦克坦岛，与民航共用。",
+      "details": "EDCA 允许美军轮换进驻并预置装备、建造设施，但不得设永久基地。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "EDCA 场地",
+      "confidence": "confirmed",
+      "img": "s-mactan",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Enhanced_Defense_Cooperation_Agreement"
+    },
+    {
+      "slug": "lumbia",
+      "name": "鲁姆比亚空军基地 (EDCA)",
+      "nameEn": "Lumbia Air Base",
+      "affiliation": "US",
+      "type": "airbase",
+      "region": "菲律宾 · 棉兰老",
+      "lat": 8.415,
+      "lng": 124.61,
+      "summary": "EDCA 原定五处场地之一，位于棉兰老岛北部卡加延德奥罗。",
+      "details": "地处南部，主要用于菲律宾南部与苏禄海方向的人道救灾与海上安全合作。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "EDCA 场地",
+      "confidence": "confirmed",
+      "img": "s-lumbia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Enhanced_Defense_Cooperation_Agreement"
+    },
+    {
+      "slug": "balabac",
+      "name": "巴拉巴克岛 (EDCA 新增)",
+      "nameEn": "Balabac Island",
+      "affiliation": "US",
+      "type": "island",
+      "region": "菲律宾 · 巴拉望",
+      "lat": 7.983,
+      "lng": 117.05,
+      "summary": "2023-02 宣布新增的 EDCA 场地之一，位于巴拉望最南端，毗邻南海与苏禄海。",
+      "details": "新增四处为：卡加延省的卡米洛·奥西亚斯海军基地与拉洛机场、巴拉望的巴拉巴克岛、伊莎贝拉省的梅尔乔·德拉克鲁斯营。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "EDCA 场地",
+      "confidence": "confirmed",
+      "img": "s-balabac",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Balabac_Island"
+    },
+    {
+      "slug": "gamu-isabela",
+      "name": "梅尔乔·德拉克鲁斯营 (加穆, EDCA 新增)",
+      "nameEn": "Camp Melchor Dela Cruz, Gamu",
+      "affiliation": "US",
+      "type": "garrison",
+      "region": "菲律宾 · 伊莎贝拉",
+      "lat": 17.05,
+      "lng": 121.87,
+      "summary": "2023 年新增 EDCA 场地之一，位于吕宋岛东北，隔巴士海峡与台湾南部相望。",
+      "details": "与卡加延省场地共同构成吕宋北部的美菲联合协调节点。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "EDCA 场地",
+      "confidence": "confirmed",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Enhanced_Defense_Cooperation_Agreement"
+    },
+    {
+      "slug": "tsuiki",
+      "name": "筑城基地 (航空自卫队)",
+      "nameEn": "Tsuiki Air Base",
+      "affiliation": "JP",
+      "type": "airbase",
+      "region": "福冈",
+      "lat": 33.685,
+      "lng": 131.04,
+      "summary": "九州北部的空自战斗机基地，隶属西部航空方面队，是对西南方向增援的后方节点。",
+      "details": "日美近年推进筑城、新田原基地的共同使用与设施强化。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-tsuiki",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tsuiki_Air_Base"
+    },
+    {
+      "slug": "chitose",
+      "name": "千岁基地 (航空自卫队)",
+      "nameEn": "Chitose Air Base",
+      "affiliation": "JP",
+      "type": "airbase",
+      "region": "北海道",
+      "lat": 42.795,
+      "lng": 141.666,
+      "summary": "北海道战斗机基地，北部航空方面队 F-15J 主要驻地，与新千岁机场共用跑道。",
+      "details": "主要应对北方方向，也是日美联合训练与战斗机轮换的集结点之一。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-chitose",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Chitose_Air_Base"
+    },
+    {
+      "slug": "komatsu",
+      "name": "小松基地 (航空自卫队)",
+      "nameEn": "Komatsu Air Base",
+      "affiliation": "JP",
+      "type": "airbase",
+      "region": "石川",
+      "lat": 36.394,
+      "lng": 136.407,
+      "summary": "日本海侧的战斗机基地，中部航空方面队 F-15J 主力驻地之一，与小松机场共用。",
+      "details": "面向日本海与东海方向的防空前沿。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-komatsu",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Komatsu_Air_Base"
+    },
+    {
+      "slug": "hyakuri",
+      "name": "百里基地 (航空自卫队)",
+      "nameEn": "Hyakuri Air Base",
+      "affiliation": "JP",
+      "type": "airbase",
+      "region": "茨城",
+      "lat": 36.181,
+      "lng": 140.415,
+      "summary": "关东地区的战斗机基地，与茨城机场共用；驻军构成随装备换代而调整。",
+      "details": "具体驻军变更以防卫省公布为准。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "reported",
+      "img": "s-hyakuri",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Hyakuri_Air_Base"
+    },
+    {
+      "slug": "shimojishima",
+      "name": "下地岛机场 (宫古)",
+      "nameEn": "Shimojishima Airport",
+      "affiliation": "JP",
+      "type": "airbase",
+      "region": "冲绳 · 宫古",
+      "lat": 24.827,
+      "lng": 125.145,
+      "summary": "拥有 3,000 米级跑道的民用训练机场，位于宫古列岛，常被讨论为紧急状况下自卫队与海保使用的候选设施。",
+      "details": "日本政府推动「特定利用机场·港湾」制度，扩大平时即可由自卫队与海保使用的民用设施，强化西南诸岛后勤。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "民用/特定利用",
+      "confidence": "reported",
+      "img": "s-shimojishima",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shimojishima_Airport"
+    },
+    {
+      "slug": "ominato",
+      "name": "大凑基地 (海上自卫队)",
+      "nameEn": "Ominato Naval Base",
+      "affiliation": "JP",
+      "type": "naval",
+      "region": "青森",
+      "lat": 41.245,
+      "lng": 141.15,
+      "summary": "海自大凑地方队所在，负责津轻海峡与日本北方海域警戒。",
+      "details": "补充条目：展示海自五大基地之外的区域性母港。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-ominato",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ominato_Naval_Base"
+    },
+    {
+      "slug": "ainoura",
+      "name": "相浦驻屯地 (水陆机动团)",
+      "nameEn": "Camp Ainoura",
+      "affiliation": "JP",
+      "type": "garrison",
+      "region": "长崎 · 佐世保",
+      "lat": 33.17,
+      "lng": 129.69,
+      "summary": "日本陆自「水陆机动团」(ARDB) 的驻地，是日本版两栖部队，负责离岛夺回与登陆作战；2018 年新编。",
+      "details": "装备 AAV-7 两栖突击车，与 V-22 运输机协同；之后又陆续扩编联队。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-ainoura",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amphibious_Rapid_Deployment_Brigade"
+    },
+    {
+      "slug": "kanoya",
+      "name": "鹿屋基地 (海上自卫队)",
+      "nameEn": "Kanoya Air Base",
+      "affiliation": "JP",
+      "type": "airbase",
+      "region": "鹿儿岛",
+      "lat": 31.37,
+      "lng": 130.84,
+      "summary": "海自 P-1 反潜巡逻机驻地之一，也是面向南西方向的海上巡逻前进基地。",
+      "details": "P-1 自 2013 年起陆续装备，用于东海、巴士海峡与西太平洋方向的反潜与海上监视。（坐标为公开地图近似位置，非精确营区边界）",
+      "status": "现役",
+      "confidence": "confirmed",
+      "img": "s-kanoya",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kanoya_Air_Base"
     }
   ],
   "units": [
@@ -1330,7 +1711,7 @@
       "equipmentSummary": "NMESIS 反舰导弹、防空、后勤机动",
       "notes": "2023 年 11 月组建，岛链分散作战核心。",
       "confidence": "confirmed",
-      "img": "nmesis"
+      "img": "us-mlr"
     },
     {
       "site": "osan",
@@ -1434,6 +1815,153 @@
       "equipmentSummary": "出云级、爱宕/摩耶级宙斯盾舰",
       "confidence": "confirmed",
       "img": "izumo"
+    },
+    {
+      "site": "mnd-hq",
+      "name": "国防部参谋本部",
+      "nameEn": "General Staff Headquarters, MND",
+      "affiliation": "TW",
+      "branch": "联合",
+      "echelon": "部",
+      "notes": "负责联合作战规划与三军指挥；战时依托衡山指挥所。",
+      "confidence": "confirmed"
+    },
+    {
+      "site": "ncsist",
+      "name": "国家中山科学研究院",
+      "nameEn": "NCSIST",
+      "affiliation": "TW",
+      "branch": "国防科研",
+      "echelon": "院",
+      "equipmentSummary": "雄风、天弓、天剑系列导弹；国造无人机、雷达与电子战",
+      "notes": "国防部所属研究机构，导弹年产能扩张是近年特别预算重点。",
+      "confidence": "confirmed",
+      "img": "s-ncsist"
+    },
+    {
+      "site": "fengshan-academy",
+      "name": "陆军官校",
+      "nameEn": "ROC Military Academy",
+      "affiliation": "TW",
+      "branch": "陆军",
+      "echelon": "学校",
+      "notes": "陆军军官养成；前身黄埔军校。",
+      "confidence": "confirmed"
+    },
+    {
+      "site": "gangshan-ab",
+      "name": "空军官校 (飞行训练)",
+      "nameEn": "ROC Air Force Academy",
+      "affiliation": "TW",
+      "branch": "空军",
+      "echelon": "学校",
+      "equipmentSummary": "T-5 勇鹰、AT-3 教练机",
+      "notes": "T-5 勇鹰自 2020 年起交付，用于取代 AT-3 与 F-5。",
+      "confidence": "reported"
+    },
+    {
+      "site": "camp-zama",
+      "name": "驻日美陆军司令部",
+      "nameEn": "U.S. Army Japan (USARJ)",
+      "affiliation": "US",
+      "branch": "陆军",
+      "echelon": "司令部",
+      "notes": "负责陆军在日本的指挥、与陆上自卫队的联合训练协调。",
+      "confidence": "confirmed",
+      "img": "s-zama"
+    },
+    {
+      "site": "pearl-harbor",
+      "name": "美国太平洋舰队司令部",
+      "nameEn": "U.S. Pacific Fleet (PACFLT)",
+      "affiliation": "US",
+      "branch": "海军",
+      "echelon": "司令部",
+      "notes": "管辖第三、第七舰队；位于珍珠港。",
+      "confidence": "confirmed"
+    },
+    {
+      "site": "indopacom-hq",
+      "name": "美国印太司令部",
+      "nameEn": "U.S. Indo-Pacific Command",
+      "affiliation": "US",
+      "branch": "联合",
+      "echelon": "战区司令部",
+      "notes": "统管驻日、驻韩美军及太平洋各军种司令部。",
+      "confidence": "confirmed"
+    },
+    {
+      "site": "ainoura",
+      "name": "水陆机动团 (ARDB)",
+      "nameEn": "Amphibious Rapid Deployment Brigade",
+      "affiliation": "JP",
+      "branch": "陆上自卫队",
+      "echelon": "团(旅级)",
+      "equipmentSummary": "AAV-7 两栖突击车、V-22 协同",
+      "notes": "2018-03 新编，日本首支专业两栖作战部队。",
+      "confidence": "confirmed",
+      "img": "s-ainoura"
+    },
+    {
+      "site": "kanoya",
+      "name": "第 1 航空群",
+      "nameEn": "JMSDF 1st Air Group",
+      "affiliation": "JP",
+      "branch": "海上自卫队",
+      "echelon": "航空群",
+      "equipmentSummary": "P-1 反潜巡逻机",
+      "confidence": "reported",
+      "img": "jp-p1"
+    },
+    {
+      "site": "tsuiki",
+      "name": "第 8 航空团",
+      "nameEn": "JASDF 8th Air Wing",
+      "affiliation": "JP",
+      "branch": "航空自卫队",
+      "echelon": "航空团",
+      "equipmentSummary": "F-2 战斗机",
+      "confidence": "reported"
+    },
+    {
+      "site": "chitose",
+      "name": "第 2 航空团",
+      "nameEn": "JASDF 2nd Air Wing",
+      "affiliation": "JP",
+      "branch": "航空自卫队",
+      "echelon": "航空团",
+      "equipmentSummary": "F-15J 战斗机",
+      "confidence": "reported"
+    },
+    {
+      "site": "komatsu",
+      "name": "第 6 航空团",
+      "nameEn": "JASDF 6th Air Wing",
+      "affiliation": "JP",
+      "branch": "航空自卫队",
+      "echelon": "航空团",
+      "equipmentSummary": "F-15J 战斗机",
+      "confidence": "reported"
+    },
+    {
+      "site": "ominato",
+      "name": "大凑地方队",
+      "nameEn": "Ominato District Force",
+      "affiliation": "JP",
+      "branch": "海上自卫队",
+      "echelon": "地方队",
+      "notes": "负责津轻海峡及日本北部海域警戒。",
+      "confidence": "confirmed"
+    },
+    {
+      "site": "atsugi",
+      "name": "第 4 航空群",
+      "nameEn": "JMSDF 4th Air Group",
+      "affiliation": "JP",
+      "branch": "海上自卫队",
+      "echelon": "航空群",
+      "notes": "与美国海军共用厚木设施。",
+      "confidence": "reported"
     }
   ],
   "equipment": [
@@ -2210,6 +2738,365 @@
       "status": "planned",
       "confidence": "unverified",
       "img": "f15ex"
+    },
+    {
+      "slug": "e-2k",
+      "name": "E-2K 鹰眼预警机",
+      "nameEn": "E-2K Hawkeye",
+      "operator": "TW",
+      "tier": "conventional",
+      "category": "预警机",
+      "origin": "美国",
+      "manufacturer": "诺斯罗普·格鲁曼",
+      "summary": "台湾空军的空中预警与指挥管制机，由 E-2T 升级为 E-2K 标准，提供低空目标探测与战斗机引导。",
+      "impact": "在战时承担空域态势共享与舰空联合预警，是防空体系的「眼睛」，数量少，保存与疏散是关键。",
+      "latest": "公开资料对机数有 4–6 架的不同说法，本表仅作定性呈现。",
+      "unit": "架",
+      "status": "in_service",
+      "confidence": "reported",
+      "img": "e2k",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye"
+    },
+    {
+      "slug": "t-5-brave-eagle",
+      "name": "T-5 勇鹰高级教练机",
+      "nameEn": "AIDC T-5 Brave Eagle",
+      "operator": "TW",
+      "tier": "conventional",
+      "category": "教练/轻型战斗机",
+      "origin": "台湾",
+      "manufacturer": "汉翔 (AIDC)",
+      "summary": "国造高级教练机，用以取代 AT-3 与 F-5E/F；2020 年签约，订购 66 架，同时可执行轻型对空/对地任务。",
+      "impact": "维持飞行员培训产能，对 F-16V Block 70 换装的飞行员梯队补充至关重要。",
+      "latest": "勇鹰自 2020 年起交付，空军官校飞行训练已陆续换装。",
+      "orderedQty": 66,
+      "unit": "架",
+      "status": "partial",
+      "contractDate": "2020",
+      "confidence": "confirmed",
+      "img": "ajt5",
+      "sourceUrl": "https://en.wikipedia.org/wiki/AIDC_T-5_Brave_Eagle"
+    },
+    {
+      "slug": "kuang-hua-6",
+      "name": "光华六号飞弹快艇",
+      "nameEn": "Kuang Hua VI-class missile boat",
+      "operator": "TW",
+      "tier": "special",
+      "category": "水面舰艇",
+      "origin": "台湾",
+      "manufacturer": "联合船舶",
+      "summary": "国造排水量约 170 吨的高速导弹快艇，配备雄风系列反舰导弹，隶属海军小型战斗舰艇部队。",
+      "impact": "「小而多」的不对称海上拒止思路的代表：数量多、机动灵活、难被远程精确打击一次性摧毁。",
+      "latest": "与沱江级、迅海级共同构成台湾海军「高效能舰艇」体系。",
+      "unit": "艘",
+      "status": "in_service",
+      "confidence": "reported",
+      "img": "kuanghua6",
+      "imgNote": "图为光华六号快艇在左营中正码头装运的照片",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kuang_Hua_VI-class_missile_boat"
+    },
+    {
+      "slug": "kang-ding",
+      "name": "康定级巡防舰",
+      "nameEn": "Kang Ding-class frigate (La Fayette type)",
+      "operator": "TW",
+      "tier": "conventional",
+      "category": "水面舰艇",
+      "origin": "法国/台湾",
+      "manufacturer": "法国 DCNS / 中船",
+      "summary": "以法国拉斐特级为基础的 6 艘巡防舰，1990 年代引进，排水量约 3,600 吨，具有隐形外形，装备雄风二型反舰导弹。",
+      "impact": "构成台湾海军反舰打击与护航的主力水面编队之一。",
+      "latest": "近年多次现代化改良，具体编制与性能以海军公开为准。",
+      "orderedQty": 6,
+      "deliveredQty": 6,
+      "unit": "艘",
+      "status": "in_service",
+      "confidence": "confirmed",
+      "img": "kangding",
+      "imgNote": "图为同型的法国拉斐特级巡防舰（非台湾海军自有舰艇）",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kang_Ding-class_frigate"
+    },
+    {
+      "slug": "p-3c",
+      "name": "P-3C 反潜巡逻机",
+      "nameEn": "P-3C Orion",
+      "operator": "TW",
+      "tier": "conventional",
+      "category": "反潜机",
+      "origin": "美国",
+      "manufacturer": "洛克希德",
+      "summary": "海军航空部队的 12 架 P-3C 反潜巡逻机，来自美国海军退役后的整修移转；负责台湾周边及东部海域的反潜、海上监视。",
+      "impact": "在东部与南部海域的反潜监视是台湾海军面对水下威胁的重要手段。",
+      "latest": "公开信息显示 12 架已陆续交付 (2013 年起)，主要驻屏东。",
+      "orderedQty": 12,
+      "deliveredQty": 12,
+      "unit": "架",
+      "status": "in_service",
+      "contractDate": "2007",
+      "confidence": "reported",
+      "img": "p3c",
+      "imgNote": "图为美国海军 P-3C，同型机，非台湾自有机",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion"
+    },
+    {
+      "slug": "uh-60m",
+      "name": "UH-60M 黑鹰直升机",
+      "nameEn": "UH-60M Black Hawk",
+      "operator": "TW",
+      "tier": "conventional",
+      "category": "通用直升机",
+      "origin": "美国",
+      "manufacturer": "西科斯基",
+      "summary": "台湾陆军航空部队的通用/运输直升机，2010 年美方通知国会对台军售，约 60 架，用于取代老旧的 UH-1H。",
+      "impact": "提升战时兵力运送、伤患后送和离岛支援能力。",
+      "latest": "公开报道称已全部交付，用于战备、救灾与后送演训；具体机数以国防部公布为准。",
+      "orderedQty": 60,
+      "deliveredQty": 60,
+      "unit": "架",
+      "status": "in_service",
+      "contractDate": "2010-01",
+      "confidence": "reported",
+      "img": "uh60m",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk"
+    },
+    {
+      "slug": "us-f35b-iwakuni",
+      "name": "F-35B 闪电 II（驻岩国）",
+      "nameEn": "F-35B Lightning II (VMFA-121, Iwakuni)",
+      "operator": "US",
+      "tier": "special",
+      "category": "战斗机",
+      "origin": "美国",
+      "manufacturer": "洛克希德·马丁",
+      "summary": "美国海军陆战队的短距起飞/垂直降落隐形战斗机；2017-01 起 VMFA-121 在岩国基地常态部署，是 F-35B 首个海外前沿中队。",
+      "impact": "可在短跑道和两栖攻击舰上起降，使第一岛链沿线小型机场的利用价值大增。",
+      "latest": "与日本海自出云/加贺级改装后的 F-35B 运用互补。",
+      "unit": "架",
+      "status": "in_service",
+      "confidence": "confirmed",
+      "img": "us-f35b",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marine_Corps_Air_Station_Iwakuni"
+    },
+    {
+      "slug": "us-mv22",
+      "name": "MV-22 鱼鹰倾转旋翼机（冲绳）",
+      "nameEn": "MV-22B Osprey (VMM-265, Futenma)",
+      "operator": "US",
+      "tier": "conventional",
+      "category": "倾转旋翼机",
+      "origin": "美国",
+      "manufacturer": "贝尔/波音",
+      "summary": "2012 年起取代 CH-46E 部署于普天间基地，用于海军陆战队的远征投送与岛屿间机动。",
+      "impact": "航程与速度显著大于传统直升机，使冲绳海军陆战队可在岛链间快速机动。",
+      "latest": "普天间基地的搬迁问题 (辺野古) 与机型安全争议长期存在。",
+      "unit": "架",
+      "status": "in_service",
+      "confidence": "confirmed",
+      "img": "us-mv22",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Marine_Corps_Air_Station_Futenma"
+    },
+    {
+      "slug": "us-cvn73",
+      "name": "乔治·华盛顿号航空母舰（横须贺）",
+      "nameEn": "USS George Washington (CVN-73)",
+      "operator": "US",
+      "tier": "special",
+      "category": "航空母舰",
+      "origin": "美国",
+      "manufacturer": "纽波特纽斯造船厂",
+      "summary": "美国海军唯一前沿部署于日本的核动力航母，第七舰队旗舰与第五舰载机联队 (CVW-5) 的母舰。",
+      "impact": "为西太平洋提供常态海空打击与指挥能力。",
+      "latest": "乔治·华盛顿号 2008–2015 年曾部署横须贺，后由罗纳德·里根号接替，2024 年再度回到横须贺。",
+      "unit": "艘",
+      "status": "in_service",
+      "confidence": "confirmed",
+      "img": "us-cvn73",
+      "sourceUrl": "https://en.wikipedia.org/wiki/USS_George_Washington_(CVN-73)"
+    },
+    {
+      "slug": "us-desron15",
+      "name": "第 15 驱逐舰分舰队 (横须贺)",
+      "nameEn": "Destroyer Squadron 15 (DESRON 15)",
+      "operator": "US",
+      "tier": "conventional",
+      "category": "水面舰艇",
+      "origin": "美国",
+      "manufacturer": "巴斯钢铁/英格尔斯",
+      "summary": "驻横须贺的第七舰队水面作战主体，由一批阿利·伯克级宙斯盾驱逐舰构成，与海自护卫舰同港协同。",
+      "impact": "承担台湾海峡通过、联合反潜与弹道导弹防御任务。",
+      "latest": "美军舰艇通过台湾海峡自 2018 年起明显增多，由美方公布的次数与频率有年度差异。",
+      "unit": "艘",
+      "status": "in_service",
+      "confidence": "reported",
+      "img": "us-desron15",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Fleet_Activities_Yokosuka"
+    },
+    {
+      "slug": "jp-taigei",
+      "name": "大鲸级潜艇",
+      "nameEn": "Taigei-class submarine",
+      "operator": "JP",
+      "tier": "special",
+      "category": "潜艇",
+      "origin": "日本",
+      "manufacturer": "三菱重工 / 川崎重工",
+      "summary": "日本最新一代常规动力潜艇，排水量约 3,000 吨，采用锂离子电池，续航与水下机动大幅提升；首舰大鲸号 2022-03 服役。",
+      "impact": "潜艇规模扩大 (22 艘体制) 是日本应对西南诸岛海域的重要手段。",
+      "latest": "后续舰逐年入役，计划共 7 艘，作为苍龙级的后继逐步构成 22 艘潜艇体制。",
+      "unit": "艘",
+      "status": "in_service",
+      "confidence": "confirmed",
+      "img": "jp-taigei",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Taigei-class_submarine"
+    },
+    {
+      "slug": "jp-mogami",
+      "name": "最上级护卫舰 (FFM)",
+      "nameEn": "Mogami-class frigate (FFM)",
+      "operator": "JP",
+      "tier": "conventional",
+      "category": "水面舰艇",
+      "origin": "日本",
+      "manufacturer": "三菱重工",
+      "summary": "多功能紧凑型护卫舰，首舰最上号 2022-04 服役，以较少人员运用无人化与模块化装备。",
+      "impact": "补充海自护卫舰队数量，兼顾扫雷与反潜；升级型已被澳大利亚选为 SEA 3000 护卫舰基型，是日本国产军售重要事件。",
+      "latest": "规划建造 12 艘，另有改进型 (新型 FFM) 的订购。",
+      "unit": "艘",
+      "status": "in_service",
+      "confidence": "reported",
+      "img": "jp-mogami",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mogami-class_frigate"
+    },
+    {
+      "slug": "jp-type10",
+      "name": "10 式战车",
+      "nameEn": "Type 10 main battle tank",
+      "operator": "JP",
+      "tier": "conventional",
+      "category": "主战坦克",
+      "origin": "日本",
+      "manufacturer": "三菱重工",
+      "summary": "日本陆自第 4 代主战坦克，2010 年制式，重约 44 吨，具备网络化作战与较好的机动性。",
+      "impact": "重量适中，便于国内桥梁与铁路运输，主要部署于九州与北海道，用于机动反击。",
+      "latest": "目前部分重装备正逐步从北方转向西南方向。",
+      "unit": "辆",
+      "status": "in_service",
+      "confidence": "confirmed",
+      "img": "jp-type10",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Type_10"
+    },
+    {
+      "slug": "jp-type16",
+      "name": "16 式机动战斗车",
+      "nameEn": "Type 16 Maneuver Combat Vehicle",
+      "operator": "JP",
+      "tier": "conventional",
+      "category": "装甲车辆",
+      "origin": "日本",
+      "manufacturer": "三菱重工",
+      "summary": "8×8 轮式装甲战斗车辆，装备 105mm 线膛炮，2016 年制式，适于公路机动与快速部署。",
+      "impact": "用于岛屿战斗中的快速支援，同时可通过运输机/舰艇机动到离岛。",
+      "latest": "已列装本州及部分西南方向单位。",
+      "unit": "辆",
+      "status": "in_service",
+      "confidence": "confirmed",
+      "img": "jp-type16",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Type_16_Maneuver_Combat_Vehicle"
+    },
+    {
+      "slug": "jp-p1",
+      "name": "P-1 反潜巡逻机",
+      "nameEn": "Kawasaki P-1",
+      "operator": "JP",
+      "tier": "conventional",
+      "category": "反潜机",
+      "origin": "日本",
+      "manufacturer": "川崎重工",
+      "summary": "日本国产四发喷气式反潜机，2013 年装备，用来取代 P-3C；使用国产传感器与 IHI 发动机。",
+      "impact": "航程与速度都大于 P-3C，是日本监视东海、巴士海峡与西太平洋的主要平台。",
+      "latest": "海自航空群陆续换装，鹿屋、厚木、八户等基地为主要驻地。",
+      "unit": "架",
+      "status": "in_service",
+      "confidence": "confirmed",
+      "img": "jp-p1",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kawasaki_P-1"
+    },
+    {
+      "slug": "jp-v22",
+      "name": "陆自 V-22 鱼鹰",
+      "nameEn": "JGSDF V-22 Osprey",
+      "operator": "JP",
+      "tier": "conventional",
+      "category": "倾转旋翼机",
+      "origin": "美国",
+      "manufacturer": "贝尔/波音",
+      "summary": "陆上自卫队共 17 架 V-22，用于水陆机动团的岛屿机动与离岛夺回行动；最初暂驻木更津，后迁至佐贺。",
+      "impact": "提供比直升机更远的航程，配合水陆机动团的两栖作战。",
+      "latest": "佐贺空港旁的新驻屯地为长期驻地，当地居民与环境争议仍在。",
+      "orderedQty": 17,
+      "unit": "架",
+      "status": "in_service",
+      "confidence": "reported",
+      "img": "jp-v22",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey"
+    },
+    {
+      "slug": "jp-e2d",
+      "name": "E-2D 先进鹰眼预警机",
+      "nameEn": "JASDF E-2D Advanced Hawkeye",
+      "operator": "JP",
+      "tier": "conventional",
+      "category": "预警机",
+      "origin": "美国",
+      "manufacturer": "诺斯罗普·格鲁曼",
+      "summary": "航空自卫队升级预警机队，计划共 13 架，用于取代 E-2C，具备更强的雷达和合作交战能力 (CEC)。",
+      "impact": "强化西南诸岛方向对低空巡航导弹的预警与战斗机引导。",
+      "latest": "首批自 2019 年起逐步交付，驻三泽基地并向西南方向前出部署。",
+      "orderedQty": 13,
+      "unit": "架",
+      "status": "partial",
+      "confidence": "reported",
+      "img": "jp-e2d",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye"
+    },
+    {
+      "slug": "jp-aav7",
+      "name": "AAV-7 两栖突击车",
+      "nameEn": "AAV-7A1 RAM/RS (JGSDF)",
+      "operator": "JP",
+      "tier": "conventional",
+      "category": "两栖车辆",
+      "origin": "美国",
+      "manufacturer": "BAE 系统",
+      "summary": "日本陆自水陆机动团使用的两栖装甲输送车，约 58 辆，自 2018–2019 年装备，用于登陆与离岛夺回任务。",
+      "impact": "是日本拥有两栖登陆能力的象征，数量有限，以演训与联合行动为主。",
+      "latest": "国产两栖车辆的后继计划仍在讨论。",
+      "orderedQty": 58,
+      "unit": "辆",
+      "status": "in_service",
+      "confidence": "reported",
+      "img": "jp-aav7",
+      "imgNote": "图为日美联合登陆训练",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Amphibious_Rapid_Deployment_Brigade"
+    },
+    {
+      "slug": "jp-type03",
+      "name": "03 式中程地对空导弹 (改)",
+      "nameEn": "Type 03 Chu-SAM Kai",
+      "operator": "JP",
+      "tier": "conventional",
+      "category": "防空反导",
+      "origin": "日本",
+      "manufacturer": "东芝 / 三菱电机",
+      "summary": "陆自主力中程防空导弹，具备同时拦截多个目标的能力，改进型 (Kai) 提升对巡航导弹的拦截性能。",
+      "impact": "2026 年日本防卫省宣布在与那国部署 03 式中程防空导弹的计划，用于强化最西端岛屿的防空。",
+      "latest": "与那国部署计划预计 2026 年后推进。",
+      "unit": "套",
+      "status": "in_service",
+      "confidence": "reported",
+      "img": "jp-type03",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Type_03_Chu-SAM"
     }
   ],
   "deployments": [
@@ -2387,6 +3274,84 @@
       "site": "naha",
       "note": "改良 F-2 将配备空射型 12 式，2027 年度于百里基地起服役（计划）。",
       "confidence": "reported"
+    },
+    {
+      "equipment": "t-5-brave-eagle",
+      "site": "gangshan-ab",
+      "note": "空军官校飞行训练使用。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "p-3c",
+      "site": "pingtung-ab",
+      "note": "海军航空部队驻地。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "kang-ding",
+      "site": "zuoying-naval",
+      "note": "康定级主要停靠母港之一。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "us-f35b-iwakuni",
+      "site": "iwakuni",
+      "note": "VMFA-121 常态驻扎，F-35B 首个海外前沿中队。",
+      "confidence": "confirmed"
+    },
+    {
+      "equipment": "us-mv22",
+      "site": "futenma",
+      "note": "VMM-265 驻扎，2012 年起取代 CH-46E。",
+      "confidence": "confirmed"
+    },
+    {
+      "equipment": "us-cvn73",
+      "site": "yokosuka",
+      "note": "前沿部署核动力航母，第七舰队旗舰。",
+      "confidence": "confirmed"
+    },
+    {
+      "equipment": "us-desron15",
+      "site": "yokosuka",
+      "note": "第七舰队驱逐舰分舰队。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "jp-mogami",
+      "site": "yokosuka-jmsdf",
+      "note": "首舰最上号入港横须贺（据公开照片）。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "jp-taigei",
+      "site": "kure",
+      "note": "大鲸级潜艇母港之一。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "jp-p1",
+      "site": "kanoya",
+      "note": "P-1 反潜巡逻机驻地。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "jp-e2d",
+      "site": "misawa",
+      "note": "预警机部队。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "jp-aav7",
+      "site": "ainoura",
+      "note": "水陆机动团装备。",
+      "confidence": "reported"
+    },
+    {
+      "equipment": "jp-type03",
+      "site": "yonaguni",
+      "note": "2026-02 防卫省宣布的与那国部署计划，实际进度待核实。",
+      "confidence": "unverified"
     }
   ],
   "deliveries": [
@@ -2442,6 +3407,36 @@
       "equipment": "hcds",
       "date": "2025",
       "note": "5 辆发射车与 1 辆雷达车等支援装备已交付；2026 年底前预计再交付 100 枚导弹。"
+    },
+    {
+      "equipment": "us-mv22",
+      "date": "2012-10",
+      "qty": 12,
+      "note": "首批 12 架 MV-22 抵达普天间。"
+    },
+    {
+      "equipment": "us-f35b-iwakuni",
+      "date": "2017-01",
+      "qty": 10,
+      "note": "VMFA-121 首批 10 架 F-35B 抵达岩国。"
+    },
+    {
+      "equipment": "us-cvn73",
+      "date": "2024-11",
+      "qty": 1,
+      "note": "乔治·华盛顿号再次抵达横须贺。"
+    },
+    {
+      "equipment": "jp-taigei",
+      "date": "2022-03",
+      "qty": 1,
+      "note": "首舰大鲸号服役。"
+    },
+    {
+      "equipment": "jp-mogami",
+      "date": "2022-04",
+      "qty": 1,
+      "note": "首舰最上号服役。"
     }
   ],
   "events": [
@@ -2897,6 +3892,17 @@
       "id": "2025-10-30-85"
     },
     {
+      "date": "2025-10-24",
+      "country": "CN",
+      "kind": "policy",
+      "title": "全国人大常委会设立「台湾光复纪念日」(10 月 25 日)",
+      "importance": 1,
+      "confidence": "reported",
+      "summary": "引发台北方面对「历史叙述」的反驳。",
+      "actor": "全国人大常委会",
+      "id": "2025-10-24-160"
+    },
+    {
       "date": "2025-10-21",
       "country": "JP",
       "kind": "policy",
@@ -2972,6 +3978,39 @@
       "summary": "为期 10 天，城镇防卫与全民防卫动员结合。",
       "actor": "台湾国防部",
       "id": "2025-07-09-78"
+    },
+    {
+      "date": "2025-07",
+      "country": "US",
+      "kind": "statement",
+      "title": "媒体报道赖清德计划的美国过境行程未获批准",
+      "importance": 1,
+      "confidence": "reported",
+      "summary": "台北方面称出访行程为「延后」，美国官员未公开确认。",
+      "actor": "美国政府",
+      "id": "2025-07-159"
+    },
+    {
+      "date": "2025-06",
+      "country": "CN",
+      "kind": "military",
+      "title": "辽宁舰与山东舰双航母首次在西太平洋同时活动",
+      "importance": 2,
+      "confidence": "reported",
+      "summary": "日本防卫省通报两艘航母活动于第二岛链以内外海域。",
+      "actor": "解放军海军",
+      "id": "2025-06-158"
+    },
+    {
+      "date": "2025-05-31",
+      "country": "US",
+      "kind": "statement",
+      "title": "美国国防部长赫格塞斯在香格里拉对话称中国威胁「可能迫在眉睫」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "呼吁亚洲盟友提高国防投入。",
+      "actor": "赫格塞斯",
+      "id": "2025-05-31-157"
     },
     {
       "date": "2025-04-21",
@@ -3074,6 +4113,17 @@
       "id": "2024-12-09-69"
     },
     {
+      "date": "2024-11-05",
+      "country": "US",
+      "kind": "policy",
+      "title": "特朗普赢得美国总统大选",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "此后美台关系与对台军售进入新的不确定期。",
+      "actor": "美国",
+      "id": "2024-11-05-156"
+    },
+    {
       "date": "2024-10-25",
       "country": "US",
       "kind": "arms_sale",
@@ -3105,6 +4155,51 @@
       "summary": "此后加拿大、澳大利亚、英国等国舰艇亦曾通过。",
       "actor": "海上自卫队",
       "id": "2024-09-25-66"
+    },
+    {
+      "date": "2024-09-18",
+      "country": "CN",
+      "kind": "military",
+      "title": "辽宁舰首次在与那国岛与西表岛之间航行",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "日方公开航母穿越两岛间的毗连区。",
+      "actor": "解放军海军",
+      "site": "yonaguni",
+      "id": "2024-09-18-155"
+    },
+    {
+      "date": "2024-08-26",
+      "country": "JP",
+      "kind": "military",
+      "title": "中国军机首次被日本认定侵入领空",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "中国 Y-9 情报收集机在长崎县男女群岛附近短暂侵入日本领空，日方提出强烈抗议。",
+      "actor": "解放军空军",
+      "id": "2024-08-26-154"
+    },
+    {
+      "date": "2024-07-28",
+      "country": "JP",
+      "kind": "policy",
+      "title": "日美「2+2」：美军将驻日美军司令部升级为联合部队司令部",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "日方同时设立自卫队统合作战司令部以对应。",
+      "actor": "日美两国政府",
+      "id": "2024-07-28-153"
+    },
+    {
+      "date": "2024-07-22",
+      "country": "TW",
+      "kind": "exercise",
+      "title": "「汉光 40 号」实兵演习",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "实兵演习由 4 天延长至 5 天，纳入城镇抗登陆与全民防卫。",
+      "actor": "台湾国防部",
+      "id": "2024-07-22-152"
     },
     {
       "date": "2024-07-08",
@@ -3203,6 +4298,17 @@
       "id": "2024-02-14-57"
     },
     {
+      "date": "2024-01-15",
+      "country": "CN",
+      "kind": "policy",
+      "title": "瑙鲁与台湾「断交」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "台湾大选两日后，台湾邦交国降至 12 个。",
+      "actor": "瑙鲁",
+      "id": "2024-01-15-151"
+    },
+    {
       "date": "2024-01-13",
       "country": "TW",
       "kind": "policy",
@@ -3259,6 +4365,17 @@
       "id": "2023-11-15-52"
     },
     {
+      "date": "2023-11-15",
+      "country": "US",
+      "kind": "statement",
+      "title": "拜登与习近平在旧金山近郊会晤",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "重启军事沟通机制；拜登强调美国一中政策不变。",
+      "actor": "拜登 / 习近平",
+      "id": "2023-11-15-150"
+    },
+    {
       "date": "2023-09-28",
       "country": "TW",
       "kind": "military",
@@ -3269,6 +4386,17 @@
       "actor": "台湾海军",
       "site": "zuoying-naval",
       "id": "2023-09-28-51"
+    },
+    {
+      "date": "2023-09-12",
+      "country": "CN",
+      "kind": "policy",
+      "title": "大陆发布《支持福建探索海峡两岸融合发展新路建设两岸融合发展示范区的意见》",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "福建被定位为两岸融合发展示范区。",
+      "actor": "中共中央 / 国务院",
+      "id": "2023-09-12-149"
     },
     {
       "date": "2023-08-19",
@@ -3293,6 +4421,17 @@
       "id": "2023-07-28-49"
     },
     {
+      "date": "2023-07-24",
+      "country": "TW",
+      "kind": "exercise",
+      "title": "「汉光 39 号」实兵演习",
+      "importance": 1,
+      "confidence": "reported",
+      "summary": "实兵演练为期 5 天，加入城镇防卫与联合反登陆课目。",
+      "actor": "台湾国防部",
+      "id": "2023-07-24-148"
+    },
+    {
       "date": "2023-04-08",
       "country": "CN",
       "kind": "exercise",
@@ -3312,6 +4451,17 @@
       "confidence": "confirmed",
       "actor": "蔡英文 / 麦卡锡",
       "id": "2023-04-05-47"
+    },
+    {
+      "date": "2023-03-26",
+      "country": "CN",
+      "kind": "policy",
+      "title": "洪都拉斯与台湾「断交」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "台湾邦交国降至 13 个。",
+      "actor": "洪都拉斯",
+      "id": "2023-03-26-147"
     },
     {
       "date": "2023-03-16",
@@ -3336,6 +4486,17 @@
       "actor": "美国/菲律宾",
       "site": "lal-lo",
       "id": "2023-02-01-45"
+    },
+    {
+      "date": "2023-01-11",
+      "country": "JP",
+      "kind": "policy",
+      "title": "日美「2+2」会议：美军在冲绳设立濒海团，日方强化西南防卫",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "双方同意在冲绳设立第 12 海军陆战濒海团，并加强联合运用。",
+      "actor": "日美两国政府",
+      "id": "2023-01-11-146"
     },
     {
       "date": "2022-12-27",
@@ -3371,6 +4532,16 @@
       "id": "2022-12-16-42"
     },
     {
+      "date": "2022-11-26",
+      "country": "TW",
+      "kind": "policy",
+      "title": "九合一选举：民进党败选，蔡英文辞去党主席",
+      "importance": 1,
+      "confidence": "confirmed",
+      "actor": "民进党",
+      "id": "2022-11-26-145"
+    },
+    {
       "date": "2022-10-16",
       "country": "CN",
       "kind": "statement",
@@ -3391,6 +4562,17 @@
       "summary": "在 CBS 《60 分钟》访谈中表示，若遭遇前所未有的攻击，美军会防卫台湾。",
       "actor": "拜登",
       "id": "2022-09-18-40"
+    },
+    {
+      "date": "2022-09-02",
+      "country": "US",
+      "kind": "arms_sale",
+      "title": "美国批准约 11 亿美元对台军售",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "包括鱼叉导弹、响尾蛇导弹与监视雷达的后续支持。",
+      "actor": "美国国务院",
+      "id": "2022-09-02-144"
     },
     {
       "date": "2022-08-10",
@@ -3425,6 +4607,29 @@
       "id": "2022-08-02-37"
     },
     {
+      "date": "2022-07-25",
+      "country": "TW",
+      "kind": "exercise",
+      "title": "「汉光 38 号」实兵演习",
+      "importance": 1,
+      "confidence": "reported",
+      "summary": "汉光系列演习年度举行，以抗登陆与联合防空为主要课目。",
+      "actor": "台湾国防部",
+      "id": "2022-07-25-143"
+    },
+    {
+      "date": "2022-07-01",
+      "country": "TW",
+      "kind": "military",
+      "title": "雄风三型导弹在左营海军基地「误射」事件",
+      "importance": 1,
+      "confidence": "confirmed",
+      "summary": "一艘舰艇在基地内误射反舰导弹，击中一艘渔船，造成 1 人死亡，国防部道歉并检讨管理。",
+      "actor": "台湾海军",
+      "site": "zuoying-naval",
+      "id": "2022-07-01-142"
+    },
+    {
       "date": "2022-05-23",
       "country": "US",
       "kind": "statement",
@@ -3447,6 +4652,17 @@
       "id": "2022-01-01-35"
     },
     {
+      "date": "2021-12-10",
+      "country": "CN",
+      "kind": "policy",
+      "title": "尼加拉瓜与台湾「断交」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "台湾邦交国降至 14 个。",
+      "actor": "尼加拉瓜",
+      "id": "2021-12-10-141"
+    },
+    {
       "date": "2021-12-01",
       "country": "JP",
       "kind": "statement",
@@ -3455,6 +4671,17 @@
       "confidence": "confirmed",
       "actor": "安倍晋三",
       "id": "2021-12-01-34"
+    },
+    {
+      "date": "2021-11-18",
+      "country": "TW",
+      "kind": "policy",
+      "title": "「台湾代表处」在立陶宛首都维尔纽斯揭牌",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "引发立陶宛与北京之间的外交与经贸摩擦。",
+      "actor": "台湾外交部",
+      "id": "2021-11-18-140"
     },
     {
       "date": "2021-10-04",
@@ -3466,6 +4693,17 @@
       "summary": "刷新当时纪录。",
       "actor": "解放军空军",
       "id": "2021-10-04-33"
+    },
+    {
+      "date": "2021-09-22",
+      "country": "TW",
+      "kind": "policy",
+      "title": "台湾正式申请加入 CPTPP",
+      "importance": 1,
+      "confidence": "confirmed",
+      "summary": "同月中国大陆也提出申请，成为地缘政治性的竞争焦点。",
+      "actor": "台湾行政院",
+      "id": "2021-09-22-139"
     },
     {
       "date": "2021-07-13",
@@ -3500,6 +4738,17 @@
       "id": "2021-04-16-30"
     },
     {
+      "date": "2021-04-14",
+      "country": "US",
+      "kind": "statement",
+      "title": "拜登政府派出非官方代表团访台",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "由前参议员多德、前副国务卿阿米蒂奇等组成，被视为向北京与台北传达支持的信号。",
+      "actor": "拜登政府",
+      "id": "2021-04-14-138"
+    },
+    {
       "date": "2021-03-26",
       "country": "CN",
       "kind": "military",
@@ -3509,6 +4758,17 @@
       "summary": "当时的单日最高纪录。",
       "actor": "解放军空军",
       "id": "2021-03-26-29"
+    },
+    {
+      "date": "2021-01-09",
+      "country": "US",
+      "kind": "policy",
+      "title": "美国国务院取消与台湾官方往来的「自我设限」规定",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "国务卿蓬佩奥宣布终止数十年来对美台官员交往的内部限制。",
+      "actor": "蓬佩奥",
+      "id": "2021-01-09-137"
     },
     {
       "date": "2020-12-27",
@@ -3555,6 +4815,17 @@
       "id": "2020-09-17-25"
     },
     {
+      "date": "2020-09-17",
+      "country": "US",
+      "kind": "statement",
+      "title": "美国国务院次卿克拉奇访台，出席李登辉追思会",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "是美国国务院自 1979 年以来访台的最高级别官员之一。",
+      "actor": "凯斯·克拉奇",
+      "id": "2020-09-17-136"
+    },
+    {
       "date": "2020-08-09",
       "country": "US",
       "kind": "statement",
@@ -3564,6 +4835,17 @@
       "summary": "1979 年以来美国内阁级官员访台层级最高之一。",
       "actor": "阿扎",
       "id": "2020-08-09-24"
+    },
+    {
+      "date": "2020-05-20",
+      "country": "TW",
+      "kind": "statement",
+      "title": "蔡英文发表第二任期就职演说",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "表示将以「和平、对等、民主、对话」处理两岸关系。",
+      "actor": "蔡英文",
+      "id": "2020-05-20-135"
     },
     {
       "date": "2020-04-24",
@@ -3599,6 +4881,17 @@
       "id": "2020-01-11-21"
     },
     {
+      "date": "2019-12-31",
+      "country": "TW",
+      "kind": "policy",
+      "title": "《反渗透法》通过",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "旨在防范境外敌对势力对台湾选举、政治献金与社会舆论的渗透。",
+      "actor": "立法院",
+      "id": "2019-12-31-134"
+    },
+    {
       "date": "2019-12-17",
       "country": "CN",
       "kind": "military",
@@ -3608,6 +4901,17 @@
       "summary": "中国首艘国产航母服役；12 月下旬穿越台湾海峡。",
       "actor": "解放军海军",
       "id": "2019-12-17-20"
+    },
+    {
+      "date": "2019-09-16",
+      "country": "CN",
+      "kind": "policy",
+      "title": "所罗门群岛与台湾「断交」；9-20 基里巴斯随后跟进",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "台湾邦交国自 17 个降至 15 个。",
+      "actor": "所罗门群岛 / 基里巴斯",
+      "id": "2019-09-16-133"
     },
     {
       "date": "2019-08-20",
@@ -3630,6 +4934,17 @@
       "summary": "总额约 22 亿美元。",
       "actor": "美国国务院",
       "id": "2019-07-08-18"
+    },
+    {
+      "date": "2019-06-01",
+      "country": "US",
+      "kind": "policy",
+      "title": "美国国防部《印太战略报告》称台湾为「可靠伙伴」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "报告强调《台湾关系法》与向台湾提供防御装备的承诺。",
+      "actor": "美国国防部",
+      "id": "2019-06-01-132"
     },
     {
       "date": "2019-03-31",
@@ -3666,6 +4981,17 @@
       "id": "2019-01-02-15"
     },
     {
+      "date": "2019-01-02",
+      "country": "TW",
+      "kind": "statement",
+      "title": "蔡英文回应《告台湾同胞书》：台湾绝不接受「一国两制」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "蔡英文强调两岸关系需在尊重台湾人民意愿的基础上由双方协商。",
+      "actor": "蔡英文",
+      "id": "2019-01-02-131"
+    },
+    {
       "date": "2018-12-18",
       "country": "JP",
       "kind": "policy",
@@ -3677,6 +5003,17 @@
       "id": "2018-12-18-14"
     },
     {
+      "date": "2018-08-21",
+      "country": "CN",
+      "kind": "policy",
+      "title": "萨尔瓦多与台湾「断交」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "台湾邦交国降至 17 个。",
+      "actor": "萨尔瓦多",
+      "id": "2018-08-21-130"
+    },
+    {
       "date": "2018-07-07",
       "country": "US",
       "kind": "military",
@@ -3686,6 +5023,40 @@
       "summary": "此后美军海峡通过逐渐成为较固定的政治信号。",
       "actor": "美国海军",
       "id": "2018-07-07-13"
+    },
+    {
+      "date": "2018-06-12",
+      "country": "US",
+      "kind": "policy",
+      "title": "美国在台协会 (AIT) 内湖新馆舍启用",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "美国政府在台北内湖建成的新办公设施，被视为美台关系的象征性升级。",
+      "actor": "美国在台协会",
+      "sourceUrl": "https://en.wikipedia.org/wiki/American_Institute_in_Taiwan",
+      "id": "2018-06-12-129"
+    },
+    {
+      "date": "2018-05-01",
+      "country": "CN",
+      "kind": "policy",
+      "title": "多米尼加共和国与台湾「断交」",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "台湾邦交国由 20 个减为 19 个；同月布基纳法索 (5-24) 亦与台湾终止邦交。",
+      "actor": "多米尼加共和国",
+      "id": "2018-05-01-128"
+    },
+    {
+      "date": "2018-04-18",
+      "country": "CN",
+      "kind": "exercise",
+      "title": "解放军海军在台湾海峡举行实弹射击",
+      "importance": 2,
+      "confidence": "reported",
+      "summary": "由福建沿海海域为中心，同期辽宁舰航母编队在台湾周边水域活动。",
+      "actor": "解放军海军",
+      "id": "2018-04-18-127"
     },
     {
       "date": "2018-03-16",
@@ -3709,6 +5080,17 @@
       "summary": "国防授权法首次写入考虑美台军舰互访的内容。",
       "actor": "美国国会/总统",
       "id": "2017-12-12-11"
+    },
+    {
+      "date": "2017-10-18",
+      "country": "CN",
+      "kind": "statement",
+      "title": "中共十九大报告：坚决维护国家主权和领土完整",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "报告重申对台工作方针，强调「绝不容忍任何形式的分裂」。",
+      "actor": "习近平",
+      "id": "2017-10-18-126"
     },
     {
       "date": "2017-06-29",
@@ -3753,6 +5135,18 @@
       "id": "2017-02-09-7"
     },
     {
+      "date": "2016-12-21",
+      "country": "CN",
+      "kind": "policy",
+      "title": "圣多美普林西比与台湾「断交」并与大陆复交",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "台湾邦交国由 22 个减为 21 个。",
+      "actor": "圣多美普林西比",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Foreign_relations_of_Taiwan",
+      "id": "2016-12-21-125"
+    },
+    {
       "date": "2016-12-10",
       "country": "CN",
       "kind": "military",
@@ -3773,6 +5167,19 @@
       "summary": "1979 年中美建交以来美国当选总统与台湾领导人首次公开通话。",
       "actor": "特朗普 / 蔡英文",
       "id": "2016-12-02-5"
+    },
+    {
+      "date": "2016-07-12",
+      "country": "TW",
+      "kind": "statement",
+      "title": "南海仲裁案裁决：太平岛被认定为「岩礁」，台湾当局表示不接受",
+      "importance": 2,
+      "confidence": "confirmed",
+      "summary": "常设仲裁法院裁决否定南沙群岛任何岛礁拥有专属经济区；台湾当局称裁决对台湾「不具拘束力」，并向太平岛派出海军舰艇。",
+      "actor": "台湾当局",
+      "site": "taiping",
+      "sourceUrl": "https://en.wikipedia.org/wiki/South_China_Sea_arbitration",
+      "id": "2016-07-12-124"
     },
     {
       "date": "2016-06-25",
@@ -4270,169 +5677,142 @@
       "date": "2026-04",
       "title": "108 辆 M1A2T 全数抵台，进入转换训练",
       "confidence": "reported"
+    },
+    {
+      "type": "site",
+      "ref": "ncsist",
+      "date": "2021-11",
+      "title": "「海空战力提升计划」特别条例获立法院通过",
+      "body": "约 2,400 亿新台币，主要用于反舰导弹与海空装备采购并提高 NCSIST 导弹年产能。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "site",
+      "ref": "ncsist",
+      "date": "2026-03-27",
+      "title": "总统视察 NCSIST",
+      "body": "总统府公开了赖清德视察中山科学研究院的照片与新闻稿。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "site",
+      "ref": "taipei-port",
+      "date": "2024-12-10",
+      "title": "首批 38 辆 M1A2T 抵达台湾",
+      "body": "M1A2T 自美国海运抵台，卸载于台北港并运往湖口装甲基地。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "site",
+      "ref": "taipei-port",
+      "date": "2026-04-27",
+      "title": "最后 28 辆 M1A2T 抵达台北港",
+      "body": "108 辆全数交付，美方案件结案。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "site",
+      "ref": "camp-zama",
+      "date": "2024-07-28",
+      "title": "日美「2+2」宣布驻日美军升级为联合部队司令部",
+      "body": "座间的美陆军司令部作为陆军组成部分与新联合司令部协同。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "site",
+      "ref": "ainoura",
+      "date": "2018-03-27",
+      "title": "水陆机动团新编",
+      "body": "日本陆自首支两栖作战部队，驻相浦驻屯地，约 2,100 人规模起步。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "site",
+      "ref": "balabac",
+      "date": "2023-02-01",
+      "title": "美菲宣布 EDCA 新增四处场地",
+      "body": "新增场地包括巴拉巴克岛。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "site",
+      "ref": "gamu-isabela",
+      "date": "2023-02-01",
+      "title": "列入 EDCA 新增场地",
+      "body": "位于吕宋岛东北的伊莎贝拉省。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "site",
+      "ref": "shimojishima",
+      "date": "2024",
+      "title": "日本扩大「特定利用机场·港湾」制度",
+      "body": "增加九州、冲绳等地数十处民用设施的平时利用安排。",
+      "confidence": "reported"
+    },
+    {
+      "type": "site",
+      "ref": "pearl-harbor",
+      "date": "2018-05-30",
+      "title": "太平洋司令部更名为印太司令部",
+      "body": "美军为强调印度洋与太平洋的连结，将原太平洋司令部更名为印太司令部。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "equipment",
+      "ref": "us-f35b-iwakuni",
+      "date": "2017-01-18",
+      "title": "VMFA-121 首批 F-35B 抵达岩国",
+      "body": "F-35B 首次部署到海外前沿基地。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "equipment",
+      "ref": "us-mv22",
+      "date": "2012-10-01",
+      "title": "MV-22 首批抵达冲绳普天间",
+      "body": "取代 CH-46E，引发冲绳当地对安全性的抗议。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "equipment",
+      "ref": "jp-taigei",
+      "date": "2022-03-09",
+      "title": "大鲸号潜艇服役",
+      "body": "采用锂离子电池；日本海自潜艇进入 22 艘体制的最后一代。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "equipment",
+      "ref": "jp-mogami",
+      "date": "2022-04-28",
+      "title": "最上号 (FFM-1) 服役",
+      "body": "首艘多功能紧凑型护卫舰。",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "equipment",
+      "ref": "t-5-brave-eagle",
+      "date": "2020-06",
+      "title": "T-5 勇鹰原型机首飞",
+      "body": "汉翔公开原型机试飞。",
+      "confidence": "reported"
+    },
+    {
+      "type": "equipment",
+      "ref": "p-3c",
+      "date": "2013",
+      "title": "首批 P-3C 抵台",
+      "body": "来自美国海军退役整修，后续陆续完成交付。",
+      "confidence": "reported"
+    },
+    {
+      "type": "equipment",
+      "ref": "kang-ding",
+      "date": "1996",
+      "title": "首艘康定级巡防舰服役",
+      "body": "以法国拉斐特级为基础。",
+      "confidence": "confirmed"
     }
-  ],
-  "stats": {
-    "ADIZ_BY_YEAR": [
-      {
-        "year": "2020",
-        "value": 170,
-        "partial": true
-      },
-      {
-        "year": "2021",
-        "value": 972
-      },
-      {
-        "year": "2022",
-        "value": 1738
-      },
-      {
-        "year": "2023",
-        "value": 1703
-      },
-      {
-        "year": "2024",
-        "value": 3075
-      },
-      {
-        "year": "2025",
-        "value": 3762
-      },
-      {
-        "year": "2026",
-        "value": 1741,
-        "partial": true
-      }
-    ],
-    "SORTIES_BY_YEAR": [
-      {
-        "year": "2023",
-        "value": 4734
-      },
-      {
-        "year": "2024",
-        "value": 5107
-      },
-      {
-        "year": "2025",
-        "value": 5448
-      },
-      {
-        "year": "2026",
-        "value": 2561,
-        "partial": true
-      }
-    ],
-    "BACKLOG": [
-      {
-        "name": "F-16 Block 70 (66 架)",
-        "value": 8000,
-        "note": "已抵台 5 架"
-      },
-      {
-        "name": "HIMARS (2025-12，82 具)",
-        "value": 4050
-      },
-      {
-        "name": "M109A7 (60 门，推算)",
-        "value": 4030,
-        "note": "2030 起交付"
-      },
-      {
-        "name": "鱼叉岸防系统 HCDS",
-        "value": 2370,
-        "note": "交付至 2028 年中"
-      },
-      {
-        "name": "NASAMS (3 套)",
-        "value": 1160
-      },
-      {
-        "name": "战术任务网络",
-        "value": 1010
-      },
-      {
-        "name": "MQ-9B (4 架)",
-        "value": 600,
-        "note": "已抵台 2 架"
-      },
-      {
-        "name": "HIMARS (2022 案，18 具)",
-        "value": 520,
-        "note": "预计 2026 年底前"
-      },
-      {
-        "name": "标枪导弹",
-        "value": 375
-      },
-      {
-        "name": "空射鱼叉",
-        "value": 355,
-        "note": "2030 年前交付"
-      },
-      {
-        "name": "TOW-2B 导弹",
-        "value": 353
-      }
-    ],
-    "DRILLS": [
-      {
-        "name": "2022-08 佩洛西访台后演习",
-        "date": "2022-08-04 起",
-        "aircraft": "单日最高约 49 架进入 ADIZ",
-        "ships": "—",
-        "notes": "多枚弹道导弹飞越台湾，数枚落入日本专属经济区；首次大规模跨越中线。",
-        "confidence": "confirmed"
-      },
-      {
-        "name": "联合利剑 (2023-04)",
-        "date": "2023-04-08 — 10",
-        "aircraft": "单日最高 54 架 (4/10)",
-        "ships": "—",
-        "notes": "三天环台演练，回应蔡英文与麦卡锡会面。",
-        "confidence": "confirmed"
-      },
-      {
-        "name": "联合利剑-2024A",
-        "date": "2024-05-23 — 24",
-        "aircraft": "两日约 82 架进入 ADIZ",
-        "ships": "—",
-        "notes": "赖清德就职三天后；海警同步对外岛执法演练。",
-        "confidence": "confirmed"
-      },
-      {
-        "name": "联合利剑-2024B",
-        "date": "2024-10-14",
-        "aircraft": "单日 111 架次入 ADIZ",
-        "ships": "—",
-        "notes": "回应国庆讲话，当时单日纪录。",
-        "confidence": "confirmed"
-      },
-      {
-        "name": "海峡雷霆-2025A",
-        "date": "2025-04-01 — 02",
-        "aircraft": "约 135 架",
-        "ships": "海军 38 + 公务船 12",
-        "notes": "ASPI 统计；演练封锁、港口与能源设施打击。",
-        "confidence": "reported"
-      },
-      {
-        "name": "正义使命-2025",
-        "date": "2025-12-29 — 31",
-        "aircraft": "首日 89；24 小时峰值 130 架次",
-        "ships": "首日海军 14–15 + 海警 13–14；峰值海军 17",
-        "notes": "7 个封控实射区进入 24 海里毗连区；27 枚火箭弹；075 型两栖舰首次参演；857 个国际航班受影响。",
-        "confidence": "confirmed"
-      },
-      {
-        "name": "未命名大规模行动 (2026-10/11)",
-        "date": "2026-10 下旬 — 11 月",
-        "aircraft": "11-02 单日 49 架次",
-        "ships": "解放军 + 海警 100+ 艘",
-        "notes": "ISW/AEI 评估为演练孤立台湾；辽宁舰进入西太平洋、福建舰南海活动；北京未宣布、未命名。",
-        "confidence": "reported"
-      }
-    ]
-  }
+  ]
 }

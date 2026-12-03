@@ -1,4 +1,5 @@
 import type { Confidence, Country, EventItem } from "./core";
+import { EXTRA_EVENTS } from "./extra/events";
 
 type K = "policy" | "statement" | "arms_sale" | "military" | "exercise" | "deployment";
 const C: Confidence = "confirmed";
@@ -148,6 +149,8 @@ export const EVENTS: EventItem[] = [
   ev("2026-12-02", "CN", "military", "东部战区称在东海举行空中战备巡逻，回应日方「挑衅」", 2, C, "日本 12 月底前将修订三份安保文件，中方称其为军事扩张借口。", "东部战区"),
   ev("2026-12", "JP", "policy", "日本三份安保文件（NSS/NDS/DBP）预计年底前完成修订", 3, R, "焦点：防卫费上限、无核三原则文字、核动力潜艇、无人装备与弹药储备。", "日本政府", undefined, "https://www.brookings.edu/articles/japans-forthcoming-national-security-and-defense-strategies-watch-this-space/"),
 ];
+
+EVENTS.push(...EXTRA_EVENTS);
 
 // 补充：为稳定地引用、显示，给事件加上 id 并按日期倒序排序
 EVENTS.forEach((e, i) => {

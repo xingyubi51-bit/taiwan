@@ -191,12 +191,6 @@
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Sikorsky_UH-60M_Black_Hawk_%E2%80%98922_%E2%88%95_27301%E2%80%99.jpg"
  },
- "hf2": {
-  "title": "Taipei Taiwan Taipei-101-Tower-01.jpg",
-  "author": "CEphoto, Uwe Aranas",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-101-Tower-01.jpg"
- },
  "f15ex": {
   "title": "F-15EX Eagle II.jpg",
   "author": "Ethan Wagner",
@@ -208,12 +202,6 @@
   "author": "航空自衛隊",
   "license": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:JASDF_Mitsubishi_F-2_(2).jpg"
- },
- "p8": {
-  "title": "Crew Training Onboard a P-8A Poseidon (9043117).jpg",
-  "author": "U.S. Navy photo by Petty Officer 2nd Class Jacquelin Frost",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Crew_Training_Onboard_a_P-8A_Poseidon_(9043117).jpg"
  },
  "ah64e": {
   "title": "12.30 總統現地視導飛行員操控AH-64E直升機，完成換裝飛行訓練。 (31857711651).jpg",
@@ -245,23 +233,11 @@
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:ROCAF_Beechcraft_1900C_1910_Taxiing_at_Hualien_Air_Force_Base_20160813b.jpg"
  },
- "s-cck": {
-  "title": "ROCAF ambulance H-60062 at Ching Chuang Kang Air Force Base Open Day 20161126b.jpg",
-  "author": "玄史生",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:ROCAF_ambulance_H-60062_at_Ching_Chuang_Kang_Air_Force_Base_Open_Day_20161126b.jpg"
- },
  "s-tainan": {
   "title": "ROCAF E-2T 2501 Display at Tainan Air Force Base 20130810b.jpg",
   "author": "玄史生",
   "license": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:ROCAF_E-2T_2501_Display_at_Tainan_Air_Force_Base_20130810b.jpg"
- },
- "s-hsinchu": {
-  "title": "Hsinchu AFB Ching-kuo Building 20120602.jpg",
-  "author": "玄史生",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Hsinchu_AFB_Ching-kuo_Building_20120602.jpg"
  },
  "s-chihhang": {
   "title": "Overlooking view of Chihhang Air Base on 23 June 2014.jpg",
@@ -299,29 +275,11 @@
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Magang_Tianhou_Temple_20130506.jpg"
  },
- "s-longtan": {
-  "title": "天兵忠靈祠總統訓詞.jpg",
-  "author": "Outlookxp",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%85%B5%E5%BF%A0%E9%9D%88%E7%A5%A0%E7%B8%BD%E7%B5%B1%E8%A8%93%E8%A9%9E.jpg"
- },
- "s-kadena": {
-  "title": "Aerial target at Kadena Air Base 1984.JPEG",
-  "author": "SSgt. Donald S. McMichael, USAF",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Aerial_target_at_Kadena_Air_Base_1984.JPEG"
- },
  "s-futenma": {
   "title": "Senshu University Students Tour MCAS Futenma (8631759).jpg",
   "author": "U.S. Marine Corps photo by Cpl. Tatyana Barnett",
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Senshu_University_Students_Tour_MCAS_Futenma_(8631759).jpg"
- },
- "s-yokosuka": {
-  "title": "Yokosuka Naval Base aerial photo c1959.jpg",
-  "author": "USN",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Yokosuka_Naval_Base_aerial_photo_c1959.jpg"
  },
  "s-sasebo": {
   "title": "US Fleet Activities-Sasebo, Japan.JPG",
@@ -335,23 +293,11 @@
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Yokota_Air_Base_-_Control_Tower_-_2011.jpg"
  },
- "s-misawa": {
-  "title": "Sailor directs an EA-18G during snow storm in Japan (8367035559).jpg",
-  "author": "Official U.S. Navy Page from United States of America",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Sailor_directs_an_EA-18G_during_snow_storm_in_Japan_(8367035559).jpg"
- },
  "s-iwakuni": {
   "title": "CVW-5 Apr2007.jpg",
   "author": "Mass Communication Specialist 3rd Class Jarod Hodge, USN",
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:CVW-5_Apr2007.jpg"
- },
- "s-andersen": {
-  "title": "Firefighters during fire training on Andersen Air Force Base, Guam, Feb. 22, 2023.jpg",
-  "author": "Airman 1st Class Spencer Perkins",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Firefighters_during_fire_training_on_Andersen_Air_Force_Base,_Guam,_Feb._22,_2023.jpg"
  },
  "s-yonaguni": {
   "title": "Yonaguni agarizaki.jpg",
@@ -383,24 +329,6 @@
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:F-16_Fighting_Falcon_Kunsan_Air_Base.JPG"
  },
- "s-osan": {
-  "title": "Winter time at Osan AB -- Clearing first snowfall of the year 160113-F-LU738-076.jpg",
-  "author": "Tech. Sgt. Travis Edwards",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Winter_time_at_Osan_AB_--_Clearing_first_snowfall_of_the_year_160113-F-LU738-076.jpg"
- },
- "s-humphreys": {
-  "title": "Camp Humphreys Conference and Dining Center Groundbreaking- U.S. Army Garrison Humphreys, South Korea - 16 May 2012 (7207995478).jpg",
-  "author": "USAG- Humphreys",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Camp_Humphreys_Conference_and_Dining_Center_Groundbreaking-_U.S._Army_Garrison_Humphreys,_South_Korea_-_16_May_2012_(7207995478).jpg"
- },
- "s-basa": {
-  "title": "2022-07-11 Basa Air Base Road Network.jpg",
-  "author": "Department of Public Works and Highways (DPWH)",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:2022-07-11_Basa_Air_Base_Road_Network.jpg"
- },
  "s-batanes": {
   "title": "Chavayan, Sabtang Island in Batanes, Philippines.jpg",
   "author": "Johnkevinreglos",
@@ -430,18 +358,6 @@
   "author": "まも(Mamo)",
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Mage_Island_East_side.JPG"
- },
- "s-camphansen": {
-  "title": "U S Marines compete in the Okinawa Intramural Marksmanship Competition at Camp Hansen (9593330).jpg",
-  "author": "U.S. Marine Corps photo by Lance Cpl. Joseph Kreis",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:U_S_Marines_compete_in_the_Okinawa_Intramural_Marksmanship_Competition_at_Camp_Hansen_(9593330).jpg"
- },
- "s-nyutabaru": {
-  "title": "Nyutabaru Air Base 200812.jpg",
-  "author": "ja:User:Sanjo",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Nyutabaru_Air_Base_200812.jpg"
  },
  "s-dongyin": {
   "title": "东引直升机场 - Dongyin Heliport - 2016.04 - panoramio.jpg",
@@ -484,5 +400,278 @@
   "author": "高雄市政府海洋局",
   "license": "Attribution",
   "page": "https://commons.wikimedia.org/wiki/File:Port_of_kaohsiung_first_harbor_commercial_area_2021.jpg"
+ },
+ "s-taichungport": {
+  "title": "ROCN PFG2-1109 at Port of Taichung 20170305.jpg",
+  "author": "劉德誠",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ROCN_PFG2-1109_at_Port_of_Taichung_20170305.jpg",
+  "q": "Port of Taichung"
+ },
+ "s-presidential": {
+  "title": "Taipei Taiwan Presidential-Office-Building-01.jpg",
+  "author": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Presidential-Office-Building-01.jpg",
+  "q": "Presidential Office Building Taipei"
+ },
+ "s-mnd": {
+  "title": "ROC Ministry of National Defense press conference 20130326.jpg",
+  "author": "美國之音 申華",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ROC_Ministry_of_National_Defense_press_conference_20130326.jpg",
+  "q": "Ministry of National Defense Republic of China Taipei"
+ },
+ "s-ncsist": {
+  "title": "2026.03.27 President Lai visits National Chung-Shan Institute of Science & Technology.jpg",
+  "author": "中華民國總統府",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2026.03.27_President_Lai_visits_National_Chung-Shan_Institute_of_Science_%26_Technology.jpg",
+  "q": "National Chung-Shan Institute of Science and Technology"
+ },
+ "s-pengjia": {
+  "title": "2022 Huaping Islet, Pengjia Islet & Mianhua Islet.jpg",
+  "author": "Taiwankengo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2022_Huaping_Islet,_Pengjia_Islet_%26_Mianhua_Islet.jpg",
+  "q": "Pengjia Islet"
+ },
+ "s-zama": {
+  "title": "CampZamaSignalTower.jpg",
+  "author": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:CampZamaSignalTower.jpg",
+  "q": "Camp Zama"
+ },
+ "s-atsugi": {
+  "title": "Atsugi air base (2352837131).jpg",
+  "author": "Yamaguchi Yoshiaki from Japan",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Atsugi_air_base_(2352837131).jpg",
+  "q": "Naval Air Facility Atsugi"
+ },
+ "s-pearl": {
+  "title": "Aerial view of Pearl Harbor on 1 June 1986 (6422248).jpg",
+  "author": "PH1 Javner, U.S. Navy",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Pearl_Harbor_on_1_June_1986_(6422248).jpg",
+  "q": "Pearl Harbor aerial"
+ },
+ "s-subic": {
+  "title": "Subic Bay Landscape.jpg",
+  "author": "Vernongstamm",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Subic_Bay_Landscape.jpg",
+  "q": "Subic Bay"
+ },
+ "s-mactan": {
+  "title": "Mactan Air Base.jpg",
+  "author": "P199",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mactan_Air_Base.jpg",
+  "q": "Mactan-Benito Ebuen Air Base"
+ },
+ "s-lumbia": {
+  "title": "Lumbia Airport, Cagayan de Oro I.JPG",
+  "author": "Hans Olav Lien",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lumbia_Airport,_Cagayan_de_Oro_I.JPG",
+  "q": "Lumbia Airport Cagayan de Oro"
+ },
+ "s-balabac": {
+  "title": "Benlen Sandbar of Balabac.jpg",
+  "author": "Ervin Malicdem",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Benlen_Sandbar_of_Balabac.jpg",
+  "q": "Balabac Palawan"
+ },
+ "s-tsuiki": {
+  "title": "Tsuiki Air Base Aerial Photograph.jpg",
+  "author": "国土交通省",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsuiki_Air_Base_Aerial_Photograph.jpg",
+  "q": "Tsuiki Air Base"
+ },
+ "s-chitose": {
+  "title": "Chitose Air Base Control Tower 20070801-001.jpg",
+  "author": "J o",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chitose_Air_Base_Control_Tower_20070801-001.jpg",
+  "q": "Chitose Air Base"
+ },
+ "s-komatsu": {
+  "title": "F-15 JASDF Komatsu air base.jpg",
+  "author": "Z3144228",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:F-15_JASDF_Komatsu_air_base.jpg",
+  "q": "JASDF Komatsu Air Base F-15"
+ },
+ "s-hyakuri": {
+  "title": "RJAH ibaraki-airport airside.JPG",
+  "author": "KURO-E531 at Japanese Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:RJAH_ibaraki-airport_airside.JPG",
+  "q": "Hyakuri Air Base"
+ },
+ "s-shimojishima": {
+  "title": "Shimojishima.airport.jpg",
+  "author": "ブルーノ",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shimojishima.airport.jpg",
+  "q": "Shimojishima Airport"
+ },
+ "s-ominato": {
+  "title": "Ominato Air Base Aerial Photograph.jpg",
+  "author": "国土交通省",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:Ominato_Air_Base_Aerial_Photograph.jpg",
+  "q": "Ominato Naval Base"
+ },
+ "s-ainoura": {
+  "title": "JGSDF Camp Ainoura Government Building.jpg",
+  "author": "https://www.mod.go.jp/gsdf/ 陸上自衛隊",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JGSDF_Camp_Ainoura_Government_Building.jpg",
+  "q": "Camp Ainoura"
+ },
+ "s-kanoya": {
+  "title": "JMSDF Kanoya Air Base 2010s.jpg",
+  "author": "ja:User:Sanjo",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JMSDF_Kanoya_Air_Base_2010s.jpg",
+  "q": "Kanoya Air Base"
+ },
+ "e2k": {
+  "title": "ROCAF E-2K 2505 Display at Ching Chuang Kang AFB Apron 20140719a.jpg",
+  "author": "玄史生",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:ROCAF_E-2K_2505_Display_at_Ching_Chuang_Kang_AFB_Apron_20140719a.jpg",
+  "q": "ROCAF E-2K"
+ },
+ "ajt5": {
+  "title": "AIDC T-5 Brave Eagle (cropped).jpg",
+  "author": "總統府",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:AIDC_T-5_Brave_Eagle_(cropped).jpg",
+  "q": "AIDC T-5 Brave Eagle"
+ },
+ "kuanghua6": {
+  "title": "Kuang Hua VI Class Missile Boats Shipped in No.13 Pier of Zhongzheng Naval Base 20130504b.jpg",
+  "author": "玄史生",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kuang_Hua_VI_Class_Missile_Boats_Shipped_in_No.13_Pier_of_Zhongzheng_Naval_Base_20130504b.jpg",
+  "q": "Kuang Hua VI missile boat"
+ },
+ "kangding": {
+  "title": "France La Fayette-class frigate in Haifa port.jpg",
+  "author": "McKaby",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:France_La_Fayette-class_frigate_in_Haifa_port.jpg",
+  "q": "Kang Ding class frigate"
+ },
+ "p3c": {
+  "title": "A P-3C Orion aircraft takes part in a demonstration of U.S. Navy aircraft being conducted for military officials from the People's Republic of China visiting aboard the nuclear-powe - DPLA - 15d95e9328797f69c4d849dba93a38d3.jpeg",
+  "author": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:A_P-3C_Orion_aircraft_takes_part_in_a_demonstration_of_U.S._Navy_aircraft_being_conducted_for_military_officials_from_the_People%27s_Republic_of_China_visiting_aboard_the_nuclear-powe_-_DPLA_-_15d95e9328797f69c4d849dba93a38d3.jpeg",
+  "q": "Republic of China Navy P-3C"
+ },
+ "us-f35b": {
+  "title": "F-35B Lightning II of VMFA-121 takes off from MCAS Iwakuni on 23 March 2017.JPG",
+  "author": "U.S. Marine Corps photo by Cpl. Donato Maffin",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-35B_Lightning_II_of_VMFA-121_takes_off_from_MCAS_Iwakuni_on_23_March_2017.JPG",
+  "q": "F-35B Iwakuni VMFA-121"
+ },
+ "us-mv22": {
+  "title": "Okinawans tour the interior of a MV-22 Osprey during a MV-22 Osprey Open House held at the Marine Medium Tiltrotor Squadron 265 (VMM-265) hanger, Marine Corps Air Station Futenma, Okinawa, Japan, March 3 130303-M-UY788-038.jpg",
+  "author": "LCpl Chloe Nelson",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Okinawans_tour_the_interior_of_a_MV-22_Osprey_during_a_MV-22_Osprey_Open_House_held_at_the_Marine_Medium_Tiltrotor_Squadron_265_(VMM-265)_hanger,_Marine_Corps_Air_Station_Futenma,_Okinawa,_Japan,_March_3_130303-M-UY788-038.jpg",
+  "q": "MV-22 Osprey Futenma"
+ },
+ "us-cvn73": {
+  "title": "USS George Washington CVN-73 20090208.JPG",
+  "author": "Los688",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_George_Washington_CVN-73_20090208.JPG",
+  "q": "USS George Washington CVN-73 Yokosuka"
+ },
+ "us-desron15": {
+  "title": "US Navy 120119-N-HV737-032 A tug boat from Commander Fleet Activities Yokosuka pushes the Arleigh Burke-class guided-missile destroyer USS Lassen.jpg",
+  "author": "U.S. Navy photo by Mass Communication Specialist 3rd Class Charlotte C. Oliver",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_120119-N-HV737-032_A_tug_boat_from_Commander_Fleet_Activities_Yokosuka_pushes_the_Arleigh_Burke-class_guided-missile_destroyer_USS_Lassen.jpg",
+  "q": "Arleigh Burke destroyer Yokosuka"
+ },
+ "us-mlr": {
+  "title": "12th Marine Littoral Regiment Recognizes Marines (9689375).jpg",
+  "author": "U.S. Marine Corps photo by Lance Cpl. Camila Garibay",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:12th_Marine_Littoral_Regiment_Recognizes_Marines_(9689375).jpg",
+  "q": "12th Marine Littoral Regiment"
+ },
+ "jp-taigei": {
+  "title": "JS Taigei(SS-513) sailing in Port of Kobe March 9, 2022 25.jpg",
+  "author": "Hunini",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JS_Taigei(SS-513)_sailing_in_Port_of_Kobe_March_9,_2022_25.jpg",
+  "q": "Taigei-class submarine"
+ },
+ "jp-mogami": {
+  "title": "JS Mogami（FFM-1）entering JMSDF Yokosuka Naval Base.jpg",
+  "author": "https://www.mod.go.jp/msdf/ 海上自衛隊",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JS_Mogami%EF%BC%88FFM-1%EF%BC%89entering_JMSDF_Yokosuka_Naval_Base.jpg",
+  "q": "JS Mogami FFM-1"
+ },
+ "jp-type10": {
+  "title": "JGSDF Type10 tank 20120527-16.JPG",
+  "author": "Los688",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:JGSDF_Type10_tank_20120527-16.JPG",
+  "q": "Type 10 tank JGSDF"
+ },
+ "jp-type16": {
+  "title": "JGSDF Type 16 Maneuver Combat Vehicle(26-6348) left front view at Camp Nihonbara October 1, 2017 02.jpg",
+  "author": "Hunini",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JGSDF_Type_16_Maneuver_Combat_Vehicle(26-6348)_left_front_view_at_Camp_Nihonbara_October_1,_2017_02.jpg",
+  "q": "Type 16 maneuver combat vehicle"
+ },
+ "jp-p1": {
+  "title": "JMSDF Kawasaki P-1（5534）.jpg",
+  "author": "https://www.mod.go.jp/msdf/index.html 海上自衛隊",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JMSDF_Kawasaki_P-1%EF%BC%885534%EF%BC%89.jpg",
+  "q": "Kawasaki P-1 JMSDF"
+ },
+ "jp-v22": {
+  "title": "JGSDF V-22 Osprey landing on the JS Ise（DDH-182）-03.jpg",
+  "author": "https://www.mod.go.jp/msdf/ 海上自衛隊",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JGSDF_V-22_Osprey_landing_on_the_JS_Ise%EF%BC%88DDH-182%EF%BC%89-03.jpg",
+  "q": "JGSDF V-22 Osprey"
+ },
+ "jp-e2d": {
+  "title": "JASDF E-2D taxies at Andersen during Cope North 2025.jpg",
+  "author": "U.S. Air Force photo by Senior Airman Johnny Diaz",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:JASDF_E-2D_taxies_at_Andersen_during_Cope_North_2025.jpg",
+  "q": "JASDF E-2D Advanced Hawkeye"
+ },
+ "jp-aav7": {
+  "title": "Marines, JGSDF conduct amphibious landing on Pendleton 140218-M-GC438-017.jpg",
+  "author": "Sgt. Jamean Berry",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Marines,_JGSDF_conduct_amphibious_landing_on_Pendleton_140218-M-GC438-017.jpg",
+  "q": "JGSDF AAV-7 amphibious assault vehicle"
+ },
+ "jp-type03": {
+  "title": "JGSDF 8th Antiaircraft Artillery Groupconducted live-fire training with the Type 03 Medium-Range Surface-to-Air Missile “Talisman Sabre 25”.jpg",
+  "author": "https://www.mod.go.jp/js/ 統合幕僚監部",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JGSDF_8th_Antiaircraft_Artillery_Groupconducted_live-fire_training_with_the_Type_03_Medium-Range_Surface-to-Air_Missile_%E2%80%9CTalisman_Sabre_25%E2%80%9D.jpg",
+  "q": "Type 03 Chu-SAM"
  }
 }

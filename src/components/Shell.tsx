@@ -17,6 +17,7 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/us", label: "美国", match: "us", icon: "🇺🇸" },
   { to: "/japan", label: "日本", match: "japan", icon: "🇯🇵" },
   { to: "/china", label: "大陆", match: "china", icon: "🇨🇳" },
+  { to: "/library", label: "资料库", match: "library", icon: "📚" },
   { to: "/data", label: "数据中心", match: "data", icon: "🗂" },
 ];
 
