@@ -1,0 +1,27 @@
+﻿equipment,site,asOf,note,confidence,quantity
+f16v-block20,chiayi-ab,2023,升级型 F-16V (Block 20)。,reported,
+f16v-block20,hualien-ab,2023,升级型 F-16V。,reported,
+f16v,chihhang-ab,2026-11,新购 Block 70：2026-10-02 抵 2 架，2026-11-08 抵 3 架，累计 5/66。,confirmed,5
+idf,cck-ab,,第427联队。,reported,
+idf,tainan-ab,,第443联队。,reported,
+mirage2000,hsinchu-ab,,第2联队。,confirmed,
+m1a2t,hukou-armor,2026-04,全数 108 辆抵台（38+42+28），进入转换训练与战备测评。,reported,108
+ah-64e,longtan-army,2018,陆军航空特战指挥部（部分单位分散驻地）。,reported,30
+hsiung-feng-3,dongyin,2017,媒体报道有岸基部署，需持续核实。,unverified,
+hsiung-feng-3,penghu-magong,,舰载与岸基部署均有公开报道。,unverified,
+hai-kun,zuoying-naval,2026-11,高雄试验中；交付后预期部署左营潜艇基地。,reported,
+hai-lung,zuoying-naval,,海军潜艇指挥部。,reported,
+tien-kung-3,jiupeng-missile,,试射基地，并非作战部署点。,confirmed,
+pave-paws,leshan-radar,2013,"2013 年启用，位于海拔约 2,700 米山顶。",confirmed,1
+himars,longtan-army,2024,接装部队与驻地未官方公开；2026-08 汉光42号演习中 HIMARS 参加分散与实射。,unverified,
+mq-9b,hualien-ab,2026-09,2026-09-14 一架 MQ-9B 被拍到在花莲基地附近首飞。,reported,2
+us-nmesis,batanes,2025-04,“肩并肩”演习期间被报道临时部署。,reported,
+us-nmesis,camp-hansen,,第12濒海团装备方向。,reported,
+us-typhon,iwakuni,2025-09,日美联合演习期间被报道临时部署。,reported,
+us-f15ex,kadena,,计划换装 F-15EX，实际到位进度以官方发布为准。,unverified,
+jp-type12,kengun,2026-03,2026-03-31 形成战力 (25 式地对舰导弹)。,confirmed,
+jp-hvgp,camp-fuji,2026-03,2026-03-31 部署 25 式 HVGP。,confirmed,
+jp-f35,nyutabaru,,F-35B 部署基地。,reported,
+jp-f35,misawa,,F-35A 部队。,reported,
+jp-izumo,yokosuka-jmsdf,,出云级母港之一。,reported,
+jp-f2,naha,,改良 F-2 将配备空射型 12 式，2027 年度于百里基地起服役（计划）。,reported,

@@ -1,0 +1,130 @@
+import { useMemo } from "react";
+import { COUNTRIES, DATA_AS_OF } from "../data/core";
+import { EQUIPMENT } from "../data/equipment";
+import { KEY_FIGURES } from "../data/stats";
+import { SITES } from "../data/sites";
+import { Link } from "../lib/router";
+import { mergedEvents, useCustom } from "../lib/store";
+import { Card, EventList, Photo, ProgressBar, SectionTitle, StatusBadge } from "../components/ui";
+import { getImg } from "../lib/images";
+
+const ENTRIES = [
+  { to: "/map", t: "3D 实景地图", d: "地形 / 卫星底图，点位、防线、驻军与实时军用航空器", icon: "🗺" },
+  { to: "/sites?aff=TW", t: "台湾兵力与防线", d: "空军基地、海军港口、外岛、雷达、导弹阵地", icon: "🛡" },
+  { to: "/equipment?tier=conventional", t: "常规装备", d: "F-16V、M1A2T、AH-64E：订购、到货、布置", icon: "✈" },
+  { to: "/equipment?tier=special", t: "特殊装备", d: "岸基反舰、HIMARS、防空反导、潜舰、无人系统", icon: "🚀" },
+  { to: "/timeline", t: "时间线 2016–2026", d: "台、美、日、陆的政策、发言、军售、军演", icon: "⏱" },
+  { to: "/stats", t: "数据图表", d: "共机架次、军售积压、预算与演习对照", icon: "📊" },
+  { to: "/us", t: "美国", d: "法律框架、对台政策、军售、岛链基地", icon: "🇺🇸" },
+  { to: "/japan", t: "日本", d: "安保文件、西南诸岛、反击能力、中日关系", icon: "🇯🇵" },
+  { to: "/china", t: "大陆 / 解放军", d: "对台政策、环台军演、海警与装备动向", icon: "🇨🇳" },
+  { to: "/data", t: "数据中心", d: "导出 JSON/CSV、补录点位与事件、来源署名", icon: "🗂" },
+];
+
+export default function Home() {
+  const custom = useCustom();
+  const events = useMemo(() => mergedEvents(custom), [custom]);
+  const latest = events.slice(0, 8);
+  const hero = getImg("hero-taiwan");
+  const tracked = EQUIPMENT.filter((e) => e.orderedQty && e.operator === "TW" && ["partial", "delayed", "ordered", "delivered", "approved"].includes(e.status)).slice(0, 8);
+  const counts = { sites: SITES.length + custom.sites.length, equip: EQUIPMENT.length, events: events.length };
+
+  return (
+    <div>
+      <section className="relative overflow-hidden rounded-2xl border border-slate-800">
+        {hero && <img src={hero.url} alt="国际空间站拍摄的台湾海峡" className="absolute inset-0 h-full w-full object-cover opacity-40" />}
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-slate-950/20" />
+        <div className="relative px-5 py-10 sm:px-10 sm:py-14">
+          <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-3 py-1 text-xs text-emerald-300">
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
+            数据已更新至 {DATA_AS_OF}
+          </div>
+          <h1 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">台海态势 · 公开信息图谱</h1>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
+            基于公开信息整理台湾兵力部署、防线配置、重要装备采购/到货/布置，以及台、美、日、大陆的政策与军事动向（2016 年起至今）。每条数据都带「可信度」标签与来源链接，所有图片附署名。
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link to="/map" className="rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-sky-900/40 transition hover:bg-sky-400">
+              打开 3D 地图
+            </Link>
+            <Link to="/timeline" className="rounded-lg border border-slate-600 bg-slate-900/60 px-5 py-2.5 text-sm font-semibold text-slate-100 transition hover:border-slate-400">
+              查看最新动态
+            </Link>
+          </div>
+          <dl className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm">
+            {[
+              ["点位 / 防线", counts.sites],
+              ["装备条目", counts.equip],
+              ["时间线事件", counts.events],
+            ].map(([k, v]) => (
+              <div key={String(k)}>
+                <dt className="text-xs text-slate-400">{k}</dt>
+                <dd className="text-2xl font-bold text-white">{v}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <SectionTitle>关键数字（截至 2026 年 12 月初）</SectionTitle>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {KEY_FIGURES.map((k) => (
+          <Card key={k.label} className="!p-3.5">
+            <div className="text-xs text-slate-400">{k.label}</div>
+            <div className="mt-1 text-xl font-bold text-white sm:text-2xl">{k.value}</div>
+            <div className="mt-1 text-[11px] leading-snug text-slate-500">{k.sub}</div>
+          </Card>
+        ))}
+      </div>
+
+      <SectionTitle>页面入口</SectionTitle>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        {ENTRIES.map((e) => (
+          <Link key={e.to} to={e.to} className="group rounded-xl border border-slate-800 bg-slate-900/50 p-4 transition hover:-translate-y-0.5 hover:border-sky-600/60 hover:bg-slate-900">
+            <div className="text-2xl">{e.icon}</div>
+            <div className="mt-2 font-semibold text-slate-100 group-hover:text-sky-300">{e.t}</div>
+            <div className="mt-1 text-xs leading-relaxed text-slate-400">{e.d}</div>
+          </Link>
+        ))}
+      </div>
+
+      <div className="mt-2 grid gap-8 lg:grid-cols-[1.4fr_1fr]">
+        <div>
+          <SectionTitle right={<Link to="/timeline" className="text-sm text-sky-400 hover:underline">全部 →</Link>}>最新动态</SectionTitle>
+          <EventList events={latest} showSite />
+          <div className="mt-4 flex flex-wrap gap-2 text-xs text-slate-400">
+            {Object.entries(COUNTRIES).map(([k, v]) => (
+              <span key={k} className="inline-flex items-center gap-1">
+                <span className="h-2 w-2 rounded-full" style={{ background: v.color }} />
+                {v.label}
+              </span>
+            ))}
+          </div>
+        </div>
+        <div>
+          <SectionTitle right={<Link to="/equipment" className="text-sm text-sky-400 hover:underline">全部 →</Link>}>台湾关键装备进度</SectionTitle>
+          <div className="space-y-2.5">
+            {tracked.map((e) => (
+              <Link key={e.slug} to={`/equipment/${e.slug}`} className="block rounded-xl border border-slate-800 bg-slate-900/50 p-3 transition hover:border-slate-600">
+                <div className="flex items-start justify-between gap-2">
+                  <span className="text-sm font-medium text-slate-100">{e.name}</span>
+                  <StatusBadge s={e.status} />
+                </div>
+                <div className="mt-2 flex items-center gap-3">
+                  <ProgressBar value={e.deliveredQty ?? 0} max={e.orderedQty ?? 1} />
+                  <span className="shrink-0 text-xs tabular-nums text-slate-400">
+                    {e.deliveredQty ?? "—"}/{e.orderedQty}
+                    {e.unit ? " " + e.unit : ""}
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-4">
+            <Photo k="f16v" alt="台湾空军 F-16V 战机" note="台湾空军 F-16V（Block 20 升级型）" />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

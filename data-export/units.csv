@@ -1,0 +1,33 @@
+﻿site,name,nameEn,affiliation,branch,echelon,equipmentSummary,notes,confidence,img
+chiayi-ab,空军第4战术战斗机联队,4th Tactical Fighter Wing,TW,空军,联队,F-16V (Block 20 升级型),F-16A/B 升级为 F-16V 后的主力联队之一。,confirmed,f16v
+hualien-ab,空军第401战术混合联队,401st Tactical Composite Wing,TW,空军,联队,F-16V；MQ-9B 试飞地,东部战力保存的关键部队。,confirmed,
+chihhang-ab,空军第7战术战斗机联队,7th Tactical Fighter Wing,TW,空军,联队,F-16V Block 70 (新购 66 架，已抵 5 架),2023-12-01 成军，分三阶段组建中队；飞行员与维修人员分批赴美转换训练。,confirmed,f16v
+cck-ab,空军第427战术战斗机联队,427th Tactical Fighter Wing,TW,空军,联队,IDF 经国号,,confirmed,idf
+tainan-ab,空军第443战术混合联队,443rd Tactical Composite Wing,TW,空军,联队,IDF 经国号 / AJT 教练机,,reported,
+hsinchu-ab,空军第2战术战斗机联队,2nd Tactical Fighter Wing,TW,空军,联队,幻象 2000-5,,confirmed,mirage
+zuoying-naval,海军舰队指挥部,ROC Navy Fleet Command,TW,海军,司令部,基隆级、成功级、拉法叶级、沱江级等,具体舰艇编成待补充。,confirmed,keelung
+zuoying-naval,海军潜艇指挥部,ROCN Submarine Command,TW,海军,指挥部,海龙级潜艇 2 艘；海鲲号 (试验中),海龙级为 1980 年代荷兰建造；海鲲号交付后需 6 个月至 1 年以上整合认证（专家估计）。,reported,chienlung
+zuoying-naval,海军陆战队指挥部,ROC Marine Corps Command,TW,海军陆战队,司令部,两栖装甲车、岸防,下辖多个陆战旅，细节待补充。,confirmed,marine
+penghu-magong,澎湖防卫指挥部,Penghu Defense Command,TW,陆军,防卫部,,,confirmed,
+kinmen-defense,金门防卫指挥部,Kinmen Defense Command,TW,陆军,防卫部,,,confirmed,
+matsu-defense,马祖防卫指挥部,Matsu Defense Command,TW,陆军,防卫部,,,confirmed,
+longtan-army,陆军司令部,ROC Army Command HQ,TW,陆军,司令部,,,confirmed,
+longtan-army,陆军航空特战指挥部 / 第601航空旅,Army Aviation & Special Forces Command,TW,陆军,指挥部,AH-64E、UH-60M、OH-58D、特战部队,,confirmed,uh60m
+hukou-armor,陆军装甲兵训练指挥部,Armor Training Command,TW,陆军,指挥部,M60A3、CM-11、M1A2T (训练/接装),,reported,cm11
+hukou-armor,陆军装甲第584旅 (M1A2T 换装),584th Armored Brigade,TW,陆军,旅,M1A2T,据总统府公开影像标题，2025-10 举行联兵三营换装 M1A2T 成军典礼；驻地待核实。,reported,m1a2t
+hengshan-cp,国防部联合作战指挥中心,Joint Operations Command Center,TW,联合,指挥中心,,,unverified,
+kadena,第18联队,18th Wing,US,空军,联队,F-15C/D (逐步退役)、KC-135、E-3、轮换战机,近年有 F-15EX 等新机型换装与轮换部署计划。,reported,f15ex
+yokosuka,第7舰队,U.S. 7th Fleet,US,海军,舰队,前沿部署航母打击群、宙斯盾驱逐舰,,confirmed,
+yokota,驻日美军司令部 / 第五空军,USFJ / 5th Air Force,US,联合,司令部,,正推进升级为联合部队司令部。,confirmed,
+iwakuni,第5航母航空联队 (CVW-5),Carrier Air Wing Five,US,海军,航空联队,F/A-18E/F、EA-18G、E-2D 等,,confirmed,
+camp-hansen,海军陆战队第12濒海团,12th Marine Littoral Regiment,US,海军陆战队,团,NMESIS 反舰导弹、防空、后勤机动,2023 年 11 月组建，岛链分散作战核心。,confirmed,nmesis
+osan,第51战斗机联队,51st Fighter Wing,US,空军,联队,F-16、A-10,,confirmed,
+kunsan,第8战斗机联队 (“狼群”),8th Fighter Wing,US,空军,联队,F-16,,confirmed,
+andersen,第36联队,36th Wing,US,空军,联队,B-52 / B-1 / B-2 轮换部署支援,,confirmed,
+yonaguni,与那国沿岸监视队,Yonaguni Coast Observation Unit,JP,陆上自卫队,监视队,,2016-03-28 新编。,confirmed,
+miyako,宫古警备队 / 导弹部队,Miyako Garrison Unit,JP,陆上自卫队,警备队,,,reported,
+naha,第15旅,15th Brigade,JP,陆上自卫队,旅,,西南诸岛防卫主力。,confirmed,
+naha,第9航空团,9th Air Wing,JP,航空自卫队,航空团,F-15J,,confirmed,f2
+kengun,第5地对舰导弹联队,5th Surface-to-Ship Missile Regiment,JP,陆上自卫队,联队,25 式地对舰导弹（改良型 12 式）,2026-03-31 起形成战力。,confirmed,type12
+katsuren,第7地对舰导弹联队,7th Surface-to-Ship Missile Regiment,JP,陆上自卫队,联队,,据报道为改良型 12 式后续换装单位之一。,reported,
+yokosuka-jmsdf,自卫舰队司令部,Self-Defense Fleet,JP,海上自卫队,司令部,出云级、爱宕/摩耶级宙斯盾舰,,confirmed,izumo

@@ -1,0 +1,63 @@
+import { Shell } from "./components/Shell";
+import { useRoute } from "./lib/router";
+import Home from "./pages/Home";
+import Sites, { SiteDetail } from "./pages/Sites";
+import Equipment, { EquipmentDetail } from "./pages/Equipment";
+import Timeline from "./pages/Timeline";
+import CountryPage from "./pages/Country";
+import Stats from "./pages/Stats";
+import DataCenter from "./pages/DataCenter";
+import MapPage from "./pages/MapPage";
+import { Link } from "./lib/router";
+
+export default function App() {
+  const { path, query } = useRoute();
+  const qk = query.toString();
+  const [a, b] = path;
+  let page;
+  switch (a) {
+    case undefined:
+      page = <Home />;
+      break;
+    case "map":
+      page = <MapPage />;
+      break;
+    case "sites":
+      page = b ? <SiteDetail key={b} slug={b} /> : <Sites key={qk} />;
+      break;
+    case "equipment":
+      page = b ? <EquipmentDetail key={b} slug={b} /> : <Equipment key={qk} />;
+      break;
+    case "timeline":
+      page = <Timeline key={qk} />;
+      break;
+    case "stats":
+      page = <Stats />;
+      break;
+    case "us":
+      page = <CountryPage code="US" />;
+      break;
+    case "japan":
+      page = <CountryPage code="JP" />;
+      break;
+    case "china":
+      page = <CountryPage code="CN" />;
+      break;
+    case "taiwan":
+      page = <CountryPage code="TW" />;
+      break;
+    case "data":
+    case "admin":
+      page = <DataCenter key={qk} />;
+      break;
+    default:
+      page = (
+        <div className="py-24 text-center">
+          <p className="text-2xl font-bold text-white">404</p>
+          <p className="mt-2 text-slate-400">页面不存在</p>
+          <Link to="/" className="mt-4 inline-block text-sky-400 underline">返回首页</Link>
+        </div>
+      );
+  }
+  return <Shell>{page}</Shell>;
+}

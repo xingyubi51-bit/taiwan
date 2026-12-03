@@ -1,149 +1,77 @@
-# 台海态势 · 公开信息图谱
+# 台海态势 · 公开信息图谱（2016 – 2026-12）
 
-基于**公开信息**整理的台湾兵力部署、防线配置、重要装备采购/到货/布置，以及台、美、日、大陆的政策与军事动向时间线（2016 年起）。
-所有条目都带有「可信度」标签与来源字段；地图上每个点位可展开查看部队、装备、记录、照片与视频。
+基于**公开信息**整理的台湾兵力部署、防线配置、重要装备采购/到货/布置，以及台、美、日、大陆的政策与军事动向时间线。
+每条数据都带「可信度」标签（官方/多源确认 · 媒体报道 · 待核实）与来源链接，所有图片附 Wikimedia Commons 署名与许可。
 
-> ⚠️ 仓库内为**示例骨架数据**：坐标为近似位置，部分条目标注「待核实」。本项目用于信息整理与可视化练习，请在后续用权威公开来源核对、补充与纠错。
+> 数据核对至 **2026-12-03**。坐标为公开地图近似位置；防线为人工示意，不代表实际工事。本项目仅做信息整理与可视化，不代表任何官方立场。
 
----
+## 页面
 
-## 功能
+| 路径（hash 路由） | 内容 |
+| --- | --- |
+| `#/` | 首页：关键数字、最新动态、装备进度 |
+| `#/map` | 3D 地图（MapLibre：地形/卫星/3D 建筑/防线/实时军机），按阵营·类型·装备筛选；无 WebGL/无网络自动提供「示意图」模式 |
+| `#/sites`、`#/sites/:slug` | 兵力与防线：台/美/日 66 个点位，驻军、装备布置、记录、相关事件、附近点位 |
+| `#/equipment`、`#/equipment/:slug` | 42 项装备：订购、到货、布置、最新进展 |
+| `#/timeline` | 124 条事件，按国家/类型/年份/重大事件/关键词筛选，年份分布条 |
+| `#/stats` | 共机架次、军售积压、预算、环台演习对照图表 |
+| `#/us` `#/japan` `#/china` `#/taiwan` | 各方法律政策框架、2025–2026 最新动向、关键事实、观察点 |
+| `#/data` | 数据中心：导出 JSON/CSV、补录自定义点位/事件/备注（存本机）、来源与图片署名 |
 
-| 页面 | 路径 | 说明 |
-| --- | --- | --- |
-| 首页 | `/` | 统计概览、全部页面网址、最新时间线、关键装备进度 |
-| 3D 实景地图 | `/map` | MapLibre GL 三维地形/影像底图，叠加点位、防线、驻军；可叠加实时军用航空器（ADS-B 公开源） |
-| 台湾兵力与防线 | `/sites?aff=TW` | 空军基地、海军基地、外岛、陆军、雷达、导弹阵地、滩岸防线 |
-| 常规装备 | `/equipment?tier=conventional` | F-16V、M1A2T、AH-64E 等：订购、到货、布置情况 |
-| 特殊装备 | `/equipment?tier=special` | 岸基反舰导弹、HIMARS、防空反导、潜舰、巡飞弹、预警雷达等 |
-| 时间线 | `/timeline` | 台、美、日、大陆的政策、发言、军售、军演与部署 |
-| 美国 | `/us` | 法律框架、政策演变、军售、中国周边美军基地 |
-| 日本 | `/japan` | 安保政策、自卫队西南诸岛驻扎、装备与动向 |
-| 数据录入 | `/admin` | 手动补录点位、部队、装备、到货、时间线、图片/视频与记录 |
+全站搜索：按 `/` 或 `Ctrl/⌘ + K`。
 
-## 技术栈
+## 本次更新（相对原仓库 xingyubi51-bit/taiwan）
 
-- **Next.js 16**（App Router，全部数据页 `force-dynamic`）
-- **React 19** + **TypeScript 5**
-- **Tailwind CSS 4**（`@tailwindcss/postcss`）
-- **Drizzle ORM 0.45** + **PostgreSQL**（`pg` 连接池）
-- **MapLibre GL 6**（底图：OpenFreeMap Liberty / Esri 影像 / Terrarium 高程，均无需密钥）
+- 数据更新到 2026 年 12 月初：F-16V Block 70 首批抵台（5/66）、M1A2T 108 辆交付完毕、MQ-9B 抵台、海鲲号 26 次出海、
+  2025-12 美国 111 亿美元军售与「正义使命-2025」、2026-05 立法院 7,800 亿特别条例、2027 国防预算 1.1225 兆、
+  日本 25 式地对舰导弹/HVGP 部署、日本防卫白皮书、习近平—特朗普 2026 年两次会晤、2026-10/11 未命名大规模行动、2026-11-28 地方选举等。
+- 点位 50 → 66，装备 22 → 42，事件 62 → 124，部队/布置/到货/记录大幅扩充；新增统计图表页与「台湾」页。
+- **所有图片本地化**（`src/assets/img`，67 张，来自 Wikimedia Commons，逐张保留作者/许可/链接），不再依赖外链库存图。
+- 技术栈由 Next.js + PostgreSQL 改为 **纯前端 Vite + React + Tailwind**，数据内置于 `src/data`，构建为单个 `dist/index.html`，无需数据库即可部署到任何静态托管。
+  原 `/admin` 录入功能改为「数据中心」（浏览器本地存储 + JSON 备份/恢复）。
+- 适应性与操作性：移动端抽屉导航/底部详情抽屉、粘性筛选条、筛选状态写入 URL、可分享链接、全站搜索、图片点击放大、键盘可操作地图标记、减少动态效果偏好、WebGL 缺失降级。
 
-## 目录结构
-
-```
-src/
-├── app/
-│   ├── page.tsx                # 首页
-│   ├── map/                    # 3D 地图页
-│   ├── sites/                  # 点位列表 + /sites/[slug] 详情
-│   ├── equipment/              # 装备列表 + /equipment/[slug] 详情
-│   ├── timeline/  us/  japan/  # 时间线与国家页
-│   ├── admin/                  # 数据录入页
-│   └── api/
-│       ├── map/                # GET /api/map        地图点位 + 装备 JSON
-│       ├── sites/[slug]/       # GET 单点位 JSON
-│       ├── live/aircraft/      # GET 实时军用航空器（adsb.lol，12s 内存缓存）
-│       ├── admin/[entity]/     # GET/POST/DELETE 数据录入（可选 ADMIN_TOKEN 鉴权）
-│       └── health/             # 健康检查（探测数据库连通性）
-├── components/                 # MapView、SiteDetailView、AdminClient 等
-├── db/
-│   ├── schema.ts               # Drizzle 表结构（sites/units/equipment/deployments/deliveries/events/media/records）
-│   └── index.ts                # 连接池与 drizzle 实例
-└── lib/
-    ├── data.ts                 # 服务端查询函数
-    ├── seed.ts                 # 首次访问自动写入示例数据（幂等，带 advisory lock）
-    ├── seed-data.ts            # 示例数据集（点位/装备/事件/媒体…）
-    ├── admin-fields.ts         # 管理页表单字段配置
-    └── constants.ts             # 枚举、中文标签与配色
-```
-
-## 本地开发
-
-前置：Node.js ≥ 20、PostgreSQL ≥ 14（本地或云端均可）。
+## 开发
 
 ```bash
-# 1. 安装依赖
 npm install
-
-# 2. 配置环境变量
-cp .env.example .env.local     # Windows: copy .env.example .env.local
-# 编辑 .env.local 里的 DATABASE_URL
-
-# 3. 建库（示例，任选其一）
-createdb app_db
-# 或：psql -U postgres -c "CREATE DATABASE app_db;"
-
-# 4. 同步表结构（Drizzle 直接推送到数据库）
-npx drizzle-kit push
-
-# 5. 启动开发服务器
-npm run dev        # http://localhost:3000
+npm run dev        # 本地开发
+npm run build      # 生成 dist/index.html（单文件，含全部图片与数据）
+npm run preview    # 本地预览构建产物
 ```
-
-首次访问任意页面时，`ensureSeeded()` 会自动把 `src/lib/seed-data.ts` 中的示例数据写入数据库（只执行一次，可在 `seed_state` 表中查看记录）。如果库里已有数据，就不会重复写入。
-
-常用脚本：
-
-```bash
-npm run dev        # 开发
-npm run build      # 生产构建
-npm run start      # 运行生产构建
-npm run lint       # ESLint
-npm run typecheck  # tsc --noEmit
-```
-
-## 环境变量
-
-| 变量 | 必填 | 说明 |
-| --- | --- | --- |
-| `DATABASE_URL` | ✅ | PostgreSQL 连接串，例如 `postgresql://user:pass@host:5432/app_db?sslmode=require` |
-| `ADMIN_TOKEN` | ❌ | 设置后 `/admin` 的写入/删除需携带 `x-admin-token` 头；**公网部署时务必设置** |
 
 ## 部署
 
-应用需要**可写数据库**，所以不能直接放在 GitHub Pages（纯静态托管）上。推荐组合：
+构建产物只有 `dist/index.html` 一个文件（约 5.9 MB，gzip 约 3.4 MB），**不需要数据库和 Node 服务端**，任何静态托管都能用：
 
-### 方案 A：Vercel + 云端 PostgreSQL（最省事）
+- **GitHub Pages**：把 `dist/index.html` 推到 `gh-pages` 分支，或加一个 Actions 工作流跑 `npm ci && npm run build` 再发布 `dist`；仓库设置 → Pages 选对应来源。
+- **Cloudflare Pages / Netlify / Vercel**：导入本仓库，构建命令 `npm run build`，输出目录 `dist`。
+- **自己服务器 / 内网**：把 `dist/index.html` 丢到任意 Web 目录即可；甚至可以直接双击本地打开（地图底图与实时军机需要联网）。
 
-1. 在 [Neon](https://neon.tech)、[Supabase](https://supabase.com) 或 Railway 建一个 PostgreSQL，拿到连接串（记得带 `?sslmode=require`）。
-2. Vercel → New Project → 导入本仓库（框架自动识别为 Next.js）。
-3. 在 Project Settings → Environment Variables 添加 `DATABASE_URL`（以及 `ADMIN_TOKEN`）。
-4. 本地把同一个 `DATABASE_URL` 写进 `.env.local`，执行 `npx drizzle-kit push` 建表；之后首次访问会自动写入示例数据。
-5. Deploy。构建只做编译，不会连接数据库（所有数据页都是动态渲染）。
+注意：`dist/` 已在 `.gitignore` 里，仓库只存源码；上线时由构建生成。
 
-### 方案 B：任意 Node 主机 / Docker
+## 目录
 
-```bash
-npm ci
-npm run build
-npm run start      # 默认 3000 端口，可用 PORT 覆盖
+```
+src/
+  data/            # 全部数据（sites / orgs / equipment / events / records / stats / countries / credits.json）
+  assets/img/      # 本地图片（Wikimedia Commons，署名见 credits.json 与「数据中心 → 来源与署名」）
+  lib/             # router（hash 路由）、store（自定义数据 + 索引 + 导出）、images
+  components/      # Shell（导航/搜索）、ui（徽章/照片/事件列表）
+  pages/           # Home / MapPage / Sites / Equipment / Timeline / Country / Stats / DataCenter
+data-export/       # 完整数据集 JSON 及各表 CSV 快照
+docs/              # CHANGELOG、来源清单
+reference/         # 原 Next.js 仓库的源码与 README 存档（仅供参考，不参与构建）
+tools/             # 图片抓取脚本（Commons 搜索 + 许可过滤 + 压缩）
 ```
 
-需要把 `DATABASE_URL` 注入运行环境，并在首次部署后执行一次 `npx drizzle-kit push`。
+## 更新数据的方法
 
-## API
+1. 编辑 `src/data/*.ts`（事件加在 `events.ts` 的数组里即可，会自动排序）。
+2. 新增图片：放入 `src/assets/img/xxx.jpg` 并在 `src/data/credits.json` 增加同名 key 的署名信息，再在条目的 `img` 字段引用。
+3. `npm run build` 验证。
 
-| 方法 | 路径 | 说明 |
-| --- | --- | --- |
-| GET | `/api/health` | 数据库连通性检查，返回 `{ ok: true }` |
-| GET | `/api/map` | 地图点位与关联装备 |
-| GET | `/api/sites/:slug` | 单点位详情 |
-| GET | `/api/live/aircraft` | 实时军用航空器（公开 ADS-B 源，可能不完整） |
-| GET | `/api/admin/:entity` | 读取某实体列表（`sites`/`units`/`equipment`/`deployments`/`deliveries`/`events`/`media`/`records`/`options`） |
-| POST | `/api/admin/:entity` | 新增一条记录（需要 `ADMIN_TOKEN` 时校验 `x-admin-token`） |
-| DELETE | `/api/admin/:entity?id=1` | 删除一条记录（同上） |
+## 图片与数据许可
 
-## 后续可完善的方向
-
-- [ ] 用权威公开来源逐条核对示例数据，补充 `sourceUrl`，替换「待核实」条目
-- [ ] 为 `/admin` 增加登录体系（目前仅靠可选 `ADMIN_TOKEN` 头校验）
-- [ ] 增加数据导入/导出（JSON / CSV）与批量编辑
-- [ ] 时间线按年份/国家/类型做筛选与可视化
-- [ ] 地图上增加图层开关（基地/防线/雷达/演习区）与历史回放
-- [ ] 增加 `/api/live/aircraft` 的失败降级与来源标注
-- [ ] 单元测试（Vitest）与 CI（lint + typecheck + build）
-
-## 说明
-
-本项目仅整理**公开可获取**的信息，用于信息可视化与研究性展示，不代表任何官方立场，也不构成任何形式的建议。数据可能存在滞后或误差，请以权威来源为准。
+图片版权归原作者所有，按各自 Wikimedia Commons 许可（CC BY / CC BY-SA / CC0 / 公有领域）使用，详见署名表。
+文字数据为对公开报道的整理与概括，请以原始来源为准。
