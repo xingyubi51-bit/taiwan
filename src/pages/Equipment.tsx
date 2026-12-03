@@ -3,6 +3,8 @@ import { AFFILIATIONS, EQUIP_STATUS } from "../data/core";
 import { EQUIPMENT } from "../data/equipment";
 import { SITE_BY_SLUG } from "../data/sites";
 import { getImg } from "../lib/images";
+import { RangeMini } from "../components/RangeViz";
+import { rangesFor } from "../data/ranges";
 import { Link, replaceQuery, useRoute } from "../lib/router";
 import { deliveriesByEquip, deploysByEquip, recordsFor, useCustom } from "../lib/store";
 import { AffBadge, Card, Chip, ConfBadge, FilterPill, PageHeader, Photo, ProgressBar, SectionTitle, Source, StatusBadge } from "../components/ui";
@@ -152,6 +154,8 @@ export function EquipmentDetail({ slug }: { slug: string }) {
             )}
             {note && <p className="mt-3 rounded-lg border border-violet-700/50 bg-violet-950/30 p-2 text-sm text-violet-200">我的备注：{note}</p>}
           </Card>
+
+          <RangeMini items={rangesFor(e.name, e.nameEn)} title="射程示意（公开说法）" />
 
           <Card>
             <h3 className="mb-3 text-sm font-semibold text-slate-200">订购与交付</h3>

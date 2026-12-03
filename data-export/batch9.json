@@ -1,0 +1,2784 @@
+{
+  "asOf": "2026-12",
+  "reform": {
+    "timeline": [
+      {
+        "date": "2022-01-01",
+        "kind": "制度",
+        "title": "全民防卫动员署后备指挥部成立",
+        "body": "台湾地区防务部门把原后备指挥体系与动员业务合并，统筹动员规划、管理、民防和后备潜力建设；同年春季试办延长部分后备军人的教育召集训练时间。",
+        "conf": "confirmed",
+        "src": "Global Taiwan Institute, 2023-02",
+        "url": "https://globaltaiwan.org/2023/02/taiwan-military-force-restructuring-plan-and-the-extension-of-conscripted-military-service/"
+      },
+      {
+        "date": "2022-02-24",
+        "kind": "制度",
+        "title": "俄乌冲突爆发：台方把无人机、便携反装甲与防空武器、全社会动员列为研究重点",
+        "body": "此后台方公开讨论的「不对称」「韧性」「全社会防卫」，多以乌克兰战场上的无人机、刺针/标枪类单兵武器和动员体系为参照。",
+        "conf": "reported",
+        "src": "Taiwan.md 综述 / GTI",
+        "url": "https://taiwan.md/en/society/taiwan-defense-modernization/"
+      },
+      {
+        "date": "2022-08",
+        "kind": "中国政府与解放军",
+        "title": "东部战区在台岛周边海空域开展联合军事行动，围台演训此后常态化",
+        "body": "此后 2023-04「联合利剑」、2024-05「联合利剑-2024A」、2024-10「联合利剑-2024B」、2025-04「海峡雷霆-2025A」、2025-12「正义使命-2025」连续举行。中国政府的表述是：针对「台独」分裂势力和外部势力干涉，属于维护国家主权和领土完整的正当行动。",
+        "conf": "confirmed",
+        "src": "本站 #/pla?tab=evo（东部战区通报整理）"
+      },
+      {
+        "date": "2022-09",
+        "kind": "装备",
+        "title": "台湾当局宣布「无人机国家队」：采购约 3,000 架民用规格无人机交军方使用",
+        "body": "2023 年初台方防务部门公布 5 款军用民规无人机、合计约 NT$66 亿；多数预算在两年内执行完毕，已拨交部队，但很少公开露面。",
+        "conf": "reported",
+        "src": "世界新闻网 2026-04-06",
+        "url": "https://worldjournal.com/wj/story/121220/9424006?zh-cn="
+      },
+      {
+        "date": "2022-12-27",
+        "kind": "制度",
+        "title": "宣布义务役恢复为一年（2024 年起）并四分兵力：主战、守备、民防、后备",
+        "body": "新兵月薪提高到约 NT$26,307；新训、单位训、专长训、基地训、联合演训共约 1 年；训练内容加入刺针、标枪、红隼火箭、无人机等新型武器；守备部队以义务役为主，承担要地守备与国土防卫。",
+        "conf": "confirmed",
+        "src": "Global Taiwan Institute, 2023-02",
+        "url": "https://globaltaiwan.org/2023/02/taiwan-military-force-restructuring-plan-and-the-extension-of-conscripted-military-service/"
+      },
+      {
+        "date": "2024-01-25",
+        "kind": "制度",
+        "title": "首批一年期义务役新兵入伍",
+        "body": "适用于 2005-01-01 之后出生的男性；后备军人召集训练由 7 天延长到 14 天，整训强度提高。",
+        "conf": "confirmed",
+        "src": "GlobalSecurity ROCA 页 / ASPI",
+        "url": "https://www.globalsecurity.org/military/world/taiwan/army.htm"
+      },
+      {
+        "date": "2024",
+        "kind": "装备",
+        "title": "陆军对美军购巡飞弹：Switchblade 300 共 685 架、ALTIUS-600M 共 291 架决标",
+        "body": "分别约 NT$17.4 亿与 NT$35.4 亿；「彈簧刀 300」体积小，可由前线分队快速使用，ALTIUS-600M 航程与滞空更长，用于搜索并攻击装甲、车辆等目标。",
+        "conf": "reported",
+        "src": "壹蘋新聞網 2026-10-13",
+        "url": "https://news.nextapple.com/politics/20261013/F66C6F935DF4CE17D2C64FB12ECE9BBF"
+      },
+      {
+        "date": "2024-11",
+        "kind": "编制",
+        "title": "海军陆战队防空警卫群新编「戒护一营」，以义务役为主、守护飞弹发射车与固定阵地",
+        "body": "为配合新的反舰飞弹单位与滨海作战指挥部，后续还将成立更多戒护营，按地区分散部署。",
+        "conf": "reported",
+        "src": "自由时报 2025-04-12（经 Japan Defense Brief 转述）",
+        "url": "https://x.com/Jpn_Def_Brief/status/1911294514238824685"
+      },
+      {
+        "date": "2025-01",
+        "kind": "编制",
+        "title": "陆军无人机训练中心成立；2026-04 升格为「无人系统训练指挥部」（少将级）",
+        "body": "负责地面无人系统的教育训练、测评与研发，下设无人机战法研发室与测评中心，为各部队制定标准。来源对「成立」月份的表述不一，以台方后续公布为准。",
+        "conf": "reported",
+        "src": "Taiwan News 2026-05-26 / ZAKER 2026-07-02",
+        "url": "https://www.taiwannews.com.tw/news/6369916"
+      },
+      {
+        "date": "2025-02 / 2025-04",
+        "kind": "编制",
+        "title": "陆战队第 66 旅战车营、炮兵营改为无人机营与「火力营」，旅改为总参谋部直属战略预备队",
+        "body": "台方称是为了应对所谓「斩首」威胁并强化台北防务；该旅移驻松山，与宪兵共组「联合卫戍战斗队」。同期报道称陆战队将由重装甲转向机动、精准与无人机支援。",
+        "conf": "reported",
+        "src": "Taiwan News 2025-02-04 / 自由时报 2025-04-12",
+        "url": "https://www.taiwannews.com.tw/news/6029189"
+      },
+      {
+        "date": "2025-07-09",
+        "kind": "演训",
+        "title": "「汉光 41 号」实兵演习：10 天 9 夜，为历届最长；动员后备军人约 2 万余人",
+        "body": "想定假设空优仅为部分，要打持久战；后三个阶段为滨海作战、纵深防御、持久作战，承认常备部队无法守住全纵深，后备与义务役需要守第二线。",
+        "conf": "reported",
+        "src": "Taiwan.md 综述 2026-04",
+        "url": "https://taiwan.md/en/society/taiwan-defense-modernization/"
+      },
+      {
+        "date": "2025-11-27",
+        "kind": "预算与立法",
+        "title": "行政院通过 NT$1.25 万亿「强化防卫韧性及不对称战力计划采购特别条例」草案",
+        "body": "共 23 个项目，执行期 2026–2033 年；中国政府称此类军购「毫无意义」、会把台湾推入「兵凶战危」的境地（见「中国政府表态」）。",
+        "conf": "confirmed",
+        "src": "RFI 2026-01-19",
+        "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20260119-1-25%E5%85%86%E5%85%83%E7%89%B9%E5%88%AB%E9%A2%84%E7%AE%97-%E5%8F%B0%E5%9B%BD%E9%98%B2%E9%83%A8%E5%85%AC%E5%BC%80%E7%AD%B9%E8%B4%AD7%E7%B1%BB%E6%AD%A6%E5%99%A8%E6%95%B0%E9%87%8F%E6%B6%B5%E7%9B%9620%E4%B8%87%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AD%89"
+      },
+      {
+        "date": "2025-12",
+        "kind": "编制",
+        "title": "旅直属「反装甲连」：各联兵营分散编组的反装甲排重整为连，升格为旅直属",
+        "body": "台方检讨陆军与陆战队编装后拍板，强调强化反装甲战力；此前联兵营的火力支援连含迫击炮排、反装甲飞弹排、刺针飞弹排与狙击组。",
+        "conf": "reported",
+        "src": "自由时报 2026-01-17",
+        "url": "https://def.ltn.com.tw/article/breakingnews/5311869"
+      },
+      {
+        "date": "2026-01-01",
+        "kind": "编制",
+        "title": "陆军装甲旅、机步旅统一更衔为「联合兵种旅」",
+        "body": "各旅保留原番号，如「联合兵种 584 旅」。联兵营自 2019 年起试行，强调「一个营就能出去战斗」；岛内外评论指出后勤保修与旅级侦搜能力下降、志愿役人员流失等问题。",
+        "conf": "confirmed",
+        "src": "自由时报 2026-01-17 / 国家政策研究基金会 2019-07",
+        "url": "https://def.ltn.com.tw/article/breakingnews/5311869"
+      },
+      {
+        "date": "2026-01-01",
+        "kind": "编制",
+        "title": "海军「滨海作战指挥部」成立；反舰飞弹大队改编为区域「打击群」",
+        "body": "规划增设第 4 滨海作战群，每群设专属无人机单位，操作即将接装的垂直起降无人机；另有海军反潜航空指挥部与空军第 7 飞行训练联队等新单位。",
+        "conf": "reported",
+        "src": "自由时报 2025-04 / Taipei Times 2026-10-24",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/10/24/2003866522"
+      },
+      {
+        "date": "2026-01",
+        "kind": "编制",
+        "title": "宪兵 202 指挥部新编防空连，配刺针与标枪",
+        "body": "宪兵现役员额近年扩编；10 月报道称在五年兵力整建下由约 5,600 人增至约 11,000 人，转型为摩托化步兵，并设防空与无人机单位。数字口径不同，标待核实。",
+        "conf": "reported",
+        "src": "Taipei Times 2026-01-19 / The Defense Post 2026-10-12",
+        "url": "https://thedefensepost.com/2026/10/12/taiwan-military-police-overhaul/"
+      },
+      {
+        "date": "2026-01-19",
+        "kind": "预算与立法",
+        "title": "台湾地区防务部门公布特别条例公开版：7 类采购",
+        "body": "含精准火炮（60 门 M109A7）、远程精准打击（82 套 HIMARS、1,203 箱精准火箭、420 枚战术区域飞弹）、无人载具与反制（20 余万架各型无人机、1,000 余艘无人艇）、防空反装甲（70 套标枪、24 套 TOW-2B）、AI 与 C5ISR、战时产线与机动阻绝器材、台美共研等。",
+        "conf": "confirmed",
+        "src": "RFI 2026-01-19 / 联合新闻网 2026-04-21",
+        "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20260119-1-25%E5%85%86%E5%85%83%E7%89%B9%E5%88%AB%E9%A2%84%E7%AE%97-%E5%8F%B0%E5%9B%BD%E9%98%B2%E9%83%A8%E5%85%AC%E5%BC%80%E7%AD%B9%E8%B4%AD7%E7%B1%BB%E6%AD%A6%E5%99%A8%E6%95%B0%E9%87%8F%E6%B6%B5%E7%9B%9620%E4%B8%87%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AD%89"
+      },
+      {
+        "date": "2026-02-01",
+        "kind": "制度",
+        "title": "新兵编入联合兵种旅：训练机枪、无人机、反装甲导弹与刺针，基础训练延长到 8 周",
+        "body": "新兵分入步兵营参加「联勇」演习，强调「绑打」战术；义务役不再只做固守，将与志愿役混编作战，101、109、117、137、249 等训练旅可能转为战斗部队（报道推测）。2025 年留营率 87.2%。",
+        "conf": "reported",
+        "src": "Taipei Times 2026-02-01",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/02/01/2003851560"
+      },
+      {
+        "date": "2026-05-08",
+        "kind": "预算与立法",
+        "title": "台湾地区立法机构通过 NT$7,800 亿版特别条例，删除全部国产采购项目",
+        "body": "较原案缩减约 38%，只保留对美军售；国产无人机、无人艇、台湾战术网络、部队觉知套件、强弓飞弹等被排除。",
+        "conf": "confirmed",
+        "src": "The Diplomat 2026-05-19 / GTI 2026-09",
+        "url": "https://thediplomat.com/2026/05/taiwans-special-defense-budget-cut-will-cost-its-drone-capabilities/"
+      },
+      {
+        "date": "2026-05",
+        "kind": "编制",
+        "title": "陆军在三个作战区成立无人机营；台东、花莲将装骑连改编为无人机中队",
+        "body": "台东指挥部撤销装骑连改建无人机中队，其战车与侦察车转入新的联合兵种营；花莲因空军佳山基地防务需要保留装骑连并另设无人机中队。台方防务部门领导人称：不持续采购，会变成「有单位没装备」。",
+        "conf": "reported",
+        "src": "Taiwan News 2026-05-26",
+        "url": "https://www.taiwannews.com.tw/news/6369916"
+      },
+      {
+        "date": "2026-06-18",
+        "kind": "预算与立法",
+        "title": "行政院通过 NT$2,100 亿《国防自主无人载具采购特别条例》草案",
+        "body": "2026-08 至 2031-12：滨海监侦型无人机 1,446 架、滨海攻击型无人机 208,200 架、小型自杀无人艇 1,320 艘；强调「非红供应链」。",
+        "conf": "confirmed",
+        "src": "联合早报 2026-06-18 / 看中国 2026-06-18",
+        "url": "https://www.zaobao.com.sg/news/china/story20260618-9225874"
+      },
+      {
+        "date": "2026-06-22",
+        "kind": "演训",
+        "title": "台军启动为期 5 天的「立即备战操演」",
+        "body": "同期解放军福建舰通过台湾海峡，国防部发言人称「这是福建舰开展的例行训练，今后我们还会继续组织」，并称台军此类操演是「靠军演壮胆」。",
+        "conf": "confirmed",
+        "src": "国防部 2026-06 例行记者会",
+        "url": "http://www.mod.gov.cn/gfbw/qwfb/16469857.html"
+      },
+      {
+        "date": "2026-07",
+        "kind": "编制",
+        "title": "台湾地区防务部门在参谋次长层级设无人机专案小组",
+        "body": "进攻型无人机归联参 J3、监侦型归 J2，由轮值参谋次长召集；同月陆军 26 套固定式反无人机系统合约因三次验收失败而解约，现存陆军反无人机装备全部来自中科院。",
+        "conf": "reported",
+        "src": "风传媒 2026-07-21 / GTI 2026-09",
+        "url": "https://world.storm.mg/articles/1150499"
+      },
+      {
+        "date": "2026-08-05",
+        "kind": "演训",
+        "title": "「汉光 42 号」：首度无脚本，台北后备旅与 137 旅两个后备旅全旅动员（约 5,000 人）",
+        "body": "无人机首次大规模用于侦察、目标获得与反无人机；但各军种无人机缺少共同程序，GPS 干扰、链路中断等情况下的做法仍不明确。",
+        "conf": "reported",
+        "src": "GlobalSecurity / Taiwan News 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235"
+      },
+      {
+        "date": "2026-08-14",
+        "kind": "预算与立法",
+        "title": "2026 年度总预算逾期 266 天才通过，其中无人机经费 NT$634 亿保留",
+        "body": "同月台湾地区立法机构冻结 NT$119 亿国造潜舰后续经费，待首艘「海鲲」测试。",
+        "conf": "confirmed",
+        "src": "Taiwan News 2026-09-23 / Diplomat（Brian Hioe）",
+        "url": "https://www.taiwannews.com.tw/news/6445235"
+      },
+      {
+        "date": "2026-08-27",
+        "kind": "预算与立法",
+        "title": "台湾地区立法机构以 60 比 50 通过《国防自主与无人载具产业发展条例》",
+        "body": "为国民党与民众党版本：6 年 NT$2,400 亿、每年上限 NT$400 亿并纳入一般预算，取代行政院 2,100 亿特别条例；经济部为主管机关，军方采购由防务部门负责；9-11 台湾地区领导人公布施行。",
+        "conf": "confirmed",
+        "src": "Gutzy.asia 2026-08-28 / Taiwan Business TOPICS",
+        "url": "https://gutzy.asia/2026/08/28/taiwan-s-legislature-rejects-cabinet-drone-budget-and-passes-opposition-six-year-plan"
+      },
+      {
+        "date": "2026-08-27 / 2026-08-31",
+        "kind": "装备",
+        "title": "ALTIUS-700M 1,554 架 + 600ISR 478 架决标约 NT$269 亿；海军签 V-BAT 280 架、锐鸢二型 32 架",
+        "body": "前者预计 2026 年第四季开始交货、2033 年 6 月交齐；后者合计约 NT$360 亿与 NT$167.8 亿。",
+        "conf": "reported",
+        "src": "联合早报 2026-08-27 / Taiwan News 2026-09-23",
+        "url": "https://www.zaobao.com.sg/news/china/story20260827-9582589"
+      },
+      {
+        "date": "2026-09-03",
+        "kind": "预算与立法",
+        "title": "行政院提 2026 年度追加预算 NT$1,457 亿：无人载具 3 项 559 亿、中层反战术弹道飞弹等 7 项 130 亿",
+        "body": "目标：2027 年底前，各无人机使用单位达到基本战备存量（600 余架监侦、4 万余架攻击、100 余艘自杀无人艇为首批）。",
+        "conf": "confirmed",
+        "src": "大纪元 2026-09-03",
+        "url": "https://www.epochtimes.com/gb/26/9/3/n14842063.htm"
+      },
+      {
+        "date": "2026-09-14",
+        "kind": "装备",
+        "title": "MQ-9B 首批 2 架在空军基地完成首飞；另 2 架预计 2027 年交运",
+        "body": "定位为广域监侦平台。",
+        "conf": "reported",
+        "src": "壹蘋新聞網 2026-10-13 / Taiwan News 2026-09-23",
+        "url": "https://news.nextapple.com/politics/20261013/F66C6F935DF4CE17D2C64FB12ECE9BBF"
+      },
+      {
+        "date": "2026-09-30",
+        "kind": "中国政府与解放军",
+        "title": "国台办回应台湾当局宣称明年防务预算将超 1 万亿新台币并强化无人机、机器人产业",
+        "body": "国台办发言人张晗称，这是「以武谋独」「倚外谋独」、巨额防务投入挤占民生，「必遭强烈反对」（原文见「中国政府表态」）。",
+        "conf": "confirmed",
+        "src": "中新网 2026-09-30",
+        "url": "https://finance.sina.cn/2026-09-30/detail-initqkpm2287294.d.html"
+      },
+      {
+        "date": "2026-10-24",
+        "kind": "编制",
+        "title": "下一阶段兵力整建：炮兵与无人机并编，空军警卫扩为旅级，滨海作战群增编",
+        "body": "6、8、10 军团引进 HIMARS 与 M109 后以 3 人车组取代 9–11 人的牵引炮，节省的人员用于把火箭炮连扩为营；无人机单位并入军团炮兵指挥部，形成数字化杀伤链；空军警卫扩为旅级，配刺针与红隼；视美方批准，成立 PAC-3 MSE 与 NASAMS 部队。",
+        "conf": "reported",
+        "src": "Taipei Times 2026-10-24（匿名防务官员）",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/10/24/2003866522"
+      },
+      {
+        "date": "2026-12",
+        "kind": "装备",
+        "title": "台湾海军规划 2027–2031 年建造约 1,320 艘小型自杀无人艇",
+        "body": "据岛内媒体：艇首可载 300–850 公斤高爆炸药，提出「鲨群」协同、抗电子干扰；国防部发言人称此类做法「蚍蜉撼树、不自量力」（原文见「中国政府表态」）。",
+        "conf": "reported",
+        "src": "央视《两岸观察》2026-12-02（转引工商时报）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741041.shtml"
+      },
+      {
+        "date": "2025-09-03",
+        "kind": "中国政府与解放军",
+        "title": "九三阅兵设「无人作战群」：陆、海、空三个无人作战方队，另有反无人机方队",
+        "body": "陆上受阅侦打突击、扫雷排爆、班组支援无人战车（以第 71 集团军为主抽组）；海上受阅无人潜航器、无人艇、无人布雷系统；空中受阅察打一体无人机、无人僚机、制空无人机与舰载无人直升机；反无人机方队含反无弹炮、高能激光、高功率微波「铁三角」。",
+        "conf": "confirmed",
+        "src": "国防部网 / 新华社 2025-09-03",
+        "url": "http://www.mod.gov.cn/gfbw/qwfb/16407156.html"
+      },
+      {
+        "date": "2025-09",
+        "kind": "中国政府与解放军",
+        "title": "央视披露第 76 集团军某旅步兵营「全营人人能飞无人机」",
+        "body": "据报道，该营给每个班配无人机背包（可快拆携带约 6 架自杀式无人机，可换反步兵或反装甲战斗部），并自建维修车间。此为媒体转述的央视画面，数字待核实。",
+        "conf": "unverified",
+        "src": "搜狐 / 腾讯新闻 2025-09-05（转述央视）",
+        "url": "https://news.qq.com/rain/a/20250905A083ON00"
+      },
+      {
+        "date": "2026-11-09",
+        "kind": "中国政府与解放军",
+        "title": "解放军报：第 75 集团军某旅把反无人机训练列为步兵必训课目",
+        "body": "山地步兵营全员学习观察、预警、射击等反无人机手段；配备反无人机手、榴弹发射器手与无人机反制枪，并建设无人反无人作战中心与模拟训练室。",
+        "conf": "confirmed",
+        "src": "解放军报 / 人民网 2026-11-09",
+        "url": "http://military.people.com.cn/n1/2026/1109/c1011-40830433.html"
+      }
+    ],
+    "structure": [
+      {
+        "unit": "陆军 · 装甲/机步旅 → 联合兵种旅",
+        "before": "以兵科命名的装甲旅、机步旅；营按坦克或机械化步兵划分",
+        "after": "统称联合兵种旅；联兵营内编战车连、步兵连、火力支援连与海空陆航联络官；反装甲排升为旅直属连",
+        "why": "提升独立作战；部分原因被评论指向募兵困难、营级战斗单位减少（2019 年即精简约 7 个营、近 3,000 人）",
+        "small": "火力支援连内的迫击炮排、反装甲飞弹排、刺针飞弹排、狙击组成为营级「小编队」的核心",
+        "conf": "confirmed",
+        "src": "自由时报 2026-01-17 / 国政基金会 2019",
+        "url": "https://def.ltn.com.tw/article/breakingnews/5311869"
+      },
+      {
+        "unit": "陆军 · 无人机营与无人系统训练指挥部",
+        "before": "无人机主要是营连级战术短程机与教学单位",
+        "after": "三个作战区成立无人机营；台东、花莲建无人机中队；训练中心升格为指挥部，设研发室与测评中心",
+        "why": "俄乌战争后的无人机作战经验；2024 年 Switchblade/ALTIUS 与 2022 年「国家队」无人机已拨交部队",
+        "small": "营级以下的 FPV/监侦无人机操作员成为新兵种；要求新兵训练涵盖无人机",
+        "conf": "reported",
+        "src": "Taiwan News 2026-05-26",
+        "url": "https://www.taiwannews.com.tw/news/6369916"
+      },
+      {
+        "unit": "陆军 · 炮兵（6、8、10 军团）",
+        "before": "牵引炮与老旧自行炮：每门 9–11 人",
+        "after": "HIMARS / M109A7：每车 3 人；节省员额扩编火箭炮营；无人机并入军团炮兵指挥部；监侦与攻击无人机 + 管炮 + 火箭炮 = 数字化杀伤链",
+        "why": "「以火力与科技降低对兵员数量的依赖」",
+        "small": "炮兵观测员与无人机小组直连；小班组获得更快的火力呼叫",
+        "conf": "reported",
+        "src": "Taipei Times 2026-10-24",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/10/24/2003866522"
+      },
+      {
+        "unit": "陆战队 · 第 66 旅 / 第 99 旅",
+        "before": "两个旅各有战车营、炮兵营与步兵营；66 旅驻防北部滩岸",
+        "after": "66 旅战车营改无人机营、炮兵营改火力营，移驻台北成为战略预备队；拟重建第 77 旅（M4A1、M4 无后坐力炮、刺针，反无人机软硬杀）",
+        "why": "台方担心「斩首」与北部「红滩」；仿美国海军陆战队转型",
+        "small": "步兵营的单兵与小分队武器转向 M4A1、无后坐力炮与便携防空",
+        "conf": "reported",
+        "src": "Taiwan News 2025-02-04 / Taiwan Security Monitor 2026-01-19",
+        "url": "https://tsm.schar.gmu.edu/weekly-security-review-1-19-26/"
+      },
+      {
+        "unit": "海军 · 滨海作战指挥部",
+        "before": "反舰飞弹大队、岸基雷达、岸防炮分属不同单位",
+        "after": "2026-01-01 成立；反舰飞弹大队改为区域打击群；拟设第 4 个滨海作战群，每群设 VTOL 无人机单位；海军陆战队设戒护营守护飞弹发射车",
+        "why": "分散、机动、隐蔽的「滨海歼敌」",
+        "small": "戒护营义务役以步枪、刺针与反无人机装备守护发射阵地",
+        "conf": "reported",
+        "src": "自由时报 2025-04-12 / Taipei Times 2026-10-24",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/10/24/2003866522"
+      },
+      {
+        "unit": "空军 · 警卫部队",
+        "before": "基地警卫与防空炮单位",
+        "after": "扩编为旅级；义务役与志愿役混编；刺针、红隼与其他反装甲武器；保护雷达站、基地与关键设施，防无人机与特种作战",
+        "why": "对付小型无人机与小股渗透",
+        "small": "刺针与红隼进入基地警卫小队",
+        "conf": "reported",
+        "src": "Taipei Times 2026-10-24",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/10/24/2003866522"
+      },
+      {
+        "unit": "宪兵 · 202 指挥部",
+        "before": "以警务与要地警卫为主，员额约 5,600（口径不一）",
+        "after": "转为摩托化步兵；新增防空连、无人机单位；M-ACE 反无人机车（30 mm 链炮）、刺针、标枪、T112 步枪加智能瞄具；与陆战 66 旅、关渡指挥部组成联合卫戍",
+        "why": "守卫台北市区关键设施，应对所谓「斩首」",
+        "small": "典型的「小班组 + 便携武器」城区防御：智能瞄具、反无人机、反装甲",
+        "conf": "reported",
+        "src": "The Defense Post 2026-10-12 / Taipei Times 2026-01-19",
+        "url": "https://thedefensepost.com/2026/10/12/taiwan-military-police-overhaul/"
+      },
+      {
+        "unit": "兵员制度 · 义务役一年与四分兵力",
+        "before": "义务役 4 个月（2013 年起）；常备约 18 万人，目标 21 万",
+        "after": "2024-01 起一年；主战（志愿役）、守备（义务役）、民防（替代役）、后备四类；基础训练 8 周；后备召集 14 天；新兵训练含无人机、机枪、反装甲、刺针",
+        "why": "吸取乌克兰动员经验、弥补兵力",
+        "small": "每一名新兵都要会用至少一种新型便携武器；步兵营成为义务役主体",
+        "conf": "confirmed",
+        "src": "GTI 2023-02 / Taipei Times 2026-02-01",
+        "url": "https://globaltaiwan.org/2023/02/taiwan-military-force-restructuring-plan-and-the-extension-of-conscripted-military-service/"
+      },
+      {
+        "unit": "兵员制度 · 志愿役员额",
+        "before": "目标 21 万，2025 年留营率 87.2%",
+        "after": "有报道称 2026 年预算员额较 2025 年减少 6,784 人，且军官士官提前退伍申请增加",
+        "why": "募兵与留任困难",
+        "small": "志愿役基层骨干不足，限制联兵营、无人机营成军",
+        "conf": "unverified",
+        "src": "北京《环球时报》2026-01 转述台方预算书",
+        "url": "https://www.br-cn.com/static/content/news/ch_news/2026-01-19/1462750391681824331.html"
+      },
+      {
+        "unit": "联合参谋 · 无人机专案小组",
+        "before": "陆军战术机、海军锐鸢、空军剑翔各自为政",
+        "after": "参谋次长层级统筹：J3 管攻击型、J2 管监侦型；以 Joint Assessment 兵推结果反推采购量",
+        "why": "避免各军种重复采购、缺少统一程序",
+        "small": "—",
+        "conf": "reported",
+        "src": "风传媒 2026-07-21",
+        "url": "https://world.storm.mg/articles/1150499"
+      }
+    ],
+    "focus": [
+      {
+        "dim": "作战构想",
+        "before": "「重层吓阻、衡实歼敌」：以空海平台与滩岸决战为主线",
+        "after": "「整合防卫」+ 持久战：滨海、纵深、持久三段，承认只有部分空优，后备与义务役守第二线",
+        "driver": "俄乌战争、2022 年起的围台演训、汉光 41/42 的想定",
+        "pla": "东部战区围台演训常态化，演训科目由「封控」「联合火力」扩展到「立体慑阻」（本站 #/pla?tab=evo）"
+      },
+      {
+        "dim": "装备采购取向",
+        "before": "F-16V、潜舰、M1A2T 等大型平台",
+        "after": "HIMARS/ATACMS、鱼叉岸舰、刺针、标枪、TOW-2B、巡飞弹与 20 万架级无人机；「台湾之盾」多层防空",
+        "driver": "「不对称」「高损耗」「低成本」的共识",
+        "pla": "国防部称此类军购是「无底洞」；央视军事评论称装备「改变不了台海力量对比」"
+      },
+      {
+        "dim": "编制层级",
+        "before": "旅—营按兵科划分；营级不具备独立作战能力",
+        "after": "联合兵种营→旅；无人机营；炮兵+无人机一体；旅直属反装甲连",
+        "driver": "兵员不足与战场透明化",
+        "pla": "解放军自 2017 年起把集团军改为合成旅与合成营（本站 #/pla）"
+      },
+      {
+        "dim": "兵员与动员",
+        "before": "义务役 4 个月；后备召集 5–7 天",
+        "after": "义务役 1 年；后备 14 天；后备旅全旅动员；全动署统筹；民防编组",
+        "driver": "乌克兰的全民动员、防止「夏令营」式训练",
+        "pla": "国台办称台湾当局「裹挟台湾民众成为台独炮灰」"
+      },
+      {
+        "dim": "单兵与小班组",
+        "before": "步枪、班机枪、少量红隼/反坦克火箭，刺针与标枪只在精锐单位",
+        "after": "刺针、标枪、红隼、智能瞄具、无人机与反无人机下沉到营连乃至班；新兵必训",
+        "driver": "乌克兰战场上单兵反装甲、便携防空与小型无人机的作用",
+        "pla": "解放军步兵营推「人人会飞无人机」、反无人机成为步兵必训课目"
+      },
+      {
+        "dim": "无人系统",
+        "before": "海军锐鸢（早期机队缩减）、陆军战术机、空军剑翔 100 余架",
+        "after": "三军无人单位成军；规划 20 万余架；MQ-9B 4 架；V-BAT 280 架；自杀无人艇 1,320 艘；「非红供应链」",
+        "driver": "「无人地狱」设想（CNAS / 美方）与产业政策",
+        "pla": "九三阅兵「无人作战群」+「反无人机方队」；075/076 型舰；无人艇与无人潜航器公开亮相"
+      },
+      {
+        "dim": "指挥与通信",
+        "before": "陆军地面部队 C4ISR 化落后，2016 年才试点",
+        "after": "台湾战术网络、部队觉知套件（TAK）、AI 决策支持——但国产项目在 2026-05 被立法机构删除，再以追加预算补",
+        "driver": "把无人机、炮兵与火箭串成杀伤链",
+        "pla": "解放军以信息支援部队、东部战区联合作战指挥体系为依托"
+      },
+      {
+        "dim": "防空与反无人机",
+        "before": "天弓、爱国者、刺针少量",
+        "after": "T-Dome（台湾之盾）、PAC-3 MSE、NASAMS、强弓；635 套便携反无人机（被删后拟补）",
+        "driver": "对导弹、无人机饱和攻击的担忧",
+        "pla": "国防部称「机关算尽太聪明，反误了卿卿性命」；解放军公开反无人机「铁三角」"
+      },
+      {
+        "dim": "演训与产业",
+        "before": "汉光脚本化展示；军备局与中科院为主",
+        "after": "汉光 41/42：无脚本、实兵、城镇、全社会；民间无人机厂 267 家上下游企业；2025 年产能约 12.3 万架、2026 年第一季出口 139,091 架",
+        "driver": "产业政策与「国防自主」",
+        "pla": "国台办：台湾民众的血汗钱被「挥霍」"
+      }
+    ],
+    "budget": [
+      {
+        "label": "特别条例原案（2026–2033，8 年，23 项）",
+        "yi": 12500,
+        "note": "行政院 2025-11-27 通过草案；2026-01 公开 7 类品项",
+        "conf": "confirmed",
+        "src": "RFI 2026-01-19",
+        "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20260119-1-25%E5%85%86%E5%85%83%E7%89%B9%E5%88%AB%E9%A2%84%E7%AE%97-%E5%8F%B0%E5%9B%BD%E9%98%B2%E9%83%A8%E5%85%AC%E5%BC%80%E7%AD%B9%E8%B4%AD7%E7%B1%BB%E6%AD%A6%E5%99%A8%E6%95%B0%E9%87%8F%E6%B6%B5%E7%9B%9620%E4%B8%87%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AD%89"
+      },
+      {
+        "label": "特别条例通过版（含对美军售，排除国产/商购）",
+        "yi": 7800,
+        "note": "2026-05-08 台湾地区立法机构通过；第一批发价书上限 3,000 亿、第二批 4,800 亿",
+        "conf": "confirmed",
+        "src": "看中国 2026-06-18 / Diplomat",
+        "url": "https://thediplomat.com/2026/05/taiwans-special-defense-budget-cut-will-cost-its-drone-capabilities/"
+      },
+      {
+        "label": "国防自主无人载具特别条例草案（行政院）",
+        "yi": 2100,
+        "note": "2026-08 至 2031-12：208,200 / 1,446 / 1,320；被立法机构否决",
+        "conf": "confirmed",
+        "src": "联合早报 2026-06-18",
+        "url": "https://www.zaobao.com.sg/news/china/story20260618-9225874"
+      },
+      {
+        "label": "国防自主与无人载具产业发展条例（立法机构版）",
+        "yi": 2400,
+        "note": "6 年、每年上限 400 亿，纳入一般预算；2026-09-11 公布",
+        "conf": "confirmed",
+        "src": "Gutzy / Taiwan Business TOPICS",
+        "url": "https://gutzy.asia/2026/08/28/taiwan-s-legislature-rejects-cabinet-drone-budget-and-passes-opposition-six-year-plan"
+      },
+      {
+        "label": "2026 年度追加预算（强化国防部分）",
+        "yi": 1457,
+        "note": "含无人载具 559、机密 2 项 645、中层反战术弹道飞弹等 7 项 130、急缺弹药 73、TTN 9、招募 25、战斗部队加给 16",
+        "conf": "confirmed",
+        "src": "大纪元 2026-09-03",
+        "url": "https://www.epochtimes.com/gb/26/9/3/n14842063.htm"
+      },
+      {
+        "label": "2026 年度总预算内的国防预算（内阁版）",
+        "yi": 9495,
+        "note": "约占 GDP 3.32%（媒体）；2027 年计划首破 1 万亿（国台办答问所引）",
+        "conf": "reported",
+        "src": "Tech Times 2026-08-10 / 腾讯新闻 2026-06-26",
+        "url": "https://www.techtimes.com/articles/323770/20260810/taiwan-tops-nt1-trillion-defense-budget-drone-funding-remains-stripped.htm"
+      },
+      {
+        "label": "2026 年度总预算内无人机经费",
+        "yi": 634,
+        "note": "在一度被威胁削减 70% 后保留",
+        "conf": "reported",
+        "src": "Taiwan News 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235"
+      },
+      {
+        "label": "ALTIUS-700M 1,554 + 600ISR 478 决标",
+        "yi": 269,
+        "note": "2033-06 前交齐",
+        "conf": "reported",
+        "src": "联合早报 2026-08-27",
+        "url": "https://www.zaobao.com.sg/news/china/story20260827-9582589"
+      }
+    ],
+    "specialItems": [
+      {
+        "cat": "① 精准火炮",
+        "items": "M109A7 自行炮、精准弹药、弹药车、救济车",
+        "qty": "60 门；4,080 发精准弹药；弹药车 60；救济车 13",
+        "status": "美方已知会国会；约 NT$810 亿"
+      },
+      {
+        "cat": "② 远程精准打击",
+        "items": "HIMARS、精准火箭、战术区域飞弹（ATACMS）",
+        "qty": "82 套；1,203 箱；420 枚（台方称约 300 km）",
+        "status": "美方已知会国会；约 NT$1,600 亿；将取代服役逾 30 年的 M114、早期 M109、M110A2"
+      },
+      {
+        "cat": "③ 无人载具与反制",
+        "items": "ALTIUS-700M / 600ISR、国产滨海监侦与攻击无人机、自杀无人艇、反无人机",
+        "qty": "1,554 + 478 架；各型无人机 21 万余架；无人艇 1,320 艘；便携反无人机 635 套（可侦测 4 km、干扰 2 km）",
+        "status": "国产/商购被删，另提条例与追加预算；ALTIUS 已决标；总额约 NT$3,350 亿（原案）"
+      },
+      {
+        "cat": "④ 防空、反弹道与反装甲",
+        "items": "标枪、TOW-2B、强弓中层反战术弹道飞弹、其他防空",
+        "qty": "标枪 70 套 / 1,050 枚；TOW-2B 24 套 / 1,545 枚；强弓 2 套",
+        "status": "6 项中 3 项机密；强弓改入追加预算"
+      },
+      {
+        "cat": "⑤ AI 与 C5ISR",
+        "items": "AI 决策支持、战术网络、部队快速情资分享套件",
+        "qty": "—",
+        "status": "国产/委制部分被删，TTN 跨网域整合 9 亿入追加预算"
+      },
+      {
+        "cat": "⑥ 持续作战量能",
+        "items": "战时高消耗弹药产线、机动阻绝器材、急缺弹药",
+        "qty": "弹药、发射药、底火、新型甲车组装线、高能炸药、防护面具、夜视镜产线",
+        "status": "急缺弹药 73 亿入追加预算"
+      },
+      {
+        "cat": "⑦ 台美共研与采购合作",
+        "items": "全部机密",
+        "qty": "约 NT$640 亿",
+        "status": "2026-05 被删"
+      }
+    ],
+    "gaps": [
+      {
+        "topic": "无人机射程与海峡宽度",
+        "finding": "台方国产机型作战距离远低于 50 km，而台湾海峡最窄约 130 km、平均约 180 km；远程高端机（锐鸢二型、腾云二型）的国产订单被删或延后。",
+        "src": "Global Taiwan Institute 2026-09",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/",
+        "conf": "reported"
+      },
+      {
+        "topic": "反无人机",
+        "finding": "陆军 26 套固定式反无人机合约（约 NT$9.88 亿）三次验收失败，验收用 DJI Mavic 4 等跳频无人机；空军中科院系统被审计部指在 5.1 GHz 侦测与应对光纤/AI 制导无人机上有缺口。",
+        "src": "Taiwan News 2026-09-23 / 风传媒",
+        "url": "https://www.taiwannews.com.tw/news/6445235",
+        "conf": "reported"
+      },
+      {
+        "topic": "操作员训练",
+        "finding": "有报道引审计部：陆军第六军团一批 86 名学员中仅 6 人取得夜航资质，约四分之一未通过基础考核；训练多在无干扰理想环境下进行。",
+        "src": "ZAKER 2026-07-02（转述审计报告）",
+        "url": "https://app.myzaker.com/article/6a46e2ff7f780b2c69000000",
+        "conf": "unverified"
+      },
+      {
+        "topic": "抗干扰",
+        "finding": "ALTIUS-600M 2026-06 实弹测试在电磁干扰课目中出现信号抖动与 GPS 失锁；汉光 42 中多型无人机出现 GPS 失联、目标丢失。",
+        "src": "ZAKER 2026-07-02 / Taiwan News 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235",
+        "conf": "unverified"
+      },
+      {
+        "topic": "有人 / 无人混编程序",
+        "finding": "各军种无人单位缺少统一协调机制；GPS 失效、视频链路中断、跨军种联络中断时「单位该怎么做」没有共同程序。",
+        "src": "Taiwan News 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235",
+        "conf": "reported"
+      },
+      {
+        "topic": "产能与成本",
+        "finding": "台湾厂商约 267 家；单价为大陆同级产品的 2–3 倍；Group 3–4 军用级仍依赖美方军售；原计划采购由 3,422 架扩到约 10 万架，但 2026 年无新增国产平台。",
+        "src": "The Diplomat 2026-05-19（引 DSET）",
+        "url": "https://thediplomat.com/2026/05/taiwans-special-defense-budget-cut-will-cost-its-drone-capabilities/",
+        "conf": "reported"
+      },
+      {
+        "topic": "兵员",
+        "finding": "志愿役预算员额下降、提前退伍增加；联兵营被评论指后勤保修与旅级侦搜能力下降。",
+        "src": "北京《环球时报》转述 / 国政基金会",
+        "url": "https://www.br-cn.com/static/content/news/ch_news/2026-01-19/1462750391681824331.html",
+        "conf": "unverified"
+      },
+      {
+        "topic": "美国军售交付",
+        "finding": "F-16V Block 70 共 66 架，截至 2026-11 仅到 5 架；约 140 亿美元军售案因美方弹药优先等原因搁置。",
+        "src": "本站 #/equipment/f16v / 腾讯新闻 2026-06-26",
+        "url": "https://news.qq.com/rain/a/20260626A06MWD00",
+        "conf": "reported"
+      }
+    ],
+    "voices": [
+      {
+        "date": "2026-09-30",
+        "who": "国务院台办发言人 张晗",
+        "q": "赖清德宣称，明年将编列超 1.3 万亿新台币防务预算，投入军事采购、国际合作及防务自主，尤其是强化无人机、机器人等产业。请问有何评论？",
+        "text": "赖清德当局顽固坚持“台独”分裂立场，妄图“以武谋独”、“倚外谋独”，变本加厉挥霍台湾民众血汗钱。巨额防务投入不仅挤占岛内民生社会福利开支，损害台湾民众切身利益，更将台湾一步步推向更加危险的境地，裹挟台湾民众成为“台独”炮灰。这种害台毁台、自取灭亡的恶劣行径，必遭强烈反对。无论赖清德编列多少预算，倒腾多少武器，都难逃“台独”必然败亡的下场。",
+        "src": "中新网 / 新浪 2026-09-30",
+        "url": "https://finance.sina.cn/2026-09-30/detail-initqkpm2287294.d.html"
+      },
+      {
+        "date": "2026-09-04",
+        "who": "国防部新闻发言人 蒋斌",
+        "q": "台防务部门向民意机构提交“2026 年大陆军力报告书”和台军“五年兵力整建及施政计划报告书”，强调要提升“不对称”战力与防卫韧性。请问有何评论？",
+        "text": "有关报告混淆是非、颠倒黑白，不过是民进党当局贩卖战争焦虑、“以武谋独”所找的借口。台湾是中国领土不可分割的一部分，解放军位台岛周边常态组织战备警巡，开展反分裂反干涉行动，维护国家主权和领土完整，是使命所系、职责所在。祖国统一势不可挡，任何“以武谋独”的企图都注定失败。",
+        "src": "国防部发布 / 腾讯新闻 2026-09-04",
+        "url": "https://news.qq.com/rain/a/20260904A09KOL00?id=20260904A09KOL00&path=a&app=news&suid=&redirect_pc=1"
+      },
+      {
+        "date": "2026-06（例行记者会）",
+        "who": "国防部新闻发言人 张晓刚",
+        "q": "台行政机构通过“防务自主无人载具采购特别条例”草案，经费上限为 2100 亿新台币，并表示急需链接全球的“非红供应链”。请问有何评论？",
+        "text": "民进党当局变本加厉挥霍台湾老百姓的血汗钱，投入毫无意义的军购无底洞，加速把台湾推入兵凶战危险境。正告民进党当局，统一大势不可阻挡，“以武谋独”必将自取灭亡。",
+        "src": "国防部网 2026 年 6 月例行记者会文字实录",
+        "url": "http://www.mod.gov.cn/gfbw/qwfb/16469857.html"
+      },
+      {
+        "date": "2026-06（例行记者会）",
+        "who": "国防部新闻发言人 张晓刚",
+        "q": "赖清德称推动无人机产业是台湾重大政策，无人机可以塑造“地狱景象”，吓阻效果巨大。请问有何评论？",
+        "text": "赖清德总想把台湾民众往火坑里推，大肆谋“独”引战，挑动两岸对立对抗。要和平还是战争，要人间烟火还是“地狱景象”？相信台湾老百姓有自己的选择。希望台湾同胞认清赖清德“战争制造者”“和平破坏者”的邪恶面目，坚守大义、顺应大势，与我们一道反对“台独”分裂，守护中华民族共同家园。",
+        "src": "国防部网 2026 年 6 月例行记者会文字实录",
+        "url": "http://www.mod.gov.cn/gfbw/qwfb/16469857.html"
+      },
+      {
+        "date": "2026-06（例行记者会）",
+        "who": "国防部新闻发言人 张晓刚",
+        "q": "美国会众议院拨款委员会公布“2027 财年国防拨款法案”草案，其中 20 亿美元用于向台湾提供武器装备及服务等。请问有何评论？",
+        "text": "武力换不来和平，穷兵黩武只会透支未来。台湾问题纯属中国内政，不容任何外来干涉。“以台制华”注定不会得逞，“以武助独”只会加剧台海紧张，最终引火烧身、自食恶果。我们要求美方恪守一个中国原则和中美三个联合公报，切实落实中美元首会晤重要共识，停止向“台独”分裂势力发出错误信号，以实际行动维护台海和平稳定。",
+        "src": "国防部网 2026 年 6 月例行记者会文字实录",
+        "url": "http://www.mod.gov.cn/gfbw/qwfb/16469857.html"
+      },
+      {
+        "date": "2026-12（央视 12-02 报道）",
+        "who": "国防部发言人 陈曦",
+        "q": "台海军规划 2027–2031 年建造约 1,320 艘小型自杀式无人艇。",
+        "text": "解放军始终是捍卫祖国统一、无坚不摧的强大力量。“台独”武装妄图靠几件装备“以武拒统”，完全是蚍蜉撼树、不自量力。",
+        "src": "央视《两岸观察》/ 中新网 2026-12-02",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741041.shtml",
+        "note": "同一报道中，国台办发言人张晗称：大陆方面捍卫国家主权和领土完整的决心坚定不移、能力无比强大，绝不为任何形式的“台独”分裂活动留下任何空间。"
+      },
+      {
+        "date": "2026-06-24",
+        "who": "国务院台办发言人 张晗（据腾讯新闻转述）",
+        "text": "世界上只有一个中国，台湾是中国的一部分，这是谁都无法改变和撼动的历史和法理事实。不管赖清德散布什么谬论、买多少武器，都改变不了台湾是中国一部分的地位……我们愿以最大诚意，尽最大努力争取和平统一的前景，但决不承诺放弃使用武力，决不为任何形式的“台独”分裂活动留下任何空间。",
+        "src": "腾讯新闻 2026-06-26（综述国台办 6-24 发布会）",
+        "url": "https://news.qq.com/rain/a/20260626A06MWD00",
+        "note": "此条为媒体综述转述，非逐字实录。"
+      },
+      {
+        "date": "2025-12-25",
+        "who": "国防部新闻发言人 张晓刚",
+        "text": "台湾是中国领土不可分割的一部分，解放军位台岛周边常态练兵备战，组织反分裂反干涉行动，维护国家主权和领土完整，完全正当必要、合理合法。解放军打“独”促统不停歇，“台独”挑衅一次我们就加压进逼一步，直至实现祖国完全统一。",
+        "src": "俄罗斯卫星通讯社 2026-01-18（引国防部 2025-12-25 记者会）",
+        "url": "https://sputniknews.cn/20260118/1069357903.html"
+      }
+    ]
+  },
+  "drone": {
+    "systems": [
+      {
+        "id": "civ-team",
+        "domain": "空中",
+        "name": "「无人机国家队」民用规格无人机（5 款）",
+        "owner": "陆海空三军",
+        "role": "战术侦察",
+        "cls": "Group 1",
+        "status": "服役",
+        "qty": "约 3,000 架（2022-09 宣布）、合计约 NT$66 亿（2023）",
+        "perf": "民用规格小型机，多为数公里级",
+        "note": "已拨交部队，但很少公开露面。",
+        "conf": "reported",
+        "src": "世界新闻网 2026-04-06",
+        "url": "https://worldjournal.com/wj/story/121220/9424006?zh-cn=",
+        "img": "b9-quadcopter"
+      },
+      {
+        "id": "plan48750",
+        "domain": "空中",
+        "name": "军备局 48,750 架无人机采购案（A–E 五型）",
+        "owner": "军备局 / 陆海空",
+        "role": "监侦与攻击",
+        "cls": "Group 1",
+        "status": "规划中",
+        "qty": "2025–2027 年 48,750 架，预算约 NT$500 亿",
+        "perf": "商规小型机",
+        "note": "决标需待预算；另见 #/industry。2026 年总预算内无人机经费 NT$634 亿保留。",
+        "conf": "reported",
+        "src": "壹蘋新聞網 2026-10-13",
+        "url": "https://news.nextapple.com/politics/20261013/F66C6F935DF4CE17D2C64FB12ECE9BBF"
+      },
+      {
+        "id": "coastal-attack",
+        "domain": "空中",
+        "name": "滨海攻击型无人机（沉浸 / 投弹 / 自杀）",
+        "owner": "军备局委制 · 各作战区",
+        "role": "滩岸 0–50 km 带攻击",
+        "cls": "Group 1",
+        "status": "规划中",
+        "qty": "原规划 208,200 架；首批 2027 年「4 万余架」",
+        "rangeId": "coastal-fpv",
+        "perf": "国产机型作战距离远低于 50 km；单价约 US$800–1,000（出口小型机）",
+        "note": "2026-09-03 追加预算 559 亿含此项；立法机构版条例已纳入这三类。",
+        "conf": "reported",
+        "src": "GTI 2026-09 / 大纪元 2026-09-03",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/",
+        "img": "b9-fpv"
+      },
+      {
+        "id": "coastal-recon",
+        "domain": "空中",
+        "name": "滨海监侦型无人机",
+        "owner": "军备局委制",
+        "role": "前沿侦察与目标获得",
+        "cls": "Group 1",
+        "status": "规划中",
+        "qty": "1,446 架；首批 2027 年「600 余架」",
+        "perf": "—",
+        "conf": "reported",
+        "src": "联合新闻网 2026-04-21 / 大纪元 2026-09-03",
+        "url": "https://udn.com/news/story/10930/9454715"
+      },
+      {
+        "id": "altius700",
+        "domain": "空中",
+        "name": "ALTIUS-700M（反甲型）/ ALTIUS-600ISR（监侦中继）",
+        "owner": "陆军（对美军购）",
+        "role": "反装甲 / 前端侦察与目标定位",
+        "cls": "Group 2–3",
+        "status": "决标待交",
+        "qty": "1,554 + 478 架；约 NT$269 亿；2026 年第四季起交货，2033-06 交齐",
+        "rangeId": "altius600m",
+        "perf": "600ISR 滞空约 3.5–4 小时；700M 带重型反装甲弹头",
+        "note": "600ISR 负责侦察定位、700M 接续攻击，意在连接「侦察—火力」。",
+        "conf": "reported",
+        "src": "联合早报 2026-08-27 / 壹蘋 2026-10-13",
+        "url": "https://www.zaobao.com.sg/news/china/story20260827-9582589",
+        "img": "altius"
+      },
+      {
+        "id": "altius600m",
+        "domain": "空中",
+        "name": "ALTIUS-600M 巡飞弹",
+        "owner": "陆军",
+        "role": "搜索并攻击装甲、车辆等高价值目标",
+        "cls": "Group 2",
+        "status": "交付中",
+        "qty": "291 架（2024 年决标，约 NT$35.4 亿）",
+        "rangeId": "altius600m",
+        "perf": "2026-06 实弹测试：无干扰下命中固定靶；电磁干扰课目出现信号抖动与 GPS 失锁（报道）",
+        "note": "台方尚未收到全部 ALTIUS-600、滨海侦察/攻击与 ALTIUS-700（2026-05 防务部门说明）。",
+        "conf": "reported",
+        "src": "壹蘋 2026-10-13 / ZAKER 2026-07-02 / Taiwan News 2026-05-26",
+        "url": "https://www.taiwannews.com.tw/news/6369916",
+        "img": "altius"
+      },
+      {
+        "id": "switchblade",
+        "domain": "空中",
+        "name": "神风-300（Switchblade 300）巡飞弹",
+        "owner": "陆军（对美军购）",
+        "role": "人员杀伤型，班排级可携行",
+        "cls": "Group 1",
+        "status": "交付中",
+        "qty": "685 架（2024 年决标，约 NT$17.4 亿）",
+        "rangeId": "switchblade300",
+        "perf": "单兵便携筒式发射；公开约 10 km 级",
+        "conf": "reported",
+        "src": "壹蘋 2026-10-13",
+        "url": "https://news.nextapple.com/politics/20261013/F66C6F935DF4CE17D2C64FB12ECE9BBF",
+        "img": "arms-switchblade"
+      },
+      {
+        "id": "vbat",
+        "domain": "空中",
+        "name": "V-BAT 垂直起降无人机",
+        "owner": "海军（滨海作战指挥部）",
+        "role": "舰用 / 岸基监侦",
+        "cls": "Group 3",
+        "status": "决标待交",
+        "qty": "280 架，约 NT$360 亿（2026-08-31 签约）",
+        "rangeId": "vbat",
+        "perf": "垂直起降，无需跑道",
+        "note": "拟配属各滨海作战群的专属无人机单位。",
+        "conf": "reported",
+        "src": "Taiwan News 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235",
+        "img": "b9-vbat"
+      },
+      {
+        "id": "albatross2",
+        "domain": "空中",
+        "name": "锐鸢二型（Albatross II）海搜战术型无人机",
+        "owner": "海军 / 中科院",
+        "role": "海上侦察与引导",
+        "cls": "Group 4",
+        "status": "决标待交",
+        "qty": "32 架，约 NT$167.8 亿（2026-08-31）；ZAKER 称原计划交付 36 架",
+        "rangeId": "albatross2",
+        "perf": "翼展约 12 m、滞空约 16 小时、海面合成孔径雷达（报道）；通过战评",
+        "note": "2026-05 立法机构删除国产订购，后经海军合同恢复部分。",
+        "conf": "reported",
+        "src": "GTI 2026-09 / Taiwan News 2026-09-23 / ZAKER",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/"
+      },
+      {
+        "id": "albatross1",
+        "domain": "空中",
+        "name": "锐鸢一型 / 红雀二型 / 「Mighty Hornet I」等在役机型",
+        "owner": "海军 / 陆战队",
+        "role": "战术侦察与攻击",
+        "cls": "Group 1–2",
+        "status": "服役",
+        "qty": "锐鸢一型初购 32 架，因事故缩减，可用约 26 架（报道）",
+        "perf": "DSET 称在役平台仅限于陆军 Capricorn、海军锐鸢一型、红雀二型与「Mighty Hornet I」及空军剑翔",
+        "conf": "unverified",
+        "src": "The Diplomat 2026-05-19 / ZAKER",
+        "url": "https://thediplomat.com/2026/05/taiwans-special-defense-budget-cut-will-cost-its-drone-capabilities/"
+      },
+      {
+        "id": "chien-hsiang",
+        "domain": "空中",
+        "name": "剑翔（Chien Hsiang）反辐射无人机",
+        "owner": "空军",
+        "role": "压制防空雷达的巡飞攻击",
+        "cls": "Group 3",
+        "status": "服役",
+        "qty": "「飞戢三号」专案采购约 104 架，编专属连队（ZAKER）",
+        "rangeId": "chien-hsiang",
+        "perf": "仿以色列哈比；抗干扰与抗诱骗能力有限（评论）",
+        "conf": "unverified",
+        "src": "ZAKER 2026-07-02 / Diplomat",
+        "url": "https://app.myzaker.com/article/6a46e2ff7f780b2c69000000"
+      },
+      {
+        "id": "mq9b",
+        "domain": "空中",
+        "name": "MQ-9B 海上卫士",
+        "owner": "空军",
+        "role": "广域监侦",
+        "cls": "Group 5",
+        "status": "交付中",
+        "qty": "4 架；2 架 2026-09-14 首飞，另 2 架 2027 年交运",
+        "perf": "长航时；无武装；美方管控任务空域与数据链（评论）",
+        "conf": "reported",
+        "src": "壹蘋 2026-10-13 / ZAKER",
+        "url": "https://news.nextapple.com/politics/20261013/F66C6F935DF4CE17D2C64FB12ECE9BBF",
+        "img": "mq9b"
+      },
+      {
+        "id": "tengyun2",
+        "domain": "空中",
+        "name": "腾云二型大型察打一体无人机",
+        "owner": "中科院",
+        "role": "高端察打（规划）",
+        "cls": "Group 5",
+        "status": "试验",
+        "qty": "原型",
+        "perf": "2021-02、2023-02、2026-02 多次试飞异常；核心元件依赖进口（评论）",
+        "note": "国产原型生产经费被立法机构删除。",
+        "conf": "unverified",
+        "src": "GTI 2026-09 / ZAKER",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/"
+      },
+      {
+        "id": "usv1320",
+        "domain": "水面",
+        "name": "小型自杀无人艇（「鲨群」协同）",
+        "owner": "海军 / 国内造船厂",
+        "role": "近岸攻击大型舰艇",
+        "cls": "艇首约 300–850 kg 炸药（媒体）",
+        "status": "规划中",
+        "qty": "1,320 艘（2027–2031 年）；首批 100 余艘（2027）",
+        "perf": "强调低成本、高匿踪、饱和攻击、抗电子干扰",
+        "note": "岛内媒体称台船、龙德、中信三家船厂将是主要承造方。国防部发言人回应见 #/reform?tab=voice。",
+        "conf": "reported",
+        "src": "央视《两岸观察》2026-12-02 / 追加预算案",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741041.shtml",
+        "img": "b9-usv"
+      },
+      {
+        "id": "usv-proto",
+        "domain": "水面",
+        "name": "雷虎 Sea Shark 600/800、「快吉」攻击艇原型",
+        "owner": "民间 / 试验",
+        "role": "原型与测试",
+        "cls": "原型",
+        "status": "试验",
+        "qty": "仅少量原型",
+        "perf": "—",
+        "conf": "reported",
+        "src": "Taiwan Business TOPICS 2026-09",
+        "url": "https://topics.amcham.com.tw/2026/09/why-maritime-drones-are-crucial-for-taiwans-security/"
+      },
+      {
+        "id": "cga-usv",
+        "domain": "水面",
+        "name": "海巡署 25 艘无人艇 + 2 艘水下无人载具",
+        "owner": "海巡署",
+        "role": "海域执法与监侦",
+        "cls": "—",
+        "status": "规划中",
+        "qty": "25 USV + 2 AUV；中科院与美国 Maritime Tactical Systems 合作，原型 2027 年初测试",
+        "perf": "—",
+        "conf": "reported",
+        "src": "Taiwan Business TOPICS 2026-09",
+        "url": "https://topics.amcham.com.tw/2026/09/why-maritime-drones-are-crucial-for-taiwans-security/"
+      },
+      {
+        "id": "ugv",
+        "domain": "水下与地面",
+        "name": "水下 / 地面无人载具",
+        "owner": "—",
+        "role": "后续规划",
+        "cls": "—",
+        "status": "规划中",
+        "qty": "尚无规模列装",
+        "perf": "台湾智库建议在滨海监侦、滨海攻击和自杀无人艇之后，再建水面、水下、地面无人载具体系",
+        "conf": "reported",
+        "src": "壹蘋 2026-10-13（国防安全研究院苏紫云）",
+        "url": "https://news.nextapple.com/politics/20261013/F66C6F935DF4CE17D2C64FB12ECE9BBF",
+        "img": "b9-ugv"
+      },
+      {
+        "id": "cuas-portable",
+        "domain": "反无人机",
+        "name": "人攜式反无人机系统",
+        "owner": "四军种",
+        "role": "保护指挥所、雷达站、港内舰艇与野战步兵",
+        "cls": "—",
+        "status": "被删减或解约",
+        "qty": "635 套；侦测约 4 km、干扰约 2 km、可多架同步干扰",
+        "perf": "两人 15 分钟可架设",
+        "note": "国产/商购项目被立法机构 2026-05 排除；台方防务部门称将另行检讨。",
+        "conf": "reported",
+        "src": "GTI 2026-09 / 联合新闻网 2026-04-21",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/",
+        "img": "b9-counterdrone"
+      },
+      {
+        "id": "cuas-fixed",
+        "domain": "反无人机",
+        "name": "陆军 26 套固定式反无人机系统",
+        "owner": "陆军",
+        "role": "要点防护",
+        "cls": "—",
+        "status": "被删减或解约",
+        "qty": "NT$9.88 亿，创未来科技承制",
+        "perf": "规格：侦测 6 km、干扰 4 km；三次验收失败（验收机为跳频的 DJI Mavic 4）",
+        "note": "2026-07 解约、不付款，拟以 2027 年追加预算提高单价重新招标。",
+        "conf": "reported",
+        "src": "GTI 2026-09 / 风传媒 2026-07-21",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/"
+      },
+      {
+        "id": "cuas-af",
+        "domain": "反无人机",
+        "name": "空军中科院反无人机系统",
+        "owner": "空军",
+        "role": "基地防护",
+        "cls": "—",
+        "status": "服役",
+        "qty": "NT$35.5 亿",
+        "perf": "审计部指出：5.1 GHz 信号侦测有缺口；对光纤与 AI 制导无人机无有效对策",
+        "conf": "reported",
+        "src": "Taiwan News 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235"
+      },
+      {
+        "id": "cuas-ncsist",
+        "domain": "反无人机",
+        "name": "中科院干扰枪与遥控防空平台；刺针与 M-ACE 链炮车（宪兵规划）",
+        "owner": "陆军 / 宪兵",
+        "role": "分队级反无人机",
+        "cls": "—",
+        "status": "服役",
+        "qty": "陆军现役反无人机装备已全部来自中科院",
+        "perf": "—",
+        "conf": "reported",
+        "src": "风传媒 2026-07-21 / The Defense Post 2026-10-12",
+        "url": "https://world.storm.mg/articles/1150499",
+        "img": "b9-stinger-team"
+      }
+    ],
+    "units": [
+      {
+        "unit": "陆军无人机营（北、中、南三个作战区）",
+        "detail": "ZAKER 称为第 21、58、43 无人机大队；Taiwan News 称「三个作战区无人机营」。装备：中科院 FPV 与侦察机、ALTIUS-600M、ALTIUS-700M/600ISR（待交）。规划并入军团炮兵指挥部，与炮兵形成数字化杀伤链。",
+        "when": "2026-04/05 成立；2025 年起陆续成编",
+        "conf": "reported",
+        "src": "Taiwan News 2026-05-26 / ZAKER / Taipei Times 2026-10-24",
+        "url": "https://www.taiwannews.com.tw/news/6369916"
+      },
+      {
+        "unit": "陆军台东、花莲无人机中队",
+        "detail": "台东撤销装骑连改无人机中队；花莲保留装骑连并另设无人机中队，用于东部。",
+        "when": "2026-05",
+        "conf": "reported",
+        "src": "Taiwan News 2026-05-26",
+        "url": "https://www.taiwannews.com.tw/news/6369916"
+      },
+      {
+        "unit": "陆军无人系统训练指挥部",
+        "detail": "少将级；负责地面无人系统教育训练、测评、研发；下设无人机战法研发室与测评中心；2026-09-11 台湾地区领导人到该处视察并公布条例。",
+        "when": "2025-01 训练中心 → 2026-04 升格",
+        "conf": "reported",
+        "src": "Taiwan News 2026-05-26 / 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235"
+      },
+      {
+        "unit": "海军陆战队无人机营 / 火力营",
+        "detail": "第 66 旅战车营、炮兵营改制；旅改为总参直属战略预备队，驻台北。",
+        "when": "2025-02 起",
+        "conf": "reported",
+        "src": "Taiwan News 2025-02-04 / 自由时报 2025-04-12",
+        "url": "https://www.taiwannews.com.tw/news/6029189"
+      },
+      {
+        "unit": "海军滨海作战指挥部与各滨海作战群的无人机单位",
+        "detail": "拟设第 4 个滨海作战群，每群设专属无人机单位操作 VTOL 机；反舰飞弹大队改区域打击群。",
+        "when": "2026-01-01 起",
+        "conf": "reported",
+        "src": "Taipei Times 2026-10-24",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/10/24/2003866522"
+      },
+      {
+        "unit": "海军「海上战术侦搜大队」与空军「剑翔」无人机连",
+        "detail": "ZAKER 综述称三军均有无人单位，但缺乏统一协调机制。",
+        "when": "2024–2026",
+        "conf": "unverified",
+        "src": "ZAKER 2026-07-02",
+        "url": "https://app.myzaker.com/article/6a46e2ff7f780b2c69000000"
+      },
+      {
+        "unit": "宪兵 202 指挥部防空连与无人机单位",
+        "detail": "配刺针、标枪与反无人机软件；规划采购巡飞弹与遥控武器站。",
+        "when": "2026-01 / 2026-10",
+        "conf": "reported",
+        "src": "Taipei Times 2026-01-19 / The Defense Post 2026-10-12",
+        "url": "https://thedefensepost.com/2026/10/12/taiwan-military-police-overhaul/"
+      },
+      {
+        "unit": "台湾地区防务部门无人机专案小组",
+        "detail": "参谋次长层级；J3 攻击型、J2 监侦型；以联合评估兵推反推各阶段需要的无人机类型与数量。",
+        "when": "2026-07 披露",
+        "conf": "reported",
+        "src": "风传媒 2026-07-21",
+        "url": "https://world.storm.mg/articles/1150499"
+      },
+      {
+        "unit": "汉光 42 号的无人机科目",
+        "detail": "首次无脚本、规模最大的无人机侦察、目标获得与反无人机科目；仍缺跨军种共同程序。",
+        "when": "2026-08-05 起",
+        "conf": "reported",
+        "src": "Taiwan News 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235"
+      }
+    ],
+    "layers": [
+      {
+        "name": "第 4 层 · 滩头与近岸",
+        "from": 0,
+        "to": 5,
+        "color": "#ef4444",
+        "desc": "0–5 km：FPV 与小型自杀无人机、单兵反装甲、班组火力；也是班排级无人机操作员发挥作用的区域。",
+        "tools": "FPV、Switchblade 300（约 10 km）、标枪/TOW-2B/红隼、刺针"
+      },
+      {
+        "name": "第 3 层 · 近海",
+        "from": 5,
+        "to": 40,
+        "color": "#f59e0b",
+        "desc": "5–40 km：水雷、中近程巡飞弹、自杀无人艇、滨海攻击型无人机。",
+        "tools": "滨海攻击型无人机（<50 km）、自杀无人艇（1,320 艘规划）、水雷"
+      },
+      {
+        "name": "第 2 层 · 外海",
+        "from": 40,
+        "to": 80,
+        "color": "#38bdf8",
+        "desc": "40–80 km：CNAS 设想的外层——对尚集中、远离滩头的运输船队开始消耗。",
+        "tools": "ALTIUS-600M/700M、V-BAT、锐鸢二型引导、雄风反舰、HIMARS"
+      },
+      {
+        "name": "第 1 层 · 远程",
+        "from": 80,
+        "to": 180,
+        "color": "#a78bfa",
+        "desc": "80–180 km：跨海峡的纵深；需要 Group 3 以上无人机、远程火箭与导弹。",
+        "tools": "锐鸢二型、剑翔、ATACMS（约 300 km）、雄风三/雄二E"
+      }
+    ],
+    "pla": [
+      {
+        "topic": "九三阅兵：无人作战群",
+        "fact": "陆上无人作战方队（侦打突击、扫雷排爆、班组支援无人车，以第 71 集团军为主）；海上无人作战方队（新型无人潜航器、无人艇、无人布雷系统）；空中无人作战方队（5 型 7 种：攻击无人机、察打一体、无人僚机、制空无人机、舰载无人直升机，10 架）。官方称：「无人作战不是无人战争，装备再智能，决定打赢的最终因素还是人。」",
+        "conf": "confirmed",
+        "src": "国防部网 / 解放军报 2025-09-04",
+        "url": "http://www.mod.gov.cn/gfbw/wzll/yw_214068/16407653.html",
+        "img": "b9-gj11"
+      },
+      {
+        "topic": "班组支援无人车：无人化直接进入班",
+        "fact": "官方对「班组支援无人车」的描述：与步兵共同构成班组作战单元，遂行弹药给养、物资器材伴随保障，必要时执行伤员输送。",
+        "conf": "confirmed",
+        "src": "新华社 / 国防部网 2025-09-03",
+        "url": "http://www.mod.gov.cn/gfbw/qwfb/16407156.html",
+        "img": "b9-ugv"
+      },
+      {
+        "topic": "反无人机方队：软杀伤 + 硬摧毁「铁三角」",
+        "fact": "反无弹炮系统、高能激光武器、高功率微波武器成体系建设，可拦截无人机、巡飞弹；由陆军某合成旅与空军地空导弹某旅混编。",
+        "conf": "confirmed",
+        "src": "新华社 / 国防部网 2025-09-03",
+        "url": "http://www.mod.gov.cn/gfbw/qwfb/16407156.html",
+        "img": "b9-hq22"
+      },
+      {
+        "topic": "步兵营：人人飞无人机 / 反无人机成为必修课",
+        "fact": "央视画面（媒体转述）：第 76 集团军步兵营「全营人人能飞无人机」，班配可携带约 6 架自杀无人机的背包、营级自建维修车间；解放军报 2026-11-09：第 75 集团军山地步兵营把反无人机训练纳入步兵必训课目，并建无人反无人作战中心。",
+        "conf": "reported",
+        "src": "腾讯新闻 2025-09-05 / 解放军报 2026-11-09",
+        "url": "http://military.people.com.cn/n1/2026/1109/c1011-40830433.html",
+        "img": "b9-quadcopter"
+      },
+      {
+        "topic": "东部战区：无人侦察与攻击力量",
+        "fact": "外界分析指东部战区陆军有无人侦察机旅、福建沿海「前沿环」场站有无人机攻击旅（歼-6W 改装，外界估计 200 架以上）；演训中常出现察打一体无人机绕台飞行（国防部称演训「合理合法」）。",
+        "conf": "unverified",
+        "src": "本站 #/pla?tab=bases",
+        "url": ""
+      },
+      {
+        "topic": "076 型两栖攻击舰（四川舰）",
+        "fact": "外界称其为可搭载并起降无人机的两栖舰，预计 2026 年服役；具体能力以官方发布为准。",
+        "conf": "unverified",
+        "src": "GTI 2026-09 / 本站 #/pla?tab=weapons",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/"
+      },
+      {
+        "topic": "高端无人平台",
+        "fact": "公开亮相或展出的平台包括攻击-11（GJ-11）、无侦-7（WZ-7）、腾盾 TB-001 等，射程与滞空数据无权威官方数值，本站不入射程表。",
+        "conf": "reported",
+        "src": "Wikimedia Commons 图片说明",
+        "url": "https://commons.wikimedia.org/wiki/File:Gongji-11_20221020.jpg",
+        "img": "b9-wz7"
+      }
+    ]
+  },
+  "squad": {
+    "weights": [
+      {
+        "cat": "步枪 / 班用机枪（传统火力）",
+        "p1": 8,
+        "p2": 6,
+        "p3": 5,
+        "why": "仍是基础，但对抗无人机、装甲与远距离目标时不再是决定因素"
+      },
+      {
+        "cat": "单兵 / 班级反装甲（标枪、红隼、AT4、TOW-2B）",
+        "p1": 4,
+        "p2": 6,
+        "p3": 8,
+        "why": "台方 2022 后把红隼、标枪列为新兵必训；特别条例原案 70 套标枪、24 套 TOW-2B；旅直属反装甲连"
+      },
+      {
+        "cat": "便携防空（刺针）",
+        "p1": 3,
+        "p2": 5,
+        "p3": 7,
+        "why": "刺针下沉到宪兵防空连、空军警卫旅、陆战队；2026 年编列 NT$110 亿购刺针（2026–2030）"
+      },
+      {
+        "cat": "营连级监侦无人机",
+        "p1": 2,
+        "p2": 5,
+        "p3": 8,
+        "why": "「国家队」民规机、红雀、ALTIUS-600ISR 478 架；监侦型规划 1,446 架"
+      },
+      {
+        "cat": "FPV / 巡飞弹（攻击型）",
+        "p1": 1,
+        "p2": 4,
+        "p3": 9,
+        "why": "Switchblade 300 685 架、ALTIUS 2,032 架、滨海攻击型规划 208,200 架"
+      },
+      {
+        "cat": "反无人机（便携、手持、车载）",
+        "p1": 1,
+        "p2": 3,
+        "p3": 8,
+        "why": "635 套便携反无人机、M-ACE 链炮车、步兵反无人机训练；但国产验收屡败"
+      },
+      {
+        "cat": "电子战 / 抗干扰与通信韧性",
+        "p1": 3,
+        "p2": 5,
+        "p3": 8,
+        "why": "汉光 42 暴露 GPS 失联、链路中断；台湾战术网络、部队觉知套件被写入追加预算"
+      },
+      {
+        "cat": "迫击炮 / 小口径火力支援",
+        "p1": 5,
+        "p2": 5,
+        "p3": 6,
+        "why": "联兵营火力支援连保留迫击炮排；与无人机观测结合"
+      },
+      {
+        "cat": "数字终端与态势共享",
+        "p1": 2,
+        "p2": 4,
+        "p3": 7,
+        "why": "TTN / TAK：把无人机、炮兵与步兵串成杀伤链"
+      }
+    ],
+    "levels": [
+      {
+        "level": "单兵",
+        "before": "T91 步枪、少量红隼 / AT4 / M72；刺针与标枪只在专业分队",
+        "after": "义务役一年；新训 8 周内训练机枪、无人机、反装甲导弹、刺针；红隼、标枪、刺针、无人机进入新兵训练纲要",
+        "plan": "T112 + 智能瞄具（宪兵规划）、M4A1（陆战 77 旅拟议）；新兵反无人机训练强化",
+        "conf": "reported",
+        "src": "GTI 2023-02 / Taipei Times 2026-02-01 / Defense Post 2026-10",
+        "url": "https://globaltaiwan.org/2023/02/taiwan-military-force-restructuring-plan-and-the-extension-of-conscripted-military-service/"
+      },
+      {
+        "level": "班（约 8–12 人）",
+        "before": "班用机枪（T75）+ 步枪；班级无人机极少",
+        "after": "公开资料没有统一班编制数字；2026 起新兵编入联合兵种旅，班内要有会操作无人机、反装甲、刺针的人",
+        "plan": "FPV / 小型侦察机下沉到班排；手持反无人机装备",
+        "conf": "unverified",
+        "src": "编者综合",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/02/01/2003851560"
+      },
+      {
+        "level": "排（约 25–40 人）",
+        "before": "联兵营内分散编组的反装甲排、迫击炮排、刺针排",
+        "after": "2025-12：反装甲排重整为连，升为旅直属",
+        "plan": "排级监侦无人机；数字终端",
+        "conf": "reported",
+        "src": "自由时报 2026-01-17",
+        "url": "https://def.ltn.com.tw/article/breakingnews/5311869"
+      },
+      {
+        "level": "连（约 100–140 人）",
+        "before": "2019 起联兵营：3–4 个战车 / 机步连 + 火力支援连（迫击炮排、反装甲飞弹排、刺针飞弹排、狙击组）；营部有海空陆航联络官与 UAV 图资分析官",
+        "after": "旅直属反装甲连；台东、花莲无人机中队；陆战队戒护营",
+        "plan": "无人机中队并入营或炮指部",
+        "conf": "reported",
+        "src": "国家政策研究基金会 2019-07 / 自由时报",
+        "url": "https://www.npf.org.tw/3/21019"
+      },
+      {
+        "level": "营（约 700–1,000 人）",
+        "before": "战车营、机械化步兵营按兵科划分",
+        "after": "联兵营（2019 起）→ 联合兵种旅（2026-01）；陆军无人机营；陆战队无人机营 / 火力营；空军警卫、宪兵防空连",
+        "plan": "火箭炮连扩营；无人机并入军团炮兵指挥部；空军警卫旅",
+        "conf": "reported",
+        "src": "自由时报 2026-01-17 / Taipei Times 2026-10-24",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/10/24/2003866522"
+      }
+    ],
+    "buy": [
+      {
+        "item": "刺针（Stinger）便携防空导弹",
+        "qty": "NT$110.3 亿，原计划分 6 年（至 2031），缩为 5 年（至 2030）",
+        "status": "采购中；2028–2030 年可能再获数千枚（Taipei Times 推测）",
+        "conf": "reported",
+        "src": "Taipei Times 2026-10-01",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/10/01/2003865190",
+        "rangeId": "stinger"
+      },
+      {
+        "item": "标枪（Javelin）",
+        "qty": "70 套 / 1,050 枚（特别条例原案）",
+        "status": "美方已知会国会",
+        "conf": "confirmed",
+        "src": "RFI 2026-01-19",
+        "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20260119-1-25%E5%85%86%E5%85%83%E7%89%B9%E5%88%AB%E9%A2%84%E7%AE%97-%E5%8F%B0%E5%9B%BD%E9%98%B2%E9%83%A8%E5%85%AC%E5%BC%80%E7%AD%B9%E8%B4%AD7%E7%B1%BB%E6%AD%A6%E5%99%A8%E6%95%B0%E9%87%8F%E6%B6%B5%E7%9B%9620%E4%B8%87%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AD%89",
+        "rangeId": "javelin"
+      },
+      {
+        "item": "拖式 2B（TOW-2B）",
+        "qty": "24 套 / 1,545 枚",
+        "status": "美方已知会国会",
+        "conf": "confirmed",
+        "src": "RFI 2026-01-19",
+        "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20260119-1-25%E5%85%86%E5%85%83%E7%89%B9%E5%88%AB%E9%A2%84%E7%AE%97-%E5%8F%B0%E5%9B%BD%E9%98%B2%E9%83%A8%E5%85%AC%E5%BC%80%E7%AD%B9%E8%B4%AD7%E7%B1%BB%E6%AD%A6%E5%99%A8%E6%95%B0%E9%87%8F%E6%B6%B5%E7%9B%9620%E4%B8%87%E6%97%A0%E4%BA%BA%E6%9C%BA%E7%AD%89",
+        "rangeId": "tow2b"
+      },
+      {
+        "item": "Switchblade 300 巡飞弹",
+        "qty": "685 架（2024 年决标）",
+        "status": "交付中",
+        "conf": "reported",
+        "src": "壹蘋 2026-10-13",
+        "url": "https://news.nextapple.com/politics/20261013/F66C6F935DF4CE17D2C64FB12ECE9BBF",
+        "rangeId": "switchblade300"
+      },
+      {
+        "item": "ALTIUS-600M",
+        "qty": "291 架",
+        "status": "已有部分交付；2026-06 实弹测试",
+        "conf": "reported",
+        "src": "壹蘋 2026-10-13 / ZAKER",
+        "url": "https://app.myzaker.com/article/6a46e2ff7f780b2c69000000",
+        "rangeId": "altius600m"
+      },
+      {
+        "item": "ALTIUS-700M / 600ISR",
+        "qty": "1,554 + 478 架（约 NT$269 亿）",
+        "status": "2026 年第四季起交货，2033-06 交齐",
+        "conf": "reported",
+        "src": "联合早报 2026-08-27",
+        "url": "https://www.zaobao.com.sg/news/china/story20260827-9582589",
+        "rangeId": "altius600m"
+      },
+      {
+        "item": "滨海攻击型 / 监侦型无人机",
+        "qty": "208,200 / 1,446 架（原规划）；首批 2027 年 4 万余 / 600 余架",
+        "status": "条例与追加预算博弈中",
+        "conf": "reported",
+        "src": "大纪元 2026-09-03",
+        "url": "https://www.epochtimes.com/gb/26/9/3/n14842063.htm",
+        "rangeId": "coastal-fpv"
+      },
+      {
+        "item": "便携式反无人机系统",
+        "qty": "635 套（侦测 4 km / 干扰 2 km）",
+        "status": "原案被删，防务部门称将检讨",
+        "conf": "reported",
+        "src": "GTI 2026-09",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/"
+      },
+      {
+        "item": "自杀无人艇",
+        "qty": "1,320 艘（2027–2031）",
+        "status": "规划中",
+        "conf": "reported",
+        "src": "央视《两岸观察》2026-12-02",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741041.shtml"
+      },
+      {
+        "item": "T112 步枪加智能瞄具、遥控武器站、巡飞弹（宪兵）",
+        "qty": "数量未公布",
+        "status": "宪兵五年计划",
+        "conf": "reported",
+        "src": "The Defense Post 2026-10-12",
+        "url": "https://thedefensepost.com/2026/10/12/taiwan-military-police-overhaul/"
+      },
+      {
+        "item": "M4A1、M4 无后坐力炮、刺针（陆战 77 旅拟议）",
+        "qty": "数量未公布",
+        "status": "拟议重建",
+        "conf": "unverified",
+        "src": "Taiwan Security Monitor 2026-01-19",
+        "url": "https://tsm.schar.gmu.edu/weekly-security-review-1-19-26/"
+      }
+    ],
+    "teams": [
+      {
+        "name": "反装甲小组",
+        "size": "2–3 人（类型参考）",
+        "gear": "标枪 / TOW-2B / 红隼 / AT4",
+        "role": "对装甲车辆、登陆车辆与火力点",
+        "tw": "联兵营火力支援连反装甲飞弹排 → 2025-12 旅直属反装甲连；宪兵配标枪；空军警卫配红隼；新兵必训",
+        "pla": "营连配 HJ-12 / HJ-8、PF-98A、PF-97/89；新型单兵火箭筒与 QJZ 系列",
+        "img": "b9-javelin-team",
+        "rangeId": "javelin"
+      },
+      {
+        "name": "便携防空小组",
+        "size": "2–3 人",
+        "gear": "刺针 / QW、FN 系列便携防空",
+        "role": "对低空飞机、直升机与大型无人机",
+        "tw": "联兵营刺针飞弹排；宪兵 228 营防空连；空军警卫旅；陆战 66 旅双联装刺针；新兵必训",
+        "pla": "营连配便携防空导弹，班组携带；PGZ-09 / 95 自行高炮伴随",
+        "img": "b9-stinger-team",
+        "rangeId": "stinger"
+      },
+      {
+        "name": "FPV / 巡飞弹小组",
+        "size": "2–3 人（操作员 + 副手 + 观察）",
+        "gear": "FPV、Switchblade 300、ALTIUS-600M；中科院 FPV",
+        "role": "近距攻击装甲、车辆、火力点或人员",
+        "tw": "陆军无人机营、陆战队无人机营、滨海作战群无人机单位",
+        "pla": "班排级自杀无人机；媒体称第 76 集团军步兵营班配无人机背包（转述）",
+        "img": "b9-fpv",
+        "rangeId": "switchblade300"
+      },
+      {
+        "name": "监侦无人机班",
+        "size": "3–5 人",
+        "gear": "ALTIUS-600ISR、红雀、民规机",
+        "role": "侦察、目标获得、校射",
+        "tw": "营侦察单位、炮兵指挥部、滨海作战群",
+        "pla": "营侦察排无人机班；第 73 集团军合成营无人装备训练",
+        "img": "b9-quadcopter"
+      },
+      {
+        "name": "反无人机班",
+        "size": "3–6 人",
+        "gear": "手持干扰枪、便携侦测+干扰套件、链炮车、刺针",
+        "role": "对小型无人机与巡飞弹",
+        "tw": "宪兵 M-ACE 规划、空军警卫、新兵训练；固定式反无人机验收失败",
+        "pla": "第 75 集团军山地步兵营：反无人机手 + 榴弹发射器手 + 反制枪；九三阅兵「铁三角」",
+        "img": "b9-counterdrone"
+      },
+      {
+        "name": "迫击炮组 / 狙击组",
+        "size": "3–4 人",
+        "gear": "60/81/120 mm 迫击炮、狙击与反器材步枪",
+        "role": "火力支援、精确打击点目标",
+        "tw": "联兵营火力支援连迫击炮排、狙击组",
+        "pla": "连营迫击炮；QBU-191/88 精确射手"
+      },
+      {
+        "name": "戒护 / 守护小队",
+        "size": "类型参考",
+        "gear": "步枪、刺针、反无人机装备",
+        "role": "守护导弹发射车、雷达站、关键设施",
+        "tw": "陆战队防空警卫群戒护营（义务役）、空军警卫旅、宪兵",
+        "pla": "—"
+      },
+      {
+        "name": "班组支援无人车",
+        "size": "与步兵班合编",
+        "gear": "弹药给养无人车、伤员后送",
+        "role": "伴随保障、减少班组暴露",
+        "tw": "尚无公开规模列装",
+        "pla": "2025 阅兵：班组支援无人车与步兵共同构成班组作战单元"
+      }
+    ],
+    "evidence": [
+      {
+        "title": "乌克兰：3 名士兵 + 地面无人车 + 重型轰炸无人机 + FPV",
+        "fact": "2026-08 维什涅韦附近，乌军第 5 独立突击基辅旅仅 3 名士兵，结合 UGV、重型轰炸无人机与 FPV，与约 40 名俄军交战约 45 分钟并守住阵地（报道）。",
+        "src": "自由时报自由军武频道 2026-08-25",
+        "url": "https://def.ltn.com.tw/article/breakingnews/5551799",
+        "conf": "reported"
+      },
+      {
+        "title": "俄乌两军都把无人机单位升格为成建制部队",
+        "fact": "乌克兰已成立独立「无人系统部队」；俄罗斯计划 2026 年底前建 7.88 万人的无人系统部队，下辖 7 个旅、15 个团、70 个营（报道）。",
+        "src": "自由时报自由军武频道 2026-08-25",
+        "url": "https://def.ltn.com.tw/article/breakingnews/5551799",
+        "conf": "reported"
+      },
+      {
+        "title": "美陆军 504 团 3 营：集中无人机的实验营被取消",
+        "fact": "约 600 人的专门无人机营在德国完成演习后结束实验，改把无人机排、侦察、电子战分散进各部队——说明「集中」与「下沉」仍在试验，不同军队做法不同。",
+        "src": "自由时报自由军武频道 2026-08-25",
+        "url": "https://def.ltn.com.tw/article/breakingnews/5551799",
+        "conf": "reported"
+      },
+      {
+        "title": "新加坡「新一代步兵营」：连设无人系统分队、班缩为 6 人战斗小组",
+        "fact": "每个步枪连 5 个排、每排 2 个 6 人战斗小组，每连设 2 个专门操作侦察与攻击无人机的「钢网」分队。",
+        "src": "联合早报 2026-10-27",
+        "url": "https://www.zaobao.com.sg/news/singapore/story20261027-9901349",
+        "conf": "reported"
+      },
+      {
+        "title": "美军步兵班：把步枪 / 机枪变成「步兵动能反无人机」",
+        "fact": "媒体综述称，AI 瞄准镜使步枪在 200 m 内、机枪在 400 m 内可拦截速度低于 50 m/s 的小型无人机；第 82 空降师旅战斗队配 30–48 架侦察无人机与 12 套巡飞弹系统（评论综述，数字待核实）。",
+        "src": "腾讯新闻 2026-04-18",
+        "url": "https://news.qq.com/rain/a/20260417A095HN00",
+        "conf": "unverified"
+      },
+      {
+        "title": "台方：新兵不再只做固守",
+        "fact": "新兵编入联合兵种旅，学习机枪、无人机、反装甲导弹、刺针；义务役步兵营与志愿役混编，用作「绑」的力量，志愿役用坦克和装步攻击——也就是说，小分队新武器和新训练直接决定义务役能不能参与作战。",
+        "src": "Taipei Times 2026-02-01",
+        "url": "https://www.taipeitimes.com/News/front/archives/2026/02/01/2003851560",
+        "conf": "reported"
+      }
+    ],
+    "pla": [
+      {
+        "topic": "轻型合成营的班排连营配置（本站 #/arms?tab=toe）",
+        "fact": "班约 9 人、排约 29 人、连约 134 人、营 750–850 人；营侦察排设无人机班，连营配 PF-98A、HJ-12、QW 便携防空等。",
+        "src": "本站 armsMisc 数据（外界分析整理）",
+        "url": "",
+        "conf": "reported"
+      },
+      {
+        "topic": "无人机背包与班级自杀无人机",
+        "fact": "媒体转述央视：第 76 集团军步兵营「全营人人能飞无人机」，班配可快拆携带约 6 架自杀无人机的背包，营自建维修车间。",
+        "src": "腾讯新闻 2025-09-05",
+        "url": "https://news.qq.com/rain/a/20250905A083ON00",
+        "conf": "unverified"
+      },
+      {
+        "topic": "反无人机成为步兵必修课",
+        "fact": "解放军报 2026-11-09：第 75 集团军某旅山地步兵营将反无人机训练纳入必训课目，配反无人机手、榴弹发射器手与无人机反制枪，催生多项有人无人协同战法。",
+        "src": "解放军报 / 人民网 2026-11-09",
+        "url": "http://military.people.com.cn/n1/2026/1109/c1011-40830433.html",
+        "conf": "confirmed"
+      },
+      {
+        "topic": "班组支援无人车",
+        "fact": "2025 阅兵：班组支援无人车与步兵共同构成班组作战单元，遂行弹药给养、物资器材伴随保障，必要时执行伤员输送；由陆军第 71 集团军为主抽组。",
+        "src": "新华社 / 国防部网 2025-09-03",
+        "url": "http://www.mod.gov.cn/gfbw/qwfb/16407156.html",
+        "conf": "confirmed"
+      }
+    ]
+  },
+  "range": {
+    "weapons": [
+      {
+        "id": "df11a",
+        "side": "PLA",
+        "name": "东风-11A（CSS-7）",
+        "cat": "弹道导弹",
+        "km": 700,
+        "kmHigh": 800,
+        "basis": "公开估计 600–800 km",
+        "conf": "unverified",
+        "src": "英文维基 DF-11",
+        "url": "https://en.wikipedia.org/wiki/DF-11",
+        "match": [
+          "东风-11"
+        ]
+      },
+      {
+        "id": "df15b",
+        "side": "PLA",
+        "name": "东风-15B（CSS-6）",
+        "cat": "弹道导弹",
+        "km": 800,
+        "kmHigh": 900,
+        "basis": "公开估计约 800 km",
+        "conf": "unverified",
+        "src": "英文维基 DF-15",
+        "url": "https://en.wikipedia.org/wiki/DF-15",
+        "match": [
+          "东风-15"
+        ]
+      },
+      {
+        "id": "df16",
+        "side": "PLA",
+        "name": "东风-16（CSS-11）",
+        "cat": "弹道导弹",
+        "km": 800,
+        "kmHigh": 1000,
+        "basis": "公开资料 800–1000 km，来源不一",
+        "conf": "unverified",
+        "src": "英文维基 DF-16",
+        "url": "https://en.wikipedia.org/wiki/DF-16",
+        "match": [
+          "东风-16"
+        ]
+      },
+      {
+        "id": "df17",
+        "side": "PLA",
+        "name": "东风-17（高超声速滑翔弹头）",
+        "cat": "弹道导弹",
+        "km": 1600,
+        "kmHigh": 2500,
+        "basis": "公开估计 1,600–2,500 km",
+        "note": "外界认为是 2022 年起东部战区画面中的型号，未证实。",
+        "conf": "unverified",
+        "src": "英文维基 DF-17",
+        "url": "https://en.wikipedia.org/wiki/DF-17",
+        "match": [
+          "东风-17"
+        ]
+      },
+      {
+        "id": "df21",
+        "side": "PLA",
+        "name": "东风-21A/C（CSS-5）",
+        "cat": "弹道导弹",
+        "km": 1500,
+        "kmHigh": 1770,
+        "basis": "公开估计 1,500–1,770 km",
+        "conf": "unverified",
+        "src": "英文维基 DF-21",
+        "url": "https://en.wikipedia.org/wiki/DF-21",
+        "match": [
+          "东风-21"
+        ]
+      },
+      {
+        "id": "df26",
+        "side": "PLA",
+        "name": "东风-26（中远程）",
+        "cat": "弹道导弹",
+        "km": 3000,
+        "kmHigh": 4000,
+        "basis": "公开估计 3,000–4,000 km",
+        "note": "超出本站地图范围，仅在列表中对照。",
+        "conf": "unverified",
+        "src": "英文维基 DF-26",
+        "url": "https://en.wikipedia.org/wiki/DF-26",
+        "match": [
+          "东风-26",
+          "DF-26"
+        ]
+      },
+      {
+        "id": "cj10",
+        "side": "PLA",
+        "name": "长剑-10 / 东海-10 地射巡航导弹",
+        "cat": "巡航导弹",
+        "km": 1500,
+        "kmHigh": 2000,
+        "basis": "公开估计 1,500–2,000 km",
+        "conf": "unverified",
+        "src": "英文维基 CJ-10",
+        "url": "https://en.wikipedia.org/wiki/CJ-10",
+        "match": [
+          "长剑-10",
+          "东海-10",
+          "CJ-10"
+        ]
+      },
+      {
+        "id": "pcl191-370",
+        "side": "PLA",
+        "name": "PCL-191 370 mm 制导火箭弹（「远箱火」）",
+        "cat": "火箭炮",
+        "km": 290,
+        "kmHigh": 400,
+        "basis": "公开说法 290–400 km",
+        "note": "2022-08、2025-04、2025-12 演训实弹发射（见 #/pla）。",
+        "conf": "reported",
+        "src": "上報 / 央视 2025-12",
+        "url": "https://en.wikipedia.org/wiki/PCL-191",
+        "match": [
+          "PCL-191",
+          "PHL-16",
+          "远箱火"
+        ]
+      },
+      {
+        "id": "pcl191-750",
+        "side": "PLA",
+        "name": "PCL-191 750 mm 型火箭弹",
+        "cat": "火箭炮",
+        "km": 500,
+        "basis": "公开说法约 500 km",
+        "conf": "unverified",
+        "src": "英文维基 PCL-191",
+        "url": "https://en.wikipedia.org/wiki/PCL-191",
+        "match": [
+          "PCL-191",
+          "远箱火"
+        ]
+      },
+      {
+        "id": "phl03",
+        "side": "PLA",
+        "name": "PHL-03 300 mm 远程火箭炮",
+        "cat": "火箭炮",
+        "km": 150,
+        "kmHigh": 200,
+        "basis": "公开资料 70–150 km，增程弹至约 200 km",
+        "conf": "reported",
+        "src": "英文维基 PHL-03 / 上報",
+        "url": "https://en.wikipedia.org/wiki/PHL-03",
+        "match": [
+          "PHL-03"
+        ]
+      },
+      {
+        "id": "plz05",
+        "side": "PLA",
+        "name": "PLZ-05 / PCL-181 155 mm 榴弹炮",
+        "cat": "身管火炮",
+        "km": 50,
+        "kmHigh": 70,
+        "basis": "常规 39 km、底排 50 km 级，增程弹约 70 km（估计）",
+        "conf": "unverified",
+        "src": "英文维基 PLZ-05",
+        "url": "https://en.wikipedia.org/wiki/PLZ-05",
+        "match": [
+          "PLZ-05",
+          "PCL-181",
+          "05A 155",
+          "155mm 车载"
+        ]
+      },
+      {
+        "id": "hq9b",
+        "side": "PLA",
+        "name": "红旗-9B 远程防空导弹",
+        "cat": "防空导弹",
+        "km": 200,
+        "kmHigh": 260,
+        "basis": "公开最大拦截斜距 200–260 km",
+        "conf": "unverified",
+        "src": "英文维基 HQ-9",
+        "url": "https://en.wikipedia.org/wiki/HQ-9",
+        "match": [
+          "红旗-9",
+          "HQ-9"
+        ]
+      },
+      {
+        "id": "hq22",
+        "side": "PLA",
+        "name": "红旗-22 防空导弹",
+        "cat": "防空导弹",
+        "km": 170,
+        "basis": "公开估计约 170 km",
+        "conf": "unverified",
+        "src": "英文维基 HQ-22",
+        "url": "https://en.wikipedia.org/wiki/HQ-22",
+        "match": [
+          "红旗-22",
+          "HQ-22"
+        ]
+      },
+      {
+        "id": "s400",
+        "side": "PLA",
+        "name": "S-400（俄制，解放军 2018 年起接装）",
+        "cat": "防空导弹",
+        "km": 400,
+        "basis": "40N6 弹最大 400 km；48N6 约 250 km",
+        "conf": "reported",
+        "src": "英文维基 S-400",
+        "url": "https://en.wikipedia.org/wiki/S-400_missile_system",
+        "match": [
+          "S-400"
+        ]
+      },
+      {
+        "id": "hq16",
+        "side": "PLA",
+        "name": "红旗-16 中程防空导弹",
+        "cat": "防空导弹",
+        "km": 70,
+        "kmHigh": 100,
+        "basis": "公开估计 40–100 km（分型号）",
+        "conf": "unverified",
+        "src": "英文维基 HQ-16",
+        "url": "https://en.wikipedia.org/wiki/HQ-16",
+        "match": [
+          "红旗-16",
+          "HQ-16"
+        ]
+      },
+      {
+        "id": "hq17",
+        "side": "PLA",
+        "name": "红旗-17A 近程防空导弹",
+        "cat": "防空导弹",
+        "km": 15,
+        "basis": "公开估计约 15 km",
+        "conf": "unverified",
+        "src": "英文维基 HQ-17",
+        "url": "https://en.wikipedia.org/wiki/HQ-17",
+        "match": [
+          "红旗-17",
+          "HQ-17"
+        ]
+      },
+      {
+        "id": "yj12",
+        "side": "PLA",
+        "name": "鹰击-12 超音速反舰导弹",
+        "cat": "反舰导弹",
+        "km": 250,
+        "kmHigh": 400,
+        "basis": "公开估计 250–400 km",
+        "conf": "unverified",
+        "src": "英文维基 YJ-12",
+        "url": "https://en.wikipedia.org/wiki/YJ-12",
+        "match": [
+          "鹰击-12",
+          "YJ-12"
+        ]
+      },
+      {
+        "id": "yj18",
+        "side": "PLA",
+        "name": "鹰击-18 反舰/对陆导弹（垂发）",
+        "cat": "反舰导弹",
+        "km": 220,
+        "kmHigh": 540,
+        "basis": "公开估计亚音速段 220 km，改进型 540 km",
+        "conf": "unverified",
+        "src": "英文维基 YJ-18",
+        "url": "https://en.wikipedia.org/wiki/YJ-18",
+        "match": [
+          "鹰击-18",
+          "YJ-18"
+        ]
+      },
+      {
+        "id": "yj83",
+        "side": "PLA",
+        "name": "鹰击-83 反舰导弹",
+        "cat": "反舰导弹",
+        "km": 180,
+        "kmHigh": 250,
+        "basis": "公开估计 180–250 km",
+        "conf": "unverified",
+        "src": "英文维基 YJ-83",
+        "url": "https://en.wikipedia.org/wiki/YJ-83",
+        "match": [
+          "鹰击-83",
+          "YJ-83"
+        ]
+      },
+      {
+        "id": "yj62",
+        "side": "PLA",
+        "name": "鹰击-62 岸舰导弹",
+        "cat": "反舰导弹",
+        "km": 280,
+        "kmHigh": 400,
+        "basis": "公开估计 280–400 km",
+        "conf": "unverified",
+        "src": "英文维基 YJ-62",
+        "url": "https://en.wikipedia.org/wiki/YJ-62",
+        "match": [
+          "鹰击-62",
+          "YJ-62"
+        ]
+      },
+      {
+        "id": "yj21",
+        "side": "PLA",
+        "name": "鹰击-21 反舰弹道/高超声速",
+        "cat": "反舰导弹",
+        "km": 1500,
+        "basis": "公开估计约 1,500 km",
+        "conf": "unverified",
+        "src": "英文维基 YJ-21",
+        "url": "https://en.wikipedia.org/wiki/YJ-21",
+        "match": [
+          "鹰击-21",
+          "YJ-21"
+        ]
+      },
+      {
+        "id": "pl15",
+        "side": "PLA",
+        "name": "霹雳-15 远程空空导弹",
+        "cat": "空射武器与航空",
+        "km": 200,
+        "kmHigh": 300,
+        "basis": "公开估计 200–300 km",
+        "conf": "unverified",
+        "src": "英文维基 PL-15",
+        "url": "https://en.wikipedia.org/wiki/PL-15",
+        "match": [
+          "霹雳-15",
+          "PL-15",
+          "歼-20",
+          "歼-16"
+        ]
+      },
+      {
+        "id": "j20",
+        "side": "PLA",
+        "name": "歼-20 作战半径",
+        "cat": "空射武器与航空",
+        "km": 1000,
+        "kmHigh": 2000,
+        "basis": "公开估计 1,000–2,000 km",
+        "conf": "unverified",
+        "src": "英文维基 J-20",
+        "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+        "match": [
+          "歼-20"
+        ]
+      },
+      {
+        "id": "j16",
+        "side": "PLA",
+        "name": "歼-16 作战半径",
+        "cat": "空射武器与航空",
+        "km": 1500,
+        "basis": "公开估计约 1,500 km",
+        "conf": "unverified",
+        "src": "英文维基 J-16",
+        "url": "https://en.wikipedia.org/wiki/Shenyang_J-16",
+        "match": [
+          "歼-16"
+        ]
+      },
+      {
+        "id": "h6k",
+        "side": "PLA",
+        "name": "轰-6K 作战半径（不含所挂导弹射程）",
+        "cat": "空射武器与航空",
+        "km": 3500,
+        "basis": "公开估计约 3,500 km",
+        "note": "超出本站地图范围。",
+        "conf": "unverified",
+        "src": "英文维基 Xian H-6",
+        "url": "https://en.wikipedia.org/wiki/Xian_H-6",
+        "match": [
+          "轰-6"
+        ]
+      },
+      {
+        "id": "hf2",
+        "side": "TW",
+        "name": "雄风二型反舰导弹",
+        "cat": "反舰导弹",
+        "km": 150,
+        "basis": "公开资料约 150 km",
+        "conf": "reported",
+        "src": "英文维基 Hsiung Feng II",
+        "url": "https://en.wikipedia.org/wiki/Hsiung_Feng_II",
+        "match": [
+          "雄风二",
+          "雄二",
+          "雄风-2",
+          "沱江",
+          "成功级",
+          "光华六"
+        ]
+      },
+      {
+        "id": "hf3",
+        "side": "TW",
+        "name": "雄风三型超音速反舰导弹",
+        "cat": "反舰导弹",
+        "km": 150,
+        "kmHigh": 400,
+        "basis": "台方公开约 150 km；外界称最远可达 300–400 km",
+        "conf": "reported",
+        "src": "英文维基 Hsiung Feng III",
+        "url": "https://en.wikipedia.org/wiki/Hsiung_Feng_III",
+        "match": [
+          "雄风三",
+          "雄三",
+          "沱江",
+          "海锋"
+        ]
+      },
+      {
+        "id": "hf2e",
+        "side": "TW",
+        "name": "雄二E / 雄升 对地攻击巡航导弹",
+        "cat": "巡航导弹",
+        "km": 600,
+        "kmHigh": 1200,
+        "basis": "公开估计 600–1,200 km",
+        "conf": "unverified",
+        "src": "英文维基 Hsiung Feng IIE",
+        "url": "https://en.wikipedia.org/wiki/Hsiung_Feng_IIE",
+        "match": [
+          "雄二E",
+          "雄风二E",
+          "雄升"
+        ]
+      },
+      {
+        "id": "hcds",
+        "side": "TW",
+        "name": "鱼叉岸基反舰导弹（RGM-84L-4）",
+        "cat": "反舰导弹",
+        "km": 124,
+        "basis": "公开资料约 124 km",
+        "conf": "confirmed",
+        "src": "英文维基 Harpoon",
+        "url": "https://en.wikipedia.org/wiki/Harpoon_(missile)",
+        "match": [
+          "鱼叉",
+          "HCDS"
+        ]
+      },
+      {
+        "id": "wanchien",
+        "side": "TW",
+        "name": "万剑空射集束弹",
+        "cat": "空射武器与航空",
+        "km": 200,
+        "basis": "公开估计约 200 km",
+        "conf": "unverified",
+        "src": "英文维基 Wan Chien",
+        "url": "https://en.wikipedia.org/wiki/Wan_Chien",
+        "match": [
+          "万剑"
+        ]
+      },
+      {
+        "id": "slamer",
+        "side": "TW",
+        "name": "AGM-84H/K SLAM-ER 防区外对陆攻击导弹",
+        "cat": "空射武器与航空",
+        "km": 270,
+        "basis": "公开资料约 270 km",
+        "conf": "confirmed",
+        "src": "英文维基 AGM-84",
+        "url": "https://en.wikipedia.org/wiki/AGM-84_Harpoon",
+        "match": [
+          "SLAM"
+        ]
+      },
+      {
+        "id": "jsow",
+        "side": "TW",
+        "name": "AGM-154C JSOW 滑翔炸弹",
+        "cat": "空射武器与航空",
+        "km": 130,
+        "basis": "公开资料滑翔段约 130 km",
+        "note": "台方交付预计 2027–2028 年起（见 #/equipment）。",
+        "conf": "reported",
+        "src": "英文维基 AGM-154",
+        "url": "https://en.wikipedia.org/wiki/AGM-154_Joint_Standoff_Weapon",
+        "match": [
+          "JSOW",
+          "AGM-154"
+        ]
+      },
+      {
+        "id": "atacms",
+        "side": "TW",
+        "name": "MGM-140 ATACMS 战术区域飞弹",
+        "cat": "弹道导弹",
+        "km": 300,
+        "basis": "台方防务部门 2026 公开：约 300 km；规划 420 枚",
+        "conf": "confirmed",
+        "src": "联合新闻网 2026-04-21（引台方防务部门）",
+        "url": "https://udn.com/news/story/10930/9454715",
+        "match": [
+          "ATACMS",
+          "战术区域飞弹",
+          "HIMARS",
+          "海马"
+        ]
+      },
+      {
+        "id": "gmlrs",
+        "side": "TW",
+        "name": "GMLRS 制导火箭弹（HIMARS）",
+        "cat": "火箭炮",
+        "km": 80,
+        "kmHigh": 150,
+        "basis": "标准弹约 70–84 km；增程型约 150 km（美方公开）",
+        "note": "台方计划 29 套 + 82 套 HIMARS，精准火箭 1,203 箱。",
+        "conf": "reported",
+        "src": "英文维基 GMLRS",
+        "url": "https://en.wikipedia.org/wiki/Guided_Multiple_Launch_Rocket_System",
+        "match": [
+          "HIMARS",
+          "海马"
+        ]
+      },
+      {
+        "id": "thunder2000",
+        "side": "TW",
+        "name": "雷霆二〇〇〇多管火箭",
+        "cat": "火箭炮",
+        "km": 45,
+        "basis": "公开估计约 45 km",
+        "conf": "unverified",
+        "src": "英文维基 Thunderbolt-2000",
+        "url": "https://en.wikipedia.org/wiki/Thunderbolt-2000",
+        "match": [
+          "雷霆"
+        ]
+      },
+      {
+        "id": "m109",
+        "side": "TW",
+        "name": "M109A6 / A7 155 mm 自行榴弹炮",
+        "cat": "身管火炮",
+        "km": 30,
+        "kmHigh": 40,
+        "basis": "常规弹约 30 km，增程弹约 40 km",
+        "note": "台方计划采购 60 门 M109A7 与 4,080 发精准弹药。",
+        "conf": "reported",
+        "src": "英文维基 M109",
+        "url": "https://en.wikipedia.org/wiki/M109_howitzer",
+        "match": [
+          "M109"
+        ]
+      },
+      {
+        "id": "pac2",
+        "side": "TW",
+        "name": "爱国者 PAC-2 GEM-T",
+        "cat": "防空导弹",
+        "km": 160,
+        "basis": "公开最大拦截斜距约 160 km",
+        "conf": "reported",
+        "src": "英文维基 Patriot",
+        "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+        "match": [
+          "爱国者",
+          "Patriot"
+        ]
+      },
+      {
+        "id": "pac3",
+        "side": "TW",
+        "name": "爱国者 PAC-3 / PAC-3 MSE",
+        "cat": "防空导弹",
+        "km": 70,
+        "kmHigh": 120,
+        "basis": "公开资料约 70–120 km（对不同目标差异大）",
+        "conf": "reported",
+        "src": "英文维基 Patriot",
+        "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+        "match": [
+          "爱国者",
+          "Patriot",
+          "PAC-3"
+        ]
+      },
+      {
+        "id": "tk3",
+        "side": "TW",
+        "name": "天弓三型防空导弹",
+        "cat": "防空导弹",
+        "km": 150,
+        "kmHigh": 200,
+        "basis": "公开资料约 150 km",
+        "conf": "reported",
+        "src": "英文维基 Tien Kung III",
+        "url": "https://en.wikipedia.org/wiki/Tien_Kung_III",
+        "match": [
+          "天弓"
+        ]
+      },
+      {
+        "id": "nasams",
+        "side": "TW",
+        "name": "NASAMS（AMRAAM / AMRAAM-ER）",
+        "cat": "防空导弹",
+        "km": 40,
+        "kmHigh": 50,
+        "basis": "公开资料 25–50 km",
+        "note": "台方 2024 年采购 3 套，另有规划随美方 140 亿美元军售案审批。",
+        "conf": "reported",
+        "src": "英文维基 NASAMS",
+        "url": "https://en.wikipedia.org/wiki/NASAMS",
+        "match": [
+          "NASAMS"
+        ]
+      },
+      {
+        "id": "stinger",
+        "side": "TW",
+        "name": "刺针（FIM-92 Stinger）便携防空",
+        "cat": "单兵与班组",
+        "km": 4.8,
+        "basis": "最大射程约 4.8 km，射高约 3.5 km",
+        "note": "2026 年台方编列 NT$110.3 亿购刺针，2026–2030 年分期。",
+        "conf": "confirmed",
+        "src": "英文维基 FIM-92",
+        "url": "https://en.wikipedia.org/wiki/FIM-92_Stinger",
+        "match": [
+          "刺针",
+          "Stinger"
+        ]
+      },
+      {
+        "id": "javelin",
+        "side": "TW",
+        "name": "标枪（FGM-148 Javelin）",
+        "cat": "单兵与班组",
+        "km": 2.5,
+        "kmHigh": 4.75,
+        "basis": "早期型约 2.5 km，新型约 4.75 km",
+        "note": "新特别条例规划 70 套 / 1,050 枚。",
+        "conf": "confirmed",
+        "src": "英文维基 Javelin",
+        "url": "https://en.wikipedia.org/wiki/FGM-148_Javelin",
+        "match": [
+          "标枪",
+          "Javelin"
+        ]
+      },
+      {
+        "id": "tow2b",
+        "side": "TW",
+        "name": "拖式 2B（BGM-71 TOW-2B）",
+        "cat": "单兵与班组",
+        "km": 3.75,
+        "basis": "最大射程约 3.75 km（顶攻）",
+        "note": "规划 24 套 / 1,545 枚。",
+        "conf": "confirmed",
+        "src": "英文维基 TOW",
+        "url": "https://en.wikipedia.org/wiki/BGM-71_TOW",
+        "match": [
+          "拖式",
+          "TOW"
+        ]
+      },
+      {
+        "id": "switchblade300",
+        "side": "TW",
+        "name": "神风-300（Switchblade 300）人员杀伤型巡飞弹",
+        "cat": "无人机与巡飞弹",
+        "km": 10,
+        "kmHigh": 20,
+        "basis": "美军公开约 10 km；Block 20 约 15–20 km",
+        "note": "台方 2024 年决标 685 架。",
+        "conf": "reported",
+        "src": "英文维基 Switchblade / 壹蘋 2026-10-13",
+        "url": "https://en.wikipedia.org/wiki/AeroVironment_Switchblade",
+        "match": [
+          "Switchblade",
+          "神风"
+        ]
+      },
+      {
+        "id": "altius600m",
+        "side": "TW",
+        "name": "ALTIUS-600M 巡飞弹",
+        "cat": "无人机与巡飞弹",
+        "km": 440,
+        "basis": "厂商公开约 440 km、滞空约 4 小时（量级参考，待核实）",
+        "note": "ALTIUS-700M / 600ISR 同属 ALTIUS 平台系列，规划 1,554 / 478 架，2026 年第四季起交货至 2033 年 6 月。",
+        "conf": "unverified",
+        "src": "Anduril 公开资料 / 联合早报 2026-08-27",
+        "url": "https://www.zaobao.com.sg/news/china/story20260827-9582589",
+        "match": [
+          "ALTIUS",
+          "Altius"
+        ]
+      },
+      {
+        "id": "chien-hsiang",
+        "side": "TW",
+        "name": "剑翔反辐射巡飞弹（Chien Hsiang）",
+        "cat": "无人机与巡飞弹",
+        "km": 500,
+        "kmHigh": 1000,
+        "basis": "公开估计 500–1,000 km",
+        "conf": "unverified",
+        "src": "ZAKER 2026-07-02 综述 / Diplomat 2026-05",
+        "url": "https://thediplomat.com/2026/05/taiwans-special-defense-budget-cut-will-cost-its-drone-capabilities/",
+        "match": [
+          "剑翔"
+        ]
+      },
+      {
+        "id": "albatross2",
+        "side": "TW",
+        "name": "锐鸢二型海搜战术型无人机",
+        "cat": "无人机与巡飞弹",
+        "km": 300,
+        "kmHigh": 2000,
+        "basis": "作战半径约 300 km（ZAKER）；GTI 称续航航程逾 2,000 km",
+        "note": "台湾地区立法机构 2026-05 删除国产采购，2026-08-31 海军签约 32 架（NT$167.8 亿）。",
+        "conf": "unverified",
+        "src": "GTI 2026-09 / Taiwan News 2026-09-23",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/",
+        "match": [
+          "锐鸢",
+          "銳鳶",
+          "Albatross"
+        ]
+      },
+      {
+        "id": "vbat",
+        "side": "TW",
+        "name": "V-BAT 垂直起降无人机",
+        "cat": "无人机与巡飞弹",
+        "km": 100,
+        "basis": "量级参考（厂商公开，待核实）",
+        "note": "海军 2026-08-31 签约 280 架（NT$360 亿），用于滨海作战指挥部。",
+        "conf": "unverified",
+        "src": "Taiwan News 2026-09-23",
+        "url": "https://www.taiwannews.com.tw/news/6445235",
+        "match": [
+          "V-BAT"
+        ]
+      },
+      {
+        "id": "coastal-fpv",
+        "side": "TW",
+        "name": "国产「滨海攻击型无人机」（Group 1 级）",
+        "cat": "无人机与巡飞弹",
+        "km": 50,
+        "basis": "GTI / Diplomat：台方国产机型作战距离「远低于 50 km」",
+        "note": "原规划 208,200 架；台湾海峡最窄约 130 km、平均约 180 km。",
+        "conf": "reported",
+        "src": "GTI 2026-09 / Diplomat 2026-05",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/",
+        "match": [
+          "滨海攻击",
+          "FPV",
+          "无人机国家队",
+          "tw-drones"
+        ]
+      },
+      {
+        "id": "fpv-front",
+        "side": "TW",
+        "name": "FPV 末端攻击（滩头 0–5 km 带）",
+        "cat": "单兵与班组",
+        "km": 5,
+        "basis": "CNAS「无人地狱」设想中的最内层 0–5 km",
+        "conf": "reported",
+        "src": "GTI 2026-09 引 CNAS",
+        "url": "https://globaltaiwan.org/2026/09/taiwan-shift-course-drone-production/",
+        "match": [
+          "FPV"
+        ]
+      },
+      {
+        "id": "jp-type12",
+        "side": "JP",
+        "name": "日本 12 式地对舰导弹改（25 式，计划部署）",
+        "cat": "反舰导弹",
+        "km": 1000,
+        "basis": "日方公开计划：增程至约 1,000 km",
+        "conf": "reported",
+        "src": "英文维基 Type 12",
+        "url": "https://en.wikipedia.org/wiki/Type_12_surface-to-ship_missile",
+        "match": [
+          "12 式",
+          "25 式地对舰",
+          "Type 12"
+        ]
+      },
+      {
+        "id": "tomahawk",
+        "side": "JP",
+        "name": "战斧巡航导弹（日本采购，Block IV/V）",
+        "cat": "巡航导弹",
+        "km": 1600,
+        "basis": "公开资料约 1,600 km",
+        "conf": "reported",
+        "src": "英文维基 Tomahawk",
+        "url": "https://en.wikipedia.org/wiki/Tomahawk_(missile_family)",
+        "match": [
+          "战斧",
+          "Tomahawk"
+        ]
+      },
+      {
+        "id": "typhon-sm6",
+        "side": "US",
+        "name": "「堤丰」系统 · SM-6",
+        "cat": "防空导弹",
+        "km": 460,
+        "basis": "SM-6 公开射程约 240 海里（≈ 460 km）",
+        "conf": "reported",
+        "src": "英文维基 Typhon",
+        "url": "https://en.wikipedia.org/wiki/Typhon_Weapon_System",
+        "match": [
+          "堤丰",
+          "Typhon"
+        ]
+      },
+      {
+        "id": "nmesis-nsm",
+        "side": "US",
+        "name": "NMESIS · 海军打击导弹（NSM）",
+        "cat": "反舰导弹",
+        "km": 185,
+        "kmHigh": 250,
+        "basis": "NSM 公开约 185 km 以上",
+        "conf": "reported",
+        "src": "英文维基 NMESIS",
+        "url": "https://en.wikipedia.org/wiki/Navy_Marine_Expeditionary_Ship_Interdiction_System",
+        "match": [
+          "NMESIS"
+        ]
+      }
+    ],
+    "origins": [
+      {
+        "id": "pingtan",
+        "side": "PLA",
+        "label": "福建·平潭一带",
+        "lat": 25.5,
+        "lng": 119.79,
+        "note": "福建沿海最靠近台岛的区域之一（公开地理常识）"
+      },
+      {
+        "id": "xiamen",
+        "side": "PLA",
+        "label": "福建·厦门一带",
+        "lat": 24.48,
+        "lng": 118.09,
+        "note": "金门对岸"
+      },
+      {
+        "id": "shantou",
+        "side": "PLA",
+        "label": "广东·汕头一带",
+        "lat": 23.35,
+        "lng": 116.68,
+        "note": "东部战区空军场站名录所列区域"
+      },
+      {
+        "id": "yongan",
+        "side": "PLA",
+        "label": "福建·永安一带（内陆）",
+        "lat": 25.94,
+        "lng": 117.36,
+        "note": "外界分析的火箭军旅驻地区域（县市级，待核实）"
+      },
+      {
+        "id": "shangrao",
+        "side": "PLA",
+        "label": "江西·上饶一带（内陆）",
+        "lat": 28.45,
+        "lng": 117.97,
+        "note": "外界分析的火箭军旅驻地区域（县市级，待核实）"
+      },
+      {
+        "id": "wenzhou",
+        "side": "PLA",
+        "label": "浙江·温州一带",
+        "lat": 28,
+        "lng": 120.65,
+        "note": "浙南沿海"
+      },
+      {
+        "id": "zhoushan",
+        "side": "PLA",
+        "label": "浙江·舟山一带",
+        "lat": 30,
+        "lng": 122.2,
+        "note": "东海舰队舟山基地所在区域"
+      },
+      {
+        "id": "taipei",
+        "side": "TW",
+        "label": "台北一带",
+        "lat": 25.03,
+        "lng": 121.56,
+        "note": "台岛北部"
+      },
+      {
+        "id": "taichung",
+        "side": "TW",
+        "label": "台中一带",
+        "lat": 24.15,
+        "lng": 120.67,
+        "note": "台岛中部"
+      },
+      {
+        "id": "kaohsiung",
+        "side": "TW",
+        "label": "高雄一带",
+        "lat": 22.63,
+        "lng": 120.3,
+        "note": "台岛南部"
+      },
+      {
+        "id": "hualien",
+        "side": "TW",
+        "label": "花莲一带",
+        "lat": 23.99,
+        "lng": 121.6,
+        "note": "台岛东部"
+      },
+      {
+        "id": "penghu",
+        "side": "TW",
+        "label": "澎湖·马公一带",
+        "lat": 23.57,
+        "lng": 119.57,
+        "note": "海峡中的台方控制岛屿"
+      },
+      {
+        "id": "kinmen",
+        "side": "TW",
+        "label": "金门一带",
+        "lat": 24.45,
+        "lng": 118.38,
+        "note": "厦门对面，距大陆最近约 2 km 级"
+      },
+      {
+        "id": "matsu",
+        "side": "TW",
+        "label": "马祖·南竿一带",
+        "lat": 26.15,
+        "lng": 119.95,
+        "note": "福州对面"
+      },
+      {
+        "id": "yonaguni",
+        "side": "JP",
+        "label": "日本·与那国岛",
+        "lat": 24.45,
+        "lng": 123,
+        "note": "日本最西端，距台岛花莲约 110 km"
+      },
+      {
+        "id": "ishigaki",
+        "side": "JP",
+        "label": "日本·石垣岛",
+        "lat": 24.34,
+        "lng": 124.16,
+        "note": "八重山诸岛"
+      },
+      {
+        "id": "miyako",
+        "side": "JP",
+        "label": "日本·宫古岛",
+        "lat": 24.8,
+        "lng": 125.28,
+        "note": "宫古诸岛"
+      },
+      {
+        "id": "naha",
+        "side": "JP",
+        "label": "日本·冲绳本岛",
+        "lat": 26.2,
+        "lng": 127.68,
+        "note": "那霸一带"
+      }
+    ],
+    "refCities": [
+      {
+        "id": "taipei",
+        "label": "台北",
+        "lat": 25.03,
+        "lng": 121.56
+      },
+      {
+        "id": "taichung",
+        "label": "台中",
+        "lat": 24.15,
+        "lng": 120.67
+      },
+      {
+        "id": "kaohsiung",
+        "label": "高雄",
+        "lat": 22.63,
+        "lng": 120.3
+      },
+      {
+        "id": "hualien",
+        "label": "花莲",
+        "lat": 23.99,
+        "lng": 121.6
+      },
+      {
+        "id": "fuzhou",
+        "label": "福州",
+        "lat": 26.07,
+        "lng": 119.3
+      },
+      {
+        "id": "xiamen",
+        "label": "厦门",
+        "lat": 24.48,
+        "lng": 118.09
+      },
+      {
+        "id": "wenzhou",
+        "label": "温州",
+        "lat": 28,
+        "lng": 120.65
+      },
+      {
+        "id": "shanghai",
+        "label": "上海",
+        "lat": 31.23,
+        "lng": 121.47
+      },
+      {
+        "id": "guangzhou",
+        "label": "广州",
+        "lat": 23.13,
+        "lng": 113.27
+      },
+      {
+        "id": "naha",
+        "label": "那霸",
+        "lat": 26.21,
+        "lng": 127.68
+      },
+      {
+        "id": "manila",
+        "label": "马尼拉",
+        "lat": 14.6,
+        "lng": 120.98
+      }
+    ],
+    "presets": [
+      {
+        "id": "pla-fires",
+        "label": "解放军 · 陆军远程火力",
+        "desc": "PHL-03、PCL-191（370/750 mm）、PLZ-05 从福建沿海参考区域的公开射程圈对照。",
+        "origin": "pingtan",
+        "weapons": [
+          "plz05",
+          "phl03",
+          "pcl191-370",
+          "pcl191-750"
+        ],
+        "view": "wide"
+      },
+      {
+        "id": "pla-ballistic",
+        "label": "解放军 · 火箭军常规导弹族",
+        "desc": "东风-11/15/16/17/21 自内陆参考区域的量级对照；东风-26 超出地图范围。",
+        "origin": "yongan",
+        "weapons": [
+          "df11a",
+          "df15b",
+          "df16",
+          "df17",
+          "df21"
+        ],
+        "view": "wide"
+      },
+      {
+        "id": "pla-ads",
+        "label": "解放军 · 防空导弹圈",
+        "desc": "红旗-17/16/22/9B 与 S-400 的公开最大拦截斜距，来自厦门一带参考区域。",
+        "origin": "xiamen",
+        "weapons": [
+          "hq17",
+          "hq16",
+          "hq22",
+          "hq9b",
+          "s400"
+        ],
+        "view": "wide"
+      },
+      {
+        "id": "pla-asm",
+        "label": "解放军 · 反舰导弹",
+        "desc": "鹰击-83/62/18/12/21 的公开射程对照。",
+        "origin": "wenzhou",
+        "weapons": [
+          "yj83",
+          "yj62",
+          "yj18",
+          "yj12",
+          "yj21"
+        ],
+        "view": "wide"
+      },
+      {
+        "id": "tw-strike",
+        "label": "台方 · 远程打击与反舰",
+        "desc": "雄风二/三、鱼叉岸舰、HIMARS 的 GMLRS 与 ATACMS、雄二E，从台岛西部与外岛参考区域看量级。",
+        "origin": "taichung",
+        "weapons": [
+          "hcds",
+          "hf2",
+          "hf3",
+          "gmlrs",
+          "atacms",
+          "hf2e"
+        ],
+        "view": "wide"
+      },
+      {
+        "id": "tw-ads",
+        "label": "台方 · 防空反导圈",
+        "desc": "NASAMS、爱国者 PAC-3 / PAC-2、天弓三型的公开最大拦截斜距。",
+        "origin": "taipei",
+        "weapons": [
+          "nasams",
+          "pac3",
+          "pac2",
+          "tk3"
+        ],
+        "view": "wide"
+      },
+      {
+        "id": "tw-drones",
+        "label": "台方 · 无人机与巡飞弹",
+        "desc": "「滨海攻击型」国产机（50 km 级）、V-BAT、锐鸢二型、剑翔、ALTIUS-600M 的量级对照，凸显 130 km 海峡宽度的差距。",
+        "origin": "kinmen",
+        "weapons": [
+          "coastal-fpv",
+          "vbat",
+          "albatross2",
+          "chien-hsiang",
+          "altius600m"
+        ],
+        "view": "wide"
+      },
+      {
+        "id": "tw-arty",
+        "label": "台方 · 炮兵与火箭炮（近岸）",
+        "desc": "M109、雷霆 2000、GMLRS 从台岛与外岛参考区域的覆盖量级。",
+        "origin": "kinmen",
+        "weapons": [
+          "m109",
+          "thunder2000",
+          "gmlrs"
+        ],
+        "view": "taiwan"
+      },
+      {
+        "id": "squad",
+        "label": "单兵与班组 · 米到公里级",
+        "desc": "刺针、标枪、拖式 2B、Switchblade 300、FPV 末端带的射程尺度（切换为近距离示意图）。",
+        "origin": "kinmen",
+        "weapons": [
+          "fpv-front",
+          "stinger",
+          "javelin",
+          "tow2b",
+          "switchblade300"
+        ],
+        "view": "taiwan"
+      },
+      {
+        "id": "jp-us",
+        "label": "日美 · 西南诸岛部署",
+        "desc": "12 式改、战斧、SM-6、NSM 自与那国岛、冲绳参考区域的量级。",
+        "origin": "yonaguni",
+        "weapons": [
+          "nmesis-nsm",
+          "typhon-sm6",
+          "jp-type12",
+          "tomahawk"
+        ],
+        "view": "ryukyu"
+      }
+    ]
+  }
+}

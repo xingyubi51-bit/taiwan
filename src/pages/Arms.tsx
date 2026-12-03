@@ -4,6 +4,9 @@ import { PLA_ARMS } from "../data/armsPla";
 import { ARMS_AS_OF, ARMS_SOURCES, ARMS_VIEW, ARMS_VOICES, COMPARE, PLA_GOALS, TARGET_MATRIX, TOE, TW_GOALS } from "../data/armsMisc";
 import { Card, Chip, ConfBadge, FilterPill, PageHeader, Photo, SectionTitle, Source } from "../components/ui";
 import { getImg } from "../lib/images";
+import Squad from "./Squad";
+import { RangeMini } from "../components/RangeViz";
+import { rangesFor } from "../data/ranges";
 import { Link, replaceQuery, useRoute } from "../lib/router";
 import { cn } from "../utils/cn";
 
@@ -14,6 +17,7 @@ const TABS = [
   { k: "compare", label: "单兵装具对照" },
   { k: "targets", label: "目标类型对照" },
   { k: "goals", label: "采购与列装目标" },
+  { k: "squad", label: "新时代小班组" },
   { k: "voice", label: "中国政府表态" },
   { k: "sources", label: "来源与边界" },
 ] as const;
@@ -88,6 +92,7 @@ function ArmCard({ a, open, onToggle }: { a: Arm; open: boolean; onToggle: () =>
               </div>
             </div>
             {a.note && <p className="rounded-lg bg-amber-500/10 px-3 py-2 text-[12.5px] leading-relaxed text-amber-200">说明：{a.note}</p>}
+            <RangeMini items={rangesFor(a.name)} />
             <div className="flex flex-wrap items-center gap-3 text-xs text-slate-400">
               <span>原产/研制：{a.origin}</span>
               <span>来源：{a.src}</span>
@@ -151,7 +156,7 @@ function Overview({ go }: { go: (t: string) => void }) {
       </div>
 
       <div className="flex flex-wrap gap-2 pt-2">
-        {TABS.slice(1, 7).map((t) => (
+        {TABS.slice(1, -1).map((t) => (
           <button key={t.k} onClick={() => go(t.k)} className="rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-sm text-slate-200 hover:border-sky-500">
             {t.label} →
           </button>
@@ -409,6 +414,7 @@ export default function Arms() {
         </div>
       )}
       {tab === "goals" && <Goals />}
+      {tab === "squad" && <Squad />}
       {tab === "voice" && <Voice />}
       {tab === "sources" && <Sources />}
     </div>

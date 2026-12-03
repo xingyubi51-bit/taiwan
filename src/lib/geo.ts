@@ -26,3 +26,20 @@ export const VIEWS: Record<string, ViewBox> = {
   ryukyu: box(29.2, 119.8, 22.6, 130.4),
   taiwanTight: box(25.6, 119.4, 21.7, 122.9),
 };
+
+const Kc = Math.cos((GEO.LAT0 * Math.PI) / 180);
+
+/** SVG 用户坐标 → [纬度, 经度]（proj 的逆运算） */
+export function unproj(x: number, y: number): [number, number] {
+  return [GEO.N - y / GEO.SC, x / (Kc * GEO.SC) + GEO.W];
+}
+
+/** 大圆距离（km） */
+export function distKm(a: [number, number], b: [number, number]): number {
+  const R = 6371;
+  const t = (d: number) => (d * Math.PI) / 180;
+  const dLat = t(b[0] - a[0]);
+  const dLng = t(b[1] - a[1]);
+  const s = Math.sin(dLat / 2) ** 2 + Math.cos(t(a[0])) * Math.cos(t(b[0])) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(s));
+}

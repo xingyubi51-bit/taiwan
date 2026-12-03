@@ -19,6 +19,9 @@ import Mobilize from "./pages/Mobilize";
 import Industry from "./pages/Industry";
 import PLA from "./pages/PLA";
 import Arms from "./pages/Arms";
+import Reform from "./pages/Reform";
+import Drone from "./pages/Drone";
+import Range from "./pages/Range";
 import { Link } from "./lib/router";
 
 export default function App() {
@@ -59,6 +62,15 @@ export default function App() {
       break;
     case "arms":
       page = <Arms key={query.get("tab") ?? ""} />;
+      break;
+    case "reform":
+      page = <Reform key={query.get("tab") ?? ""} />;
+      break;
+    case "drone":
+      page = <Drone key={query.get("tab") ?? ""} />;
+      break;
+    case "range":
+      page = <Range key={query.get("w") ?? ""} />;
       break;
     case "media":
       page = <Media />;

@@ -1,4 +1,6 @@
 import { Fragment, useMemo, useState } from "react";
+import { RangeMini } from "../components/RangeViz";
+import { rangesFor } from "../data/ranges";
 import { PLA_AS_OF, PLA_CHANGES, PLA_OPS, PLA_STATEMENTS, PLA_TRENDS, PLA_VIDEOS } from "../data/pla";
 import { PLA_AMPH_NOTE, PLA_UNIT_BRANCHES, PLA_UNITS, type PlaBranch } from "../data/plaUnits";
 import { PLA_WEAPONS, PLA_WEAPON_CATS } from "../data/plaWeapons";
@@ -339,6 +341,7 @@ export default function PLA() {
                     <div><dt className="inline text-slate-500">任务：</dt><dd className="inline text-slate-300">{w.mission}</dd></div>
                     <div><dt className="inline text-slate-500">射程 / 数量（公开说法）：</dt><dd className="inline text-slate-300">{w.figures}</dd></div>
                     {w.note && <div className="text-amber-200/90">注：{w.note}</div>}
+                    <RangeMini items={rangesFor(w.name)} />
                     {w.units.length > 0 && (
                       <div className="flex flex-wrap gap-1 pt-1">
                         {w.units.map((id) => (
