@@ -76,3 +76,31 @@ fs.writeFileSync(
   JSON.stringify({ exportedAt: new Date().toISOString(), note: "解放军东部战区专题数据集（公开来源整理；驻地到县市级；可信度见各条）。", units: PLA_UNITS, weapons: PLA_WEAPONS, statements: PLA_STATEMENTS, ops: PLA_OPS, changes: PLA_CHANGES, trends: PLA_TRENDS, videos: PLA_VIDEOS }, null, 2),
 );
 console.log("PLA export:", Object.entries(plaTables).map(([k, v]) => `${k}=${v.length}`).join(" "));
+
+// ---------- 第七批：基地与武器部署 / 十年演变 / 视频与分析 ----------
+import { PLA_BASES, weaponIndex } from "../src/data/plaBases";
+import { EVO_ROWS, EVO_COMPARE, EVO_ADIZ, EVO_ADIZ_NOTE, EVO_OPS, EVO_ERAS } from "../src/data/plaEvolution";
+import { PLA_MEDIA, MEDIA_REJECTED, MEDIA_METHOD, MEDIA_POSTERS } from "../src/data/plaMedia";
+const p7Tables: Record<string, Record<string, unknown>[]> = {
+  "pla-bases": PLA_BASES.map((b) => ({ ...b, units: b.units.join("；"), unitIds: (b.unitIds ?? []).join("|"), weapons: b.weapons.join("|") })) as never,
+  "pla-evolution-matrix": EVO_ROWS.flatMap((r) => EVO_ERAS.map((e) => ({ branch: r.branch, era: e.label, eraNote: e.sub, text: r.cells[e.k], takeaway: r.takeaway }))) as never,
+  "pla-evolution-compare": EVO_COMPARE as never,
+  "pla-adiz-by-year": EVO_ADIZ.map((d) => ({ ...d })) as never,
+  "pla-ops-focus": EVO_OPS as never,
+  "pla-media": PLA_MEDIA.map((m) => ({ ...m, tags: m.tags.join("|") })) as never,
+};
+for (const [name, rows] of Object.entries(p7Tables)) fs.writeFileSync(`${out}/${name}.csv`, toCSV(rows));
+fs.writeFileSync(
+  `${out}/pla-batch7.json`,
+  JSON.stringify(
+    {
+      exportedAt: new Date().toISOString(),
+      note: "第七批：东部战区基地与武器部署、十年演变、视频与分析资料（公开来源整理；县市级；不含坐标与部队代号；可信度见各条）。",
+      bases: PLA_BASES, weaponIndex: weaponIndex(), evolutionMatrix: EVO_ROWS, evolutionCompare: EVO_COMPARE,
+      adizByYear: EVO_ADIZ, adizNote: EVO_ADIZ_NOTE, opsFocus: EVO_OPS, media: PLA_MEDIA, mediaMethod: MEDIA_METHOD, posters: MEDIA_POSTERS, rejectedSources: MEDIA_REJECTED,
+    },
+    null,
+    2,
+  ),
+);
+console.log("PLA batch7 export:", Object.entries(p7Tables).map(([k, v]) => `${k}=${v.length}`).join(" "));

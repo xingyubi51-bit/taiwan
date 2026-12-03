@@ -4,6 +4,11 @@ import { PLA_AMPH_NOTE, PLA_UNIT_BRANCHES, PLA_UNITS, type PlaBranch } from "../
 import { PLA_WEAPONS, PLA_WEAPON_CATS } from "../data/plaWeapons";
 import { Card, Chip, ConfBadge, FilterPill, PageHeader, Photo, SectionTitle, Source } from "../components/ui";
 import { Link, replaceQuery, useRoute } from "../lib/router";
+import PlaBases from "./PlaBases";
+import PlaEvolution from "./PlaEvolution";
+import PlaMedia from "./PlaMedia";
+import { PLA_BASES } from "../data/plaBases";
+import { PLA_MEDIA } from "../data/plaMedia";
 import { cn } from "../utils/cn";
 
 const TABS = [
@@ -11,9 +16,12 @@ const TABS = [
   { k: "voice", label: "中国政府表态" },
   { k: "units", label: "部队编成" },
   { k: "map", label: "分布" },
+  { k: "bases", label: "基地与武器 ★新" },
   { k: "weapons", label: "武器与部署" },
   { k: "change", label: "十年变化" },
+  { k: "evo", label: "十年演变矩阵 ★新" },
   { k: "ops", label: "演训与视频" },
+  { k: "media", label: "视频与分析 ★新" },
 ] as const;
 
 const BR_COLOR: Record<PlaBranch, string> = {
@@ -107,6 +115,10 @@ export default function PLA() {
         ))}
       </div>
 
+      {tab === "bases" && <PlaBases initialQ={q} />}
+      {tab === "evo" && <PlaEvolution />}
+      {tab === "media" && <PlaMedia />}
+
       {/* ============ 概览 ============ */}
       {tab === "overview" && (
         <div>
@@ -122,6 +134,24 @@ export default function PLA() {
               <button className="text-sky-400 underline" onClick={() => sync("voice", "", "")}>查看原文摘录与来源 →</button>
             </div>
           </Card>
+
+          <div className="mb-5 grid gap-3 md:grid-cols-3">
+            <Card className="p-3">
+              <div className="text-sm font-semibold text-sky-300">基地与武器部署 · {PLA_BASES.length} 处</div>
+              <p className="mt-1 text-[12px] leading-relaxed text-slate-400">空军机场（歼-20/歼-16/轰-6K/歼-6W 无人机）、火箭军第 61 基地 611–618 旅（东风-11/15/16/17/21/26）、海军舟山/宁波/上海/福建基地、陆军两栖旅与海防旅驻地。</p>
+              <button className="mt-2 text-xs text-sky-400 underline" onClick={() => sync("bases", "", "")}>按武器查基地 →</button>
+            </Card>
+            <Card className="p-3">
+              <div className="text-sm font-semibold text-emerald-300">十年演变矩阵</div>
+              <p className="mt-1 text-[12px] leading-relaxed text-slate-400">5 个时期 × 8 个军种与领域；2015→2026 量化对照、逐年军机架次、从联合利剑到正义使命的官方科目变化。</p>
+              <button className="mt-2 text-xs text-sky-400 underline" onClick={() => sync("evo", "", "")}>查看演变 →</button>
+            </Card>
+            <Card className="p-3">
+              <div className="text-sm font-semibold text-amber-300">视频与分析 · {PLA_MEDIA.length} 条</div>
+              <p className="mt-1 text-[12px] leading-relaxed text-slate-400">央视军事 / 新华社 / B 站官方视频，日本防卫研究所、Heritage、FAS、TRADOC 等分析，及「官方画面 → 开源比对」的方法链。</p>
+              <button className="mt-2 text-xs text-sky-400 underline" onClick={() => sync("media", "", "")}>查看资料 →</button>
+            </Card>
+          </div>
 
           <SectionTitle>关键数字（公开口径）</SectionTitle>
           <div className="mb-6 grid grid-cols-2 gap-3 md:grid-cols-4">

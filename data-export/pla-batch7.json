@@ -1,0 +1,2512 @@
+{
+  "exportedAt": "2026-12-03T10:48:17.312Z",
+  "note": "第七批：东部战区基地与武器部署、十年演变、视频与分析资料（公开来源整理；县市级；不含坐标与部队代号；可信度见各条）。",
+  "bases": [
+    {
+      "id": "af-wuhu",
+      "kind": "空军机场",
+      "name": "芜湖（湾里）机场",
+      "prov": "安徽",
+      "city": "芜湖",
+      "parent": "空军上海基地",
+      "units": [
+        "空军第 9 旅（「王海大队」所在旅）"
+      ],
+      "unitIds": [
+        "eta-b9"
+      ],
+      "weapons": [
+        "歼-20"
+      ],
+      "weaponNote": "歼-20A；Janes 曾确认编号 62001 的歼-20 归属该旅。旅内机数无官方数字，社区估计为数十架。",
+      "role": "战备值班、夺取制空权；2019 年起承担歼-20 改装训练与人才培养，成为空军「新机人才储备基地」（央视 2024-02）。",
+      "deploy": "皖南腹地的纵深基地，不在海岸线上；Heritage 称其为「歼-20/歼-16 纵深枢纽」之一。",
+      "change": "2019 年成为全军首个整建制列装歼-20 的作战旅；2016 年前为原南京军区空军的歼击机部队。",
+      "conf": "confirmed",
+      "src": "央视 / 中文维基 / Heritage 2026-01",
+      "url": "https://www.heritage.org/tidalwave/appendices/appendix-e-plaaf-top-tier-bases-taiwan-contingency",
+      "img": "pla-j20"
+    },
+    {
+      "id": "af-changxing",
+      "kind": "空军机场",
+      "name": "长兴机场",
+      "prov": "浙江",
+      "city": "湖州（长兴）",
+      "parent": "空军上海基地",
+      "units": [
+        "空军第 8 旅（「神勇大队」所在旅）"
+      ],
+      "unitIds": [
+        "eta-b8"
+      ],
+      "weapons": [
+        "歼-20"
+      ],
+      "weaponNote": "歼-20A（中文维基）；早期版本曾记为歼-10A 混编，已过时。",
+      "role": "夺取制空权；央视以「踹门」形容歼-20 的任务。",
+      "deploy": "太湖南岸；Heritage 判断 2023 年起有歼-20 活动。",
+      "change": "2016 年后换装歼-20；与第 9 旅一起构成东部战区歼-20 的核心。",
+      "conf": "reported",
+      "src": "中文维基东部战区空军 / Heritage",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E7%A9%BA%E5%86%9B",
+      "img": "pla-j20"
+    },
+    {
+      "id": "af-jiaxing",
+      "kind": "空军机场",
+      "name": "嘉兴机场 / 如皋机场（来源不一）",
+      "prov": "浙江 / 江苏",
+      "city": "嘉兴 / 南通（如皋）",
+      "parent": "空军上海基地",
+      "units": [
+        "空军第 7 旅"
+      ],
+      "unitIds": [
+        "eta-b7"
+      ],
+      "weapons": [
+        "歼-16"
+      ],
+      "weaponNote": "歼-16 多用途战斗机。",
+      "role": "多用途对海对空突击；央视以「重拳效应」形容歼-16。",
+      "deploy": "来源不一：Heritage 与 2019 年前版本写嘉兴，近期中文维基写江苏如皋。嘉兴机场为军民合用，Heritage 称跑道约 3,400 米。",
+      "change": "2017 年起歼-16 陆续列装东部战区。",
+      "conf": "unverified",
+      "src": "中文维基 / Heritage",
+      "url": "https://www.heritage.org/tidalwave/appendices/appendix-e-plaaf-top-tier-bases-taiwan-contingency",
+      "img": "pla-j16"
+    },
+    {
+      "id": "af-chongming",
+      "kind": "空军机场",
+      "name": "崇明（长江）机场",
+      "prov": "上海",
+      "city": "上海（崇明）",
+      "parent": "空军上海基地",
+      "units": [
+        "空军第 78 旅"
+      ],
+      "unitIds": [
+        "eta-b78"
+      ],
+      "weapons": [
+        "歼-16"
+      ],
+      "weaponNote": "歼-16。",
+      "role": "长江口与东海北部方向空防、对海突击。",
+      "deploy": "长江口岛上机场，是上海方向的前沿战位之一。",
+      "change": "2017 年后换装歼-16。",
+      "conf": "reported",
+      "src": "中文维基东部战区空军",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E7%A9%BA%E5%86%9B",
+      "img": "pla-j16"
+    },
+    {
+      "id": "af-jianqiao",
+      "kind": "空军机场",
+      "name": "杭州笕桥机场",
+      "prov": "浙江",
+      "city": "杭州",
+      "parent": "空军上海基地",
+      "units": [
+        "空军第 83 旅（「钱江飞豹」）"
+      ],
+      "unitIds": [
+        "eta-b83"
+      ],
+      "weapons": [
+        "歼-16",
+        "歼轰-7A"
+      ],
+      "weaponNote": "来源不一：近期中文维基与知乎写歼-16；Heritage 与旧资料写歼轰-7A（正在退役）。",
+      "role": "对海突击与防空；机场为军民合用，Heritage 称跑道约 3,200 米。",
+      "deploy": "传统「飞豹」部队驻地，装备可能处于由歼轰-7A 向歼-16 过渡的阶段。",
+      "change": "歼轰-7 系列逐步退役；这是十年间「机型更替」最典型的旅之一。",
+      "conf": "unverified",
+      "src": "中文维基 / 知乎 / Heritage",
+      "url": "https://zhuanlan.zhihu.com/p/1914354560249624328",
+      "img": "pla7-jh7"
+    },
+    {
+      "id": "af-yiwu",
+      "kind": "空军机场",
+      "name": "义乌机场（来源不一）",
+      "prov": "浙江",
+      "city": "金华（义乌）",
+      "parent": "空军上海基地",
+      "units": [
+        "驻义乌某旅（知乎整理）"
+      ],
+      "weapons": [
+        "歼轰-7A"
+      ],
+      "weaponNote": "知乎整理称为混编歼轰-7A 与少量歼轰-7，且歼轰-7 可能已退完。",
+      "role": "对海突击。",
+      "deploy": "仅见社区整理，无第二来源印证。",
+      "change": "歼轰-7 退役过程中的编制待定。",
+      "conf": "unverified",
+      "src": "知乎 2025-12",
+      "url": "https://zhuanlan.zhihu.com/p/1914354560249624328",
+      "img": "pla7-jh7"
+    },
+    {
+      "id": "af-lianyungang",
+      "kind": "空军机场",
+      "name": "连云港（白塔埠）机场",
+      "prov": "江苏",
+      "city": "连云港",
+      "parent": "空军上海基地",
+      "units": [
+        "空军第 95 旅（「淮海利剑」）"
+      ],
+      "unitIds": [
+        "eta-b95"
+      ],
+      "weapons": [
+        "歼-11B"
+      ],
+      "weaponNote": "歼-11B 重型歼击机（知乎：东部战区约 30 余架）。",
+      "role": "黄海与东海北部空防。",
+      "deploy": "位于战区最北端，面向黄海。",
+      "change": "旧式歼-7/歼-8 退役后以歼-11B 为主力。",
+      "conf": "reported",
+      "src": "中文维基 / 知乎",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E7%A9%BA%E5%86%9B",
+      "img": "pla7-j11b"
+    },
+    {
+      "id": "af-anqing",
+      "kind": "空军机场",
+      "name": "安庆（天柱山）机场",
+      "prov": "安徽",
+      "city": "安庆",
+      "parent": "空军第 10 轰炸机师",
+      "units": [
+        "空军第 28 团（第 10 轰炸机师）"
+      ],
+      "unitIds": [
+        "eta-bomber10"
+      ],
+      "weapons": [
+        "轰-6K"
+      ],
+      "weaponNote": "轰-6K；知乎：东部战区空军有 2 个轰-6K 团；全师估计 60 余架轰炸机（社区估算）。",
+      "role": "远程对海对陆打击。2024-10「联合利剑-2024B」东部战区公布挂载实弹的轰-6K 协同航母编队；2025-04 官方画面中出现挂载「鹰击-21」的轰-6K（The Diplomat 的外界分析）。",
+      "deploy": "皖西南，位于长江北岸，远离海岸线。",
+      "change": "2016 年前归原南京军区空军；十年间由「飞行师」改为轰炸机师+团，换装轰-6K。",
+      "conf": "reported",
+      "src": "中文维基 / 央视 / The Diplomat 2025-04",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E7%A9%BA%E5%86%9B",
+      "img": "pla-h6k"
+    },
+    {
+      "id": "af-luhe",
+      "kind": "空军机场",
+      "name": "南京六合（马鞍）与六安一带",
+      "prov": "江苏 / 安徽",
+      "city": "南京 / 六安",
+      "parent": "空军第 10 轰炸机师",
+      "units": [
+        "空军第 29 团（轰-6H）",
+        "空军第 30 团（轰-6M、无侦-8）"
+      ],
+      "weapons": [
+        "轰-6H/6M",
+        "无侦-8"
+      ],
+      "weaponNote": "轰-6H、轰-6M 与无侦-8 无人侦察机（中文维基）；团与驻地对应关系来源不一。",
+      "role": "对海攻击与战场侦察。",
+      "deploy": "来源之间团的驻地对应关系互相矛盾（六合 / 六安 / 安庆）。",
+      "change": "部分轰-6 型逐步由轰-6K 取代。",
+      "conf": "unverified",
+      "src": "中文维基",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E7%A9%BA%E5%86%9B",
+      "img": "pla-h6k"
+    },
+    {
+      "id": "af-wuxi",
+      "kind": "空军机场",
+      "name": "无锡（硕放）机场",
+      "prov": "江苏",
+      "city": "无锡",
+      "parent": "空军第 26 特种机师",
+      "units": [
+        "空军第 26 特种机师（预警机团）"
+      ],
+      "unitIds": [
+        "eta-aew26"
+      ],
+      "weapons": [
+        "空警-2000",
+        "空警-500"
+      ],
+      "weaponNote": "空警-2000、空警-200、空警-500；知乎：东部战区约 20 余架预警机、20 余架电子战机。",
+      "role": "空中预警与指挥引导，为歼击机、轰炸机和舰艇编队提供统一态势。",
+      "deploy": "军民合用机场；空警-500 另一驻地见九江。",
+      "change": "2016 年以来预警机列装数量显著增长，空警-500 成为多个团的标配。",
+      "conf": "reported",
+      "src": "中文维基 / 知乎",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E7%A9%BA%E5%86%9B",
+      "img": "pla7-kj2000"
+    },
+    {
+      "id": "af-jiujiang",
+      "kind": "空军机场",
+      "name": "九江（庐山）机场与苏州光福",
+      "prov": "江西 / 江苏",
+      "city": "九江 / 苏州",
+      "parent": "空军第 26 特种机师",
+      "units": [
+        "预警机（空警-500）与侦察机（歼侦-8F）单位"
+      ],
+      "weapons": [
+        "空警-500",
+        "歼侦-8F"
+      ],
+      "weaponNote": "空警-500；歼侦-8F、歼-8FR 侦察机团（知乎，少量歼-11A）。",
+      "role": "预警与电子侦察。",
+      "deploy": "中文维基导航列有「九江庐山」「苏州光福」；具体单位对应关系来源不一。",
+      "change": "侦察机团逐步以无人机和预警机补充。",
+      "conf": "unverified",
+      "src": "中文维基 / 知乎",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E7%A9%BA%E5%86%9B",
+      "img": "pla7-kj2000"
+    },
+    {
+      "id": "af-wuyishan",
+      "kind": "空军机场",
+      "name": "武夷山机场",
+      "prov": "福建",
+      "city": "南平（武夷山）",
+      "parent": "空军福州基地",
+      "units": [
+        "空军第 41 旅（「闽赣尖刀」）"
+      ],
+      "unitIds": [
+        "eta-b41"
+      ],
+      "weapons": [
+        "歼-20"
+      ],
+      "weaponNote": "2023 年后期卫星影像显示 6 架歼-20（CASI/Janes 评估）；2026-05 外媒称已换装升级型歼-20A。",
+      "role": "闽赣方向空防，兼顾台海方向值班；与福建沿海一线机场形成纵深。",
+      "deploy": "福建北部内陆，属 Heritage 所称「纵深歼-20 枢纽」。",
+      "change": "2008 年起由歼-7 换装歼-11（Military Watch）→ 2023 年换装基本型歼-20 → 2026 年外媒称升级到歼-20A。该旅的列装顺序反映「纵深基地先换装隐身机」的节奏。",
+      "conf": "reported",
+      "src": "Military Watch 2026-05 / Heritage",
+      "url": "https://militarywatchmagazine.com/article/china-j20a-elite-unit-taiwan",
+      "img": "pla-j20"
+    },
+    {
+      "id": "af-quzhou",
+      "kind": "空军机场",
+      "name": "衢州机场",
+      "prov": "浙江",
+      "city": "衢州",
+      "parent": "空军福州基地",
+      "units": [
+        "空军第 85 旅"
+      ],
+      "unitIds": [
+        "eta-b85"
+      ],
+      "weapons": [
+        "苏-30MKK",
+        "歼-16D",
+        "歼-20"
+      ],
+      "weaponNote": "来源不一：Heritage、知乎写苏-30MKK 与少量歼-16D；近期中文维基写歼-20A。国防部 2020 年对「歼-20 现身衢州」的回应是部署地点事关军事秘密。",
+      "role": "对海突击与电子战；Heritage 引社区资料称该机场有加固地下机库。",
+      "deploy": "浙西内陆。",
+      "change": "2017 年前后以苏-30MKK 为主；可能处于向歼-20 换装的过程中。",
+      "conf": "unverified",
+      "src": "Heritage / 知乎 / 中文维基 / 国防部 2020-10",
+      "url": "https://www.heritage.org/tidalwave/appendices/appendix-e-plaaf-top-tier-bases-taiwan-contingency",
+      "img": "pla7-su30"
+    },
+    {
+      "id": "af-nanchang",
+      "kind": "空军机场",
+      "name": "南昌（向塘）机场",
+      "prov": "江西",
+      "city": "南昌",
+      "parent": "空军福州基地",
+      "units": [
+        "空军第 40 旅（「杜凤瑞大队」所在旅）"
+      ],
+      "unitIds": [
+        "eta-b40"
+      ],
+      "weapons": [
+        "歼-16"
+      ],
+      "weaponNote": "歼-16；社区百科称约 70 架（单一来源，仅作参考）。",
+      "role": "多用途突击；杜凤瑞大队是东部战区首批列装歼-16 的单位之一（2017-07 起）。",
+      "deploy": "赣北，纵深基地。",
+      "change": "2017 年歼-16 首批换装部队；此后成为东部战区歼-16 的「母队」。",
+      "conf": "reported",
+      "src": "中文维基 / 搜狐 2025-08 / Heritage",
+      "url": "https://www.heritage.org/tidalwave/appendices/appendix-e-plaaf-top-tier-bases-taiwan-contingency",
+      "img": "pla-j16"
+    },
+    {
+      "id": "af-shantou",
+      "kind": "空军机场",
+      "name": "汕头（外砂）机场",
+      "prov": "广东",
+      "city": "汕头",
+      "parent": "空军福州基地",
+      "units": [
+        "空军第 25 旅"
+      ],
+      "unitIds": [
+        "eta-b25"
+      ],
+      "weapons": [
+        "歼-10C",
+        "歼-10S"
+      ],
+      "weaponNote": "歼-10C/歼-10S（Heritage）；知乎称东部战区歼-10C 约 30 余架。",
+      "role": "台湾海峡南段空防。MIAS 2022 年报告把它列为面向海峡的五个「前沿加固机场」之一。",
+      "deploy": "地处广东，但行政隶属东部战区空军福州基地。外界预计未来可能部署空警-500。",
+      "change": "歼-7E 退役后换装歼-10C。",
+      "conf": "reported",
+      "src": "Heritage / MIAS 2022（经 The Aviationist）",
+      "url": "https://theaviationist.com/2025/09/17/china-j-6-drone-conversion/",
+      "img": "pla7-j10c"
+    },
+    {
+      "id": "af-longtian",
+      "kind": "空军机场",
+      "name": "福清（龙田）机场",
+      "prov": "福建",
+      "city": "福州（福清）",
+      "parent": "空军福州基地",
+      "units": [
+        "歼-16 与无人机单位（外界分析，番号未公开）"
+      ],
+      "weapons": [
+        "歼-16",
+        "歼-6W 无人机"
+      ],
+      "weaponNote": "外界称：歼-16 与歼-6W 同机坪停放（日本防研所 Commentary 425，卫星影像）。",
+      "role": "公开资料不标注任务；外界称该机场是面向海峡最近的空军机场之一，约 3,000 米跑道。",
+      "deploy": "日本防研所称：2020-02 起持续改扩建，新增加固机库、弹药库与监视设施，机坪大幅扩大（Heritage：至 2022 年前后基本完成）。MIAS 2022 与 Heritage 均称其为「永久性持续作战」设施。",
+      "change": "2020 年起大规模改造；2026-03 卫星图像显示机坪上有成排歼-6W 无人机。",
+      "conf": "reported",
+      "src": "日本防卫研究所 Commentary 425 / Heritage / Reuters 2026-03",
+      "url": "https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary425e.pdf",
+      "img": "pla-j16"
+    },
+    {
+      "id": "af-huian",
+      "kind": "空军机场",
+      "name": "惠安（罗城）机场",
+      "prov": "福建",
+      "city": "泉州（惠安）",
+      "parent": "空军福州基地 / 陆军",
+      "units": [
+        "歼-6W 无人机（外界分析）",
+        "第 73 集团军陆航第 73 旅（场站共用，来源不一）"
+      ],
+      "unitIds": [
+        "b73-av",
+        "b73-uav"
+      ],
+      "weapons": [
+        "歼-6W 无人机",
+        "直升机",
+        "无人侦察机"
+      ],
+      "weaponNote": "Mitchell Institute 2026-02：福建沿海 5 个机场与广东 1 个机场合计 200 架以上歼-6 改装无人机（外界估算）。",
+      "role": "外界称用于前沿机群、无人机与陆航起降；陆军方面见 73 集团军陆航旅与无人侦察机第 137 旅。",
+      "deploy": "Heritage：约 2,700 米跑道，2020 年后新增机坪与加固机库。",
+      "change": "2020 年起扩建；2022 年底陆军新编无人侦察机第 137 旅（台湾学者开源分析）与陆航旅共用场站。",
+      "conf": "reported",
+      "src": "Heritage / Mitchell Institute（Reuters）/ 上報 温约瑟",
+      "url": "https://www.reuters.com/world/china/china-stations-jets-turned-drones-bases-near-taiwan-strait-report-says-2026-03-27/",
+      "img": "pla-z10"
+    },
+    {
+      "id": "af-shuimen",
+      "kind": "空军机场",
+      "name": "宁德（水门）机场",
+      "prov": "福建",
+      "city": "宁德",
+      "parent": "空军福州基地",
+      "units": [
+        "歼-10、苏-30MKK 活动（MIAS 2022）"
+      ],
+      "weapons": [
+        "苏-30MKK",
+        "歼-10",
+        "红旗-9"
+      ],
+      "weaponNote": "MIAS：周边通常有红旗-9 与 S-300 防空。",
+      "role": "海峡北段前沿机场。",
+      "deploy": "山顶机场，约 2,400 米以上跑道（Heritage）。",
+      "change": "2018–2022 年间加固机库与弹药库持续增加（MIAS 影像对照）。",
+      "conf": "reported",
+      "src": "MIAS 2022（The Aviationist）/ Heritage",
+      "url": "https://theaviationist.com/2025/09/17/china-j-6-drone-conversion/",
+      "img": "pla-hq9"
+    },
+    {
+      "id": "af-zhangzhou",
+      "kind": "空军机场",
+      "name": "漳州（龙溪）机场",
+      "prov": "福建",
+      "city": "漳州",
+      "parent": "空军福州基地",
+      "units": [
+        "歼-7、歼-10 活动（MIAS 2022）"
+      ],
+      "weapons": [
+        "歼-10",
+        "歼-7"
+      ],
+      "weaponNote": "外界称为 2020 年后新增加固机库与机坪的三个机场之一。",
+      "role": "海峡南段与巴士海峡方向。",
+      "deploy": "Heritage：2020 年起跑道、机坪与加固掩体持续施工。",
+      "change": "2020 年起扩建。",
+      "conf": "reported",
+      "src": "Heritage / MIAS 2022",
+      "url": "https://www.heritage.org/tidalwave/appendices/appendix-e-plaaf-top-tier-bases-taiwan-contingency",
+      "img": "pla7-j10c"
+    },
+    {
+      "id": "af-uav",
+      "kind": "无人与保障",
+      "name": "空军无人机攻击旅（福州基地）",
+      "prov": "福建 / 江西 / 广东",
+      "city": "龙岩（连城）、福州（义序）、南平（武夷山）、吉安、梅州（兴宁）",
+      "parent": "东部战区空军",
+      "units": [
+        "无人机攻击旅（中文维基）"
+      ],
+      "unitIds": [
+        "eta-uav"
+      ],
+      "weapons": [
+        "歼-6W 无人机"
+      ],
+      "weaponNote": "Mitchell Institute 2026-02：福建 5 个机场（福州、惠安、龙田、义序、连城）与广东兴宁共 6 处；估计 200 架以上在台湾海峡沿岸，全国改装 500 架以上（外界估算）。",
+      "role": "无人机对海对陆突击；展板说明称该机「可用作攻击机，也可用作飞行员、防空炮、导弹与雷达操作员的训练靶机」。",
+      "deploy": "2025-09 长春航展上，国防部网站发布的照片中展出了「歼-6 无人机」，展板称其由歼-6 战斗机改装、取消机炮、加装自动飞控和地形匹配导航（路透转述）。日本防研所认为部署模式更像「前沿机场 + 后方集散」的补给关系。",
+      "change": "2013 年前后起开始改装（Newsweek）；MIAS 估 2022 年有 580 架；2026 年前沿集中度明显提高。",
+      "conf": "reported",
+      "src": "Reuters 2026-03-27 / Newsweek / 日本防研所 / MIAS",
+      "url": "https://www.newsweek.com/china-deploying-fighter-jets-turned-drones-near-taiwan-11760411",
+      "img": "pla7-jh7"
+    },
+    {
+      "id": "navair-feidong",
+      "kind": "空军机场",
+      "name": "肥东（西山驿）机场",
+      "prov": "安徽",
+      "city": "合肥（肥东）",
+      "parent": "东部战区海军",
+      "units": [
+        "海军航空兵第 4 师（「海空雄鹰」团）"
+      ],
+      "unitIds": [
+        "etn-air4"
+      ],
+      "weapons": [
+        "苏-30MK2",
+        "歼-10AH"
+      ],
+      "weaponNote": "知乎整理：混编苏-30MK2 与歼-10AH。",
+      "role": "东海方向巡航、对海突击。",
+      "deploy": "位于皖中，距海较远。",
+      "change": "海军航空兵由「师—团」转为「旅」的改编尚未见完整公开材料。",
+      "conf": "unverified",
+      "src": "中文维基 / 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1914354560249624328",
+      "img": "pla7-su30"
+    },
+    {
+      "id": "rf-hq",
+      "kind": "火箭军旅",
+      "name": "第 61 基地司令部",
+      "prov": "安徽",
+      "city": "黄山",
+      "parent": "火箭军",
+      "units": [
+        "火箭军第 61 基地"
+      ],
+      "unitIds": [
+        "base61"
+      ],
+      "weapons": [
+        "东风系列（统管）"
+      ],
+      "weaponNote": "辖 611–617 旅（618 旅 2020 年新编，属性待核实）；另有训练团、测试旅与无人机团。CASI 称其为军级领导级基地。",
+      "role": "东部战区方向的导弹部队指挥与保障。日本防研所：2022-08 与 2024-05 围台演习中第 61 基地在东部战区司令部之下参演。",
+      "deploy": "火箭军共 9 个基地：61–66 为作战基地、67 核弹头、68 工程、69 训练与试验。CASI：第 61 基地另设一个负责无人机的团。",
+      "change": "2016–2017：第二炮兵第 52 基地 → 2017-04-18 调整组建第 61 基地；旅番号由 8xx 改为 611–617。",
+      "conf": "reported",
+      "src": "CASI（经日本防研所 RMR0606）/ 中文维基 / Jamestown",
+      "url": "https://www.mod.go.jp/asdf/meguro/center/document/RMR0606.pdf",
+      "img": "pla-df21"
+    },
+    {
+      "id": "rf-611",
+      "kind": "火箭军旅",
+      "name": "611 旅（池州青阳）",
+      "prov": "安徽",
+      "city": "池州（青阳）",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "火箭军第 61 基地 611 旅"
+      ],
+      "unitIds": [
+        "b61-611"
+      ],
+      "weapons": [
+        "东风-26",
+        "东风-21A"
+      ],
+      "weaponNote": "FAS 2025：2021 年起该旅接入东风-26；全军东风-26 发射车约 250 具、分属 7 个旅（FAS 估算）；美国防部估导弹约 500 枚。2024-10 习近平视察时，Janes 数到 25 辆发射车。",
+      "role": "面向西太平洋方向的中程/中远程常规与两用导弹；外界称射程覆盖关岛（外界有「关岛快递」之称）。",
+      "deploy": "纽约时报（2025-09）：基地面积在数年内扩大约一倍，新增训练综合体、模拟隧道与约 36 个发射平台；FAS：2023 年开工、近完成的圆形营区在火箭军基地中罕见。距台约 700 公里。",
+      "change": "原为东风-21A 旅（前身为东风-3A 旅）；2021 起换装东风-26。习近平 2024-10 视察火箭军某旅，外界推断即该旅。",
+      "conf": "reported",
+      "src": "FAS 2025 / NYT（经《台北时报》）/ Janes 2025-01 / 中文维基",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00963402.2025.2467011",
+      "img": "pla-df21"
+    },
+    {
+      "id": "rf-612",
+      "kind": "火箭军旅",
+      "name": "612 旅（景德镇乐平）",
+      "prov": "江西",
+      "city": "景德镇（乐平）",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "火箭军第 61 基地 612 旅"
+      ],
+      "unitIds": [
+        "b61-612"
+      ],
+      "weapons": [
+        "东风-21A"
+      ],
+      "weaponNote": "东风-21A；美方分析称可能换装东风-31AG（未证实）。",
+      "role": "中程导弹旅，外界认为主要对应西太平洋方向而非台湾本岛。",
+      "deploy": "赣东北。",
+      "change": "东风-21 逐步让位于东风-26：FAS 称东风-26 已「完全取代」东风-21 的核任务；美国防部称已停止组建专门的东风-21C 旅（Janes 转述）。",
+      "conf": "unverified",
+      "src": "CASI / Jamestown / FAS",
+      "url": "https://jamestown.org/evolving-missions-and-capabilities-of-the-pla-rocket-force-implications-for-taiwan-and-beyond/",
+      "img": "pla-df21"
+    },
+    {
+      "id": "rf-613",
+      "kind": "火箭军旅",
+      "name": "613 旅（上饶）",
+      "prov": "江西",
+      "city": "上饶",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "火箭军第 61 基地 613 旅（「第一个常规导弹旅」）"
+      ],
+      "unitIds": [
+        "b61-613"
+      ],
+      "weapons": [
+        "东风-15B"
+      ],
+      "weaponNote": "东风-15B；日本防研所依据 2022-08-04 央视画面比对，认为该旅在宁德一带设有发射/训练场。公开估计射程约 750–800 公里。",
+      "role": "常规近程打击。Jamestown/CASI：日常对应台湾北部方向（外界研判）。",
+      "deploy": "旅部在上饶；日本防研所称其有一处位于福建宁德的使用场地（县市级公开比对）。",
+      "change": "2016 年前为二炮第一个传统短程弹道导弹旅；外界称可能向东风-17 换装。",
+      "conf": "reported",
+      "src": "日本防研所 RMR0606 / Jamestown 2025-07",
+      "url": "https://www.mod.go.jp/asdf/meguro/center/document/RMR0606.pdf",
+      "img": "pla-df16"
+    },
+    {
+      "id": "rf-614",
+      "kind": "火箭军旅",
+      "name": "614 旅（三明永安）",
+      "prov": "福建",
+      "city": "三明（永安）",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "火箭军第 61 基地 614 旅"
+      ],
+      "unitIds": [
+        "b61-614"
+      ],
+      "weapons": [
+        "东风-17",
+        "东风-11A"
+      ],
+      "weaponNote": "东风-11A → 东风-17（高超声速滑翔弹头；公开估计射程约 1,600–2,500 公里，来源不一）。CASI 称该旅 1997 年成立，是首个东风-11 旅；2018-08 起向东风-17 换装。",
+      "role": "常规中近程精确打击；日本防研所认为部分射程已覆盖日本方向（外界研判）。",
+      "deploy": "福建内陆；多数发射营在福建省内机动（社交媒体与研究者说法）。",
+      "change": "2018 年起由东风-11A 换装东风-17，是近十年「射程升级」的代表单位。",
+      "conf": "reported",
+      "src": "日本防研所（引 CASI）/ 中文维基 / 英文维基",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Rocket_Force",
+      "img": "pla-df17"
+    },
+    {
+      "id": "rf-615",
+      "kind": "火箭军旅",
+      "name": "615 旅（梅州）",
+      "prov": "广东",
+      "city": "梅州",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "火箭军第 61 基地 615 旅"
+      ],
+      "unitIds": [
+        "b61-615"
+      ],
+      "weapons": [
+        "东风-11A",
+        "东风-17"
+      ],
+      "weaponNote": "东风-11A，射程约 600–700 公里；部分资料称在换装东风-17（未证实）。",
+      "role": "常规近程打击；Jamestown：对应台湾南部方向（外界研判）。",
+      "deploy": "地处广东，行政上归东部战区火箭军第 61 基地。",
+      "change": "2000 年代成军，为第二个东风-11 旅。",
+      "conf": "unverified",
+      "src": "中文维基 / Jamestown / 日本防研所",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E7%81%AB%E7%AE%AD%E5%86%9B%E7%AC%AC%E5%85%AD%E5%8D%81%E4%B8%80%E5%9F%BA%E5%9C%B0",
+      "img": "pla-df16"
+    },
+    {
+      "id": "rf-616",
+      "kind": "火箭军旅",
+      "name": "616 旅（赣州）",
+      "prov": "江西",
+      "city": "赣州",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "火箭军第 61 基地 616 旅"
+      ],
+      "unitIds": [
+        "b61-616"
+      ],
+      "weapons": [
+        "东风-15",
+        "东风-17"
+      ],
+      "weaponNote": "现装备东风-15 系列；纽约时报称正为部署东风-17 做准备。",
+      "role": "常规近程打击，对应台湾南部方向（外界研判）。",
+      "deploy": "NYT：2020 年新场地开工，疫情期间清场平整，约 18 个月后基本完工；距台约 580–680 公里（来源两种说法）。",
+      "change": "2020 年前后新建营区，是东部战区火箭军近五年新增设施最明显的旅之一。",
+      "conf": "reported",
+      "src": "NYT（经《台北时报》2025-10-01）/ 思想坦克",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/10/01/2003844729",
+      "img": "pla-df16"
+    },
+    {
+      "id": "rf-617",
+      "kind": "火箭军旅",
+      "name": "617 旅（金华）",
+      "prov": "浙江",
+      "city": "金华",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "火箭军第 61 基地 617 旅"
+      ],
+      "unitIds": [
+        "b61-617"
+      ],
+      "weapons": [
+        "东风-16",
+        "东风-26"
+      ],
+      "weaponNote": "来源不一：中文维基、Jamestown 写东风-16（射程约 800 公里以上）；日本防研所依据央视 2022-08-04 画面称该旅驻地驶出的是东风-26 发射车。",
+      "role": "常规近程 / 两用中程打击；对应台湾北部方向（Jamestown，外界研判）。",
+      "deploy": "浙中。该旅装备型号是第 61 基地各旅中分歧最大的。",
+      "change": "原为第二个东风-16 旅；若日本防研所的判断成立，则近年已换装。",
+      "conf": "unverified",
+      "src": "日本防研所 RMR0606 / Jamestown / 中文维基",
+      "url": "https://www.mod.go.jp/asdf/meguro/center/document/RMR0606.pdf",
+      "img": "pla-df16"
+    },
+    {
+      "id": "rf-618",
+      "kind": "火箭军旅",
+      "name": "618 旅（南昌，待核实）",
+      "prov": "江西",
+      "city": "南昌",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "火箭军第 61 基地 618 旅（2020 年新编，个别研究者称）"
+      ],
+      "unitIds": [
+        "b61-618"
+      ],
+      "weapons": [
+        "型号未知"
+      ],
+      "weaponNote": "台湾国防安全研究者推测为短程弹道导弹；英文维基备注「状态不确定」。",
+      "role": "不详。",
+      "deploy": "仅见个别研究者提及，日本防研所仅确认 611–617。",
+      "change": "若存在，则属 2020 年后新增。",
+      "conf": "unverified",
+      "src": "思想坦克 2025-10 / 英文维基",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Rocket_Force"
+    },
+    {
+      "id": "rf-support",
+      "kind": "无人与保障",
+      "name": "第 61 基地训练团与无人机团",
+      "prov": "浙江",
+      "city": "衢州（江山）/ 金华（东阳，社交媒体说法）",
+      "parent": "火箭军第 61 基地",
+      "units": [
+        "训练团（日本防研所：衢州江山）",
+        "无人机团（社交媒体研究者称在东阳；CASI 称基地设有无人机团）"
+      ],
+      "weapons": [
+        "无人机"
+      ],
+      "weaponNote": "无人机团用于对台战术侦察、目标定点与战果确认（外界分析）。",
+      "role": "新兵与短期课程训练；情报侦察与毁伤评估支持。",
+      "deploy": "无人机团所在县市来自社交媒体帖子，无官方或第二来源印证，标待核实；该帖称第 61 基地是 6 个作战基地中唯一设无人机团者。",
+      "change": "第 61 基地在火箭军作战基地中编成最完整、旅数最多。",
+      "conf": "unverified",
+      "src": "日本防研所 / X 帖文（@TheXiangYang）转引 CASI",
+      "url": "https://www.mod.go.jp/asdf/meguro/center/document/RMR0606.pdf"
+    },
+    {
+      "id": "navy-zhoushan",
+      "kind": "海军基地·港口",
+      "name": "舟山基地（定海）",
+      "prov": "浙江",
+      "city": "舟山（定海）",
+      "parent": "东部战区海军",
+      "units": [
+        "驱逐舰第 3 支队",
+        "驱逐舰第 6 支队",
+        "作战支援舰第 2 支队",
+        "侦测船大队",
+        "勤务船大队",
+        "扫雷舰第 9 大队（长涂）"
+      ],
+      "unitIds": [
+        "etn-dd3",
+        "etn-dd6",
+        "etn-sup2"
+      ],
+      "weapons": [
+        "055",
+        "052D",
+        "052C",
+        "054A/056A",
+        "903A 补给舰"
+      ],
+      "weaponNote": "中文维基 2026-07 版：3 支队「十驱五护」、6 支队「十一驱六护」；055 型 109 东莞、110 安庆于 2026 年亮相；052D 154–159（2017–2026）；903A 966 高邮湖、890 巢湖。",
+      "role": "水面主力母港，面向日本九州与台湾之间的水道；负责防空反导、对海打击、编队护卫与补给。",
+      "deploy": "舟山群岛岛屿屏蔽条件好、深水岸线长，是东海舰队军港最集中的地区（网易/中国网旧资料）。",
+      "change": "2016 年前后 3、6 支队共约 8 艘驱逐舰（4 艘现代级、4 艘 052C）；2026 年中文维基列东部战区海军驱逐舰约 21 艘、护卫舰约 45 艘（维基口径，非官方）。",
+      "conf": "reported",
+      "src": "中文维基东部战区海军 2026-07 / 联合早报 2026-03",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E6%B5%B7%E5%86%9B",
+      "img": "pla7-t052c"
+    },
+    {
+      "id": "navy-daxie",
+      "kind": "海军基地·港口",
+      "name": "宁波大榭岛 / 象山（潜艇基地）",
+      "prov": "浙江",
+      "city": "宁波",
+      "parent": "东部战区海军",
+      "units": [
+        "潜艇第 22 支队（大榭岛）",
+        "潜艇第 42 支队（象山）"
+      ],
+      "unitIds": [
+        "etn-sub22",
+        "etn-sub42"
+      ],
+      "weapons": [
+        "039A/B 元级",
+        "基洛级"
+      ],
+      "weaponNote": "日文 Namu 整理：22 支队 039A 4 艘（330–333）+ 039B 6 艘（334–339）；42 支队基洛级 877EKM 2 艘（364、365）+ 636 型 2 艘（366、367）。中文维基：东部战区海军潜艇约 19 艘。",
+      "role": "近海反舰、反潜与布雷。",
+      "deploy": "宁波象山港内水深可达二十米以上（网易 2026-08）；东部战区海军公开序列中的潜艇以常规动力为主。",
+      "change": "2010 年代引进的基洛级与国产宋级逐步由 039A/B 取代。",
+      "conf": "reported",
+      "src": "中文维基东部战区海军 / Namu / 网易",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E6%B5%B7%E5%86%9B",
+      "img": "pla-t039a"
+    },
+    {
+      "id": "navy-hq",
+      "kind": "海军基地·港口",
+      "name": "东部战区海军机关（宁波东钱湖）",
+      "prov": "浙江",
+      "city": "宁波（东钱湖）",
+      "parent": "东部战区",
+      "units": [
+        "东部战区海军（东海舰队）"
+      ],
+      "unitIds": [
+        "etc-navy-hq"
+      ],
+      "weapons": [
+        "全舰队统管"
+      ],
+      "weaponNote": "中文维基：东部战区海军舰艇 100 余艘，含两栖攻击舰 3 艘、驱逐舰 21 艘、护卫舰 45 艘、潜艇 19 艘、船坞登陆舰 3 艘、登陆舰 16 艘、扫雷舰 13 艘、综合补给舰 3 艘（维基口径，非官方）。",
+      "role": "海上战役力量的建设与指挥，下辖上海、舟山、福建三个基地；官方仍沿用「东海舰队」称呼海上力量。",
+      "deploy": "20 世纪 70 年代由上海迁驻宁波，2004 年前后基本完成（网易 2026-08）。",
+      "change": "2016 年以东海舰队机关为基础改称东部战区海军；舰队不常驻航母，2023–2025 年山东舰、辽宁舰曾以参演形式出现在台岛以东。",
+      "conf": "reported",
+      "src": "中文维基 / 网易 2026-08",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E6%B5%B7%E5%86%9B",
+      "img": "pla7-ningbo"
+    },
+    {
+      "id": "navy-shanghai",
+      "kind": "海军基地·港口",
+      "name": "上海基地（虬江码头 / 吴淞）",
+      "prov": "上海",
+      "city": "上海",
+      "parent": "东部战区海军",
+      "units": [
+        "登陆舰第 5 支队",
+        "护卫舰与扫雷舰大队（吴淞）"
+      ],
+      "unitIds": [
+        "etn-lst",
+        "etn-amph"
+      ],
+      "weapons": [
+        "071 型",
+        "072 型",
+        "075 型",
+        "726 气垫艇"
+      ],
+      "weaponNote": "中文维基 2026-07：071 型 3 艘（988 沂蒙山 2016、980 龙虎山 2018、986 四明山 2020）；072A/B 7 艘；072III 5 艘；073A 4 艘；075 型 32 广西（2021）、33 安徽（2022）列在该支队名下（与其他资料的母港说法不一，标待核实）。",
+      "role": "与陆军两栖旅、海军陆战队联合装卸载、泛水编波、抢滩与后续梯队投送；2025-12 海南舰首次参加环台演习（东部战区画面）。",
+      "deploy": "两栖攻击舰母港与隶属在公开资料中不一致，不作确定表述。",
+      "change": "2016 年起 071 与 072A 批量入列，2021 年 075 入列；十年间两栖舰艇的「大型化」和「标准化」是海军最明显的变化。",
+      "conf": "unverified",
+      "src": "中文维基东部战区海军 / 央视",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E6%B5%B7%E5%86%9B",
+      "img": "pla7-t072"
+    },
+    {
+      "id": "navy-fujian",
+      "kind": "海军基地·港口",
+      "name": "福建基地（宁德三都澳 / 厦门水警区）",
+      "prov": "福建",
+      "city": "宁德 / 厦门",
+      "parent": "东部战区海军",
+      "units": [
+        "护卫舰第 15 支队（「海峡尖刀」，宁德三都澳）",
+        "护卫舰第 16 支队（厦门）"
+      ],
+      "weapons": [
+        "056A",
+        "054A",
+        "037II"
+      ],
+      "weaponNote": "Namu 整理：15 支队 056A 约 5–6 艘（640–643 等）；16 支队 054A 2 艘、056A 3 艘与 037II 2 艘。舷号与数量均为非官方整理，标待核实。",
+      "role": "海峡一线护卫舰与近岸警戒；与海警一起承担海上查证识别与封控科目（演训科目表述）。",
+      "deploy": "福建基地是副军级，驻宁德；下辖宁德与厦门水警区。",
+      "change": "056A 2013–2020 年间大量入列，替代老式 053H 系列。",
+      "conf": "unverified",
+      "src": "Namu / 中文维基 / 旧版资料",
+      "url": "https://ja.namu.wiki/w/%EB%8F%99%ED%95%B4%ED%95%A8%EB%8C%80",
+      "img": "pla7-t056"
+    },
+    {
+      "id": "navy-mc",
+      "kind": "海军基地·港口",
+      "name": "海军陆战队第 3 旅（晋江）与第 4 旅（揭阳）",
+      "prov": "福建 / 广东",
+      "city": "泉州（晋江）/ 揭阳",
+      "parent": "东部战区海军",
+      "units": [
+        "海军陆战队第 3 旅",
+        "海军陆战队第 4 旅",
+        "（中文维基另列）海军陆战队第 188 旅，隶属东部战区"
+      ],
+      "unitIds": [
+        "etn-mc3",
+        "etn-mc4"
+      ],
+      "weapons": [
+        "05 式两栖车族",
+        "PLZ-07B",
+        "轮式突击车"
+      ],
+      "weaponNote": "ZBD-05、ZTD-05、PLZ-07、ZBL-09、ZTL-11、猛士等（台方国防译粹整理）；各旅取消团一级，由旅直接指挥合成营。",
+      "role": "夺取滩头、首批登陆；与陆军 4 个两栖合成旅、登陆舰支队配合。",
+      "deploy": "第 3 旅由原福建省军区海防第十三师改编，第 4 旅由原南京军区海防第十一旅改编后移驻广东揭阳。",
+      "change": "2017 年海军陆战队由 2 个旅扩至 8 个旅，约 2 万人由陆军转隶；2023-01 又有 3 个陆军旅转隶陆战队（不在东部战区）；东部战区新列第 188 旅，尚无第二来源印证。",
+      "conf": "reported",
+      "src": "中文维基 / 台方国防译粹 2019-05 / 新浪（转引美国《中国简报》）",
+      "url": "https://zh.wikipedia.org/zh-cn/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F",
+      "img": "pla-marines"
+    },
+    {
+      "id": "army-hangzhou",
+      "kind": "陆军驻地·训练",
+      "name": "杭州一带：72 集团军两栖合成旅",
+      "prov": "浙江",
+      "city": "杭州 / 湖州",
+      "parent": "第 72 集团军",
+      "units": [
+        "合成第 5 旅（两栖）",
+        "合成第 124 旅（两栖）"
+      ],
+      "unitIds": [
+        "b72-5",
+        "b72-124"
+      ],
+      "weapons": [
+        "05 式两栖车族",
+        "红旗-17AE"
+      ],
+      "weaponNote": "TRADOC 与 USNWC：每旅约 5,000 人、400 余辆车；4 个合成营各含 2 个突击炮连、2 个机械化步兵连（每连 14 辆）、火力连与保障连；另有侦察营、炮兵营（两栖 122mm 榴弹炮、履带式 122mm 火箭炮、反坦克导弹）、防空营、作战支援营、勤务保障营。",
+      "role": "陆军渡海登岛的「第一波」地面力量；与海军登陆舰支队、海军陆战队共同组成首批登陆梯队（外界研判）。",
+      "deploy": "TRADOC 与 USNWC 把两旅标注在杭州；军媒与本站此前整理为湖州 / 杭州。",
+      "change": "2017 年前东部沿海有两个两栖师（1 师、124 师）与一个旅；改编后 72 集团军 2 个、73 集团军 2 个两栖合成旅。",
+      "conf": "reported",
+      "src": "TRADOC Red Diamond 2025-07 / USNWC CMSI Report 20",
+      "url": "https://g2webcontent.z2.web.core.usgovcloudapi.net/OEE/Red%20Diamond/22JUL2025_RD_PLA_ACAB_Roth.pdf",
+      "img": "pla-zbd05"
+    },
+    {
+      "id": "army-zhangzhou",
+      "kind": "陆军驻地·训练",
+      "name": "漳州一带：73 集团军两栖合成旅",
+      "prov": "福建",
+      "city": "漳州",
+      "parent": "第 73 集团军",
+      "units": [
+        "合成第 14 旅（两栖）",
+        "合成第 91 旅（两栖）"
+      ],
+      "unitIds": [
+        "b73-14",
+        "b73-91"
+      ],
+      "weapons": [
+        "05 式两栖车族"
+      ],
+      "weaponNote": "同上；第 14 旅 2021 年报道由 63A 水陆坦克换装 05 式。",
+      "role": "对台一线的陆军两栖力量，与东山岛、大成湾训练场联动。",
+      "deploy": "TRADOC 与 USNWC 把两旅标注在漳州；本站此前采集的第 91 旅厦门 / 漳州说法不一，仍标待核实。",
+      "change": "2017 年前身是第 14 两栖装甲旅与第 91 摩步师部分单位。",
+      "conf": "reported",
+      "src": "TRADOC 2025-07 / USNWC / 腾讯新闻 2021-01",
+      "url": "https://digital-commons.usnwc.edu/cgi/viewcontent.cgi?article=1019&context=cmsi-maritime-reports",
+      "img": "pla7-ztl11"
+    },
+    {
+      "id": "army-training",
+      "kind": "陆军驻地·训练",
+      "name": "两栖训练场：东山岛、大成湾、汕尾",
+      "prov": "福建 / 广东",
+      "city": "漳州（东山）/ 福建—广东交界 / 汕尾",
+      "parent": "东部战区陆军 / 南部战区陆军",
+      "units": [
+        "各两栖合成旅与海军陆战队（轮训）"
+      ],
+      "weapons": [
+        "05 式两栖车族",
+        "登陆舰艇",
+        "气垫艇"
+      ],
+      "weaponNote": "USNWC：三处是最大的常设陆军两栖训练场；大成湾可容纳整个合成旅，其余更适合营级。训练多集中在 3–10 月，随半年度征兵后频次与复杂度上升。",
+      "role": "个人泅渡、车辆驾驶、维修、救援，到营旅级装卸载与抢滩。",
+      "deploy": "东山岛位于福建南部沿海，是常见的两栖训练海岛。",
+      "change": "2017 年后训练频次提高；2023 年 3 月、2024 年 8 月、2026 年 7–10 月东部战区与央视多次公开 73 集团军两栖战车抢滩、陆海联合装卸载、直升机海岛起降等画面。",
+      "conf": "reported",
+      "src": "USNWC CMSI / TRADOC / 央视",
+      "url": "https://digital-commons.usnwc.edu/cgi/viewcontent.cgi?article=1019&context=cmsi-maritime-reports",
+      "img": "pla7-dongshan"
+    },
+    {
+      "id": "army-coastal",
+      "kind": "陆军驻地·训练",
+      "name": "海防第 301–304 旅",
+      "prov": "江苏 / 浙江 / 福建",
+      "city": "南通（海门）/ 舟山 / 福州（长乐）/ 厦门一带（来源不一）",
+      "parent": "东部战区陆军",
+      "units": [
+        "海防第 301 旅",
+        "海防第 302 旅",
+        "海防第 303 旅",
+        "海防第 304 旅",
+        "各旅船艇大队"
+      ],
+      "unitIds": [
+        "b-hf301",
+        "b-hf302",
+        "b-hf303",
+        "b-hf304"
+      ],
+      "weapons": [
+        "岸防炮",
+        "PHL-81 火箭炮",
+        "PHL-03",
+        "PLZ-05",
+        "登陆艇与船艇"
+      ],
+      "weaponNote": "知乎整理：海防营下辖海防连（PL-59 130mm 加农炮）、机动海防营、火箭炮营（PHL-81 122mm）、防空营、支援保障营、船艇大队；东部战区某海防旅火箭炮营装备 4 门制 PHL-03；个别旅换装 6 门 PLZ-05 155mm。",
+      "role": "海岸与近岸岛屿防御、海上侦察、港口与登陆场保障。",
+      "deploy": "304 旅驻地有石狮、漳浦、厦门三种说法；各旅配有船艇大队（302 旅船艇大队在宁波、303 旅在莆田、304 旅在厦门，博客整理 2019，待核实）。",
+      "change": "2017 年把原海防师、旅整编为 8 个新海防旅，东部战区占 4 个；部分海防部队转隶海军陆战队（如第 3、4 旅）。",
+      "conf": "unverified",
+      "src": "知乎 2025-07 / 英文维基 ETC / 博客整理 2019",
+      "url": "https://www.zhihu.com/question/1930396627140605576/answer/1932051635145798127",
+      "img": "pla7-yj12"
+    },
+    {
+      "id": "army-bases",
+      "kind": "陆军驻地·训练",
+      "name": "陆军综合训练基地（句容、福清、三界）",
+      "prov": "江苏 / 福建 / 安徽",
+      "city": "镇江（句容）/ 福州（福清）/ 滁州（明光）",
+      "parent": "东部战区陆军",
+      "units": [
+        "第一综合训练基地",
+        "第二综合训练基地",
+        "三界合同战术训练基地"
+      ],
+      "weapons": [
+        "对抗训练装备"
+      ],
+      "weaponNote": "各旅轮流到训练基地做实兵对抗与合同战术演练。",
+      "role": "旅级实兵对抗、合同战术训练。",
+      "deploy": "来自 2019 年博客整理，单一来源。",
+      "change": "2016–2017 年陆军训练体系重编后沿用至今。",
+      "conf": "unverified",
+      "src": "博客整理 2019-12",
+      "url": "https://redtsai.blogspot.com/2019/12/blog-post.html",
+      "img": "pla7-t99a"
+    },
+    {
+      "id": "army-lrf",
+      "kind": "陆军驻地·训练",
+      "name": "陆军远程火力：福建沿海与浙东射击场",
+      "prov": "福建 / 浙江",
+      "city": "福州（福清、长乐）/ 泉州 / 平潭 / 宁波、台州沿海",
+      "parent": "东部战区陆军",
+      "units": [
+        "远程火箭炮兵第 1 旅（72 集团军）",
+        "炮兵第 71、72、73 旅"
+      ],
+      "unitIds": [
+        "b72-lrr",
+        "b71-art",
+        "b72-art",
+        "b73-art"
+      ],
+      "weapons": [
+        "PCL-191",
+        "PHL-03",
+        "PCL-181"
+      ],
+      "weaponNote": "新华社 2025-12-31：远箱火最大射程「数百公里」、具备制导、一次齐射数十枚。2025-12-30，东部战区陆军多支远箱火分队「多路快速机动至预定阵地」，对台岛北部、南部相关海域实弹射击。",
+      "role": "「封岛、断链」科目的远程火力（东部战区某旅指挥员语，新华社）。",
+      "deploy": "台湾学者开源分析：远火旅在福清、前沿分队在平潭、炮兵旅在泉州，另有 71 集团军炮兵旅部分分队 2023 年迁入福州长乐；射击在浙东沿海与东海划设的海域进行（海事局航行警告）。",
+      "change": "2022 年底 72 集团军撤销防空旅、新编远火旅；2023-01 73 集团军炮兵旅换装 PCL-191；2025-04 首次在东海对模拟目标实弹；2025-12 再次实弹。",
+      "conf": "reported",
+      "src": "新华网 2025-12-31 / 上報 温约瑟 / CNN 2025-04",
+      "url": "http://www.news.cn/milpro/20251231/7a9ea6caac034f9d829a63b182babac0/c.html",
+      "img": "pla-phl03"
+    },
+    {
+      "id": "army-newforce",
+      "kind": "陆军驻地·训练",
+      "name": "第 73 集团军：合成营转型与无人装备训练",
+      "prov": "福建",
+      "city": "厦门 / 漳州 / 泉州一带（官方不披露）",
+      "parent": "第 73 集团军",
+      "units": [
+        "73 集团军某旅（两栖合成营、无人装备集训队）",
+        "合成第 14 旅、第 91 旅等（番号未在报道中点名）"
+      ],
+      "unitIds": [
+        "ga73",
+        "b73-14",
+        "b73-91"
+      ],
+      "weapons": [
+        "05 式两栖车族",
+        "无人机",
+        "无人车",
+        "机器狗与排爆机器人"
+      ],
+      "weaponNote": "报道称 2025 年某旅「新质作战力量联训联考占比大幅提升」；2026 年首次 10 余台无人装备混合编组演练，出现任务区重叠、信号干扰、数据不同步，后按型号划分专属与备用信号通道。",
+      "role": "两栖合成营的海上装载、泅渡与抢滩训练；无人侦察、破障与有人无人协同。",
+      "deploy": "2024-08 国防部网：营里建了「模拟海上装卸载平台」，借潮汐涨落模拟舰上装载，缩短新驾驶员培养周期。训练场已改为按指挥、突击、保障三条动线设计的一站式综合训练场（人民网 2026-11）。",
+      "change": "2017 年「装步营」转型为「合成营」，训练由分专业改为合成训练；2024–2026 年「无人化」与「新质课目」成为训练计划的高频词。",
+      "conf": "confirmed",
+      "src": "国防部网 2024-08 / 央视 2025-01 / 解放军报 2026-05 / 人民网 2026-11",
+      "url": "http://www.81.cn/yw_208727/16459090.html",
+      "img": "pla7-ztl11"
+    },
+    {
+      "id": "ccg-fujian",
+      "kind": "海警",
+      "name": "福建海警局：厦金海域与台岛周边巡查",
+      "prov": "福建",
+      "city": "厦门 / 福州 / 宁德沿海",
+      "parent": "中国海警局（东海分局）",
+      "units": [
+        "福建海警局",
+        "东海分局（上海）"
+      ],
+      "unitIds": [
+        "ccg-fj",
+        "ccg-zj"
+      ],
+      "weapons": [
+        "海警船（含大型执法船）",
+        "中小型执法艇"
+      ],
+      "weaponNote": "台方 2026-06-29 通报进入金门附近海域的海警船编号 14606、14531、14607、14530（4 艘，分两组）；海警 5901 等大型船见于台湾地区周边（台方通报）。",
+      "role": "「依法管控台岛及其附属岛屿」；厦金海域常态执法巡查，维护两岸渔民权益（海警发言人原话）；与军队演训同步布势。",
+      "deploy": "海警船艇母港与泊位未公布。2024-02 起厦金海域巡查常态化；2025-04 在东引、乌丘附近；2025-12-29 扩展到台岛周边邻近海域与马祖、乌丘。",
+      "change": "2013 年整合为中国海警局 → 2018-07 划归武警 → 2021-02 海警法施行 → 2024-02 厦金常态化 → 2025-12 台岛周边综合执法巡查。",
+      "conf": "confirmed",
+      "src": "新华网 2025-12-29 / 2026-11-30 / 联合早报 2026-06-29",
+      "url": "http://www.news.cn/politics/20251229/2483f95bf6524958a23f7ee113bf3480/c.html",
+      "img": "pla-ca"
+    },
+    {
+      "id": "support-ad",
+      "kind": "无人与保障",
+      "name": "机场与海岸防空：红旗-9、红旗-16/17 与 S-300",
+      "prov": "沿海各省",
+      "city": "（不公布）",
+      "parent": "空军地导旅 / 陆军防空旅 / 海军",
+      "units": [
+        "战区空军约 6 个地导旅、5 个雷达旅、6 个独立场站（知乎整理）",
+        "陆军集团军防空旅"
+      ],
+      "weapons": [
+        "红旗-9",
+        "红旗-16",
+        "红旗-17",
+        "S-300"
+      ],
+      "weaponNote": "MIAS 2022：前沿加固机场周边通常有红旗-9 与 S-300；陆军 73 集团军第 14 旅 2021 年授装红旗-17。",
+      "role": "保护机场、港口与集结区，构成战区一体化防空网。",
+      "deploy": "具体部署未公布，也无可靠开放资料到营一级。",
+      "change": "2022 年底 72 集团军防空旅被远火旅取代，说明陆军把「防空」的一部分让位于「远程精确火力」。",
+      "conf": "unverified",
+      "src": "知乎 / MIAS 2022（The Aviationist）/ 腾讯新闻 2021",
+      "url": "https://theaviationist.com/2025/09/17/china-j-6-drone-conversion/",
+      "img": "pla7-hq16"
+    }
+  ],
+  "weaponIndex": [
+    {
+      "tag": "05 式两栖车族",
+      "ids": [
+        "navy-mc",
+        "army-hangzhou",
+        "army-zhangzhou",
+        "army-training",
+        "army-newforce"
+      ]
+    },
+    {
+      "tag": "歼-16",
+      "ids": [
+        "af-jiaxing",
+        "af-chongming",
+        "af-jianqiao",
+        "af-nanchang",
+        "af-longtian"
+      ]
+    },
+    {
+      "tag": "歼-20",
+      "ids": [
+        "af-wuhu",
+        "af-changxing",
+        "af-wuyishan",
+        "af-quzhou"
+      ]
+    },
+    {
+      "tag": "东风-17",
+      "ids": [
+        "rf-614",
+        "rf-615",
+        "rf-616"
+      ]
+    },
+    {
+      "tag": "歼-6W 无人机",
+      "ids": [
+        "af-longtian",
+        "af-huian",
+        "af-uav"
+      ]
+    },
+    {
+      "tag": "东风-11A",
+      "ids": [
+        "rf-614",
+        "rf-615"
+      ]
+    },
+    {
+      "tag": "东风-21A",
+      "ids": [
+        "rf-611",
+        "rf-612"
+      ]
+    },
+    {
+      "tag": "东风-26",
+      "ids": [
+        "rf-611",
+        "rf-617"
+      ]
+    },
+    {
+      "tag": "红旗-9",
+      "ids": [
+        "af-shuimen",
+        "support-ad"
+      ]
+    },
+    {
+      "tag": "歼-10",
+      "ids": [
+        "af-shuimen",
+        "af-zhangzhou"
+      ]
+    },
+    {
+      "tag": "歼轰-7A",
+      "ids": [
+        "af-jianqiao",
+        "af-yiwu"
+      ]
+    },
+    {
+      "tag": "空警-500",
+      "ids": [
+        "af-wuxi",
+        "af-jiujiang"
+      ]
+    },
+    {
+      "tag": "苏-30MKK",
+      "ids": [
+        "af-quzhou",
+        "af-shuimen"
+      ]
+    },
+    {
+      "tag": "无人机",
+      "ids": [
+        "rf-support",
+        "army-newforce"
+      ]
+    },
+    {
+      "tag": "PHL-03",
+      "ids": [
+        "army-coastal",
+        "army-lrf"
+      ]
+    },
+    {
+      "tag": "037II",
+      "ids": [
+        "navy-fujian"
+      ]
+    },
+    {
+      "tag": "039A/B 元级",
+      "ids": [
+        "navy-daxie"
+      ]
+    },
+    {
+      "tag": "052C",
+      "ids": [
+        "navy-zhoushan"
+      ]
+    },
+    {
+      "tag": "052D",
+      "ids": [
+        "navy-zhoushan"
+      ]
+    },
+    {
+      "tag": "054A",
+      "ids": [
+        "navy-fujian"
+      ]
+    },
+    {
+      "tag": "054A/056A",
+      "ids": [
+        "navy-zhoushan"
+      ]
+    },
+    {
+      "tag": "055",
+      "ids": [
+        "navy-zhoushan"
+      ]
+    },
+    {
+      "tag": "056A",
+      "ids": [
+        "navy-fujian"
+      ]
+    },
+    {
+      "tag": "071 型",
+      "ids": [
+        "navy-shanghai"
+      ]
+    },
+    {
+      "tag": "072 型",
+      "ids": [
+        "navy-shanghai"
+      ]
+    },
+    {
+      "tag": "075 型",
+      "ids": [
+        "navy-shanghai"
+      ]
+    },
+    {
+      "tag": "726 气垫艇",
+      "ids": [
+        "navy-shanghai"
+      ]
+    },
+    {
+      "tag": "903A 补给舰",
+      "ids": [
+        "navy-zhoushan"
+      ]
+    },
+    {
+      "tag": "岸防炮",
+      "ids": [
+        "army-coastal"
+      ]
+    },
+    {
+      "tag": "登陆舰艇",
+      "ids": [
+        "army-training"
+      ]
+    },
+    {
+      "tag": "登陆艇与船艇",
+      "ids": [
+        "army-coastal"
+      ]
+    },
+    {
+      "tag": "东风-15",
+      "ids": [
+        "rf-616"
+      ]
+    },
+    {
+      "tag": "东风-15B",
+      "ids": [
+        "rf-613"
+      ]
+    },
+    {
+      "tag": "东风-16",
+      "ids": [
+        "rf-617"
+      ]
+    },
+    {
+      "tag": "东风系列",
+      "ids": [
+        "rf-hq"
+      ]
+    },
+    {
+      "tag": "对抗训练装备",
+      "ids": [
+        "army-bases"
+      ]
+    },
+    {
+      "tag": "海警船",
+      "ids": [
+        "ccg-fujian"
+      ]
+    },
+    {
+      "tag": "轰-6H/6M",
+      "ids": [
+        "af-luhe"
+      ]
+    },
+    {
+      "tag": "轰-6K",
+      "ids": [
+        "af-anqing"
+      ]
+    },
+    {
+      "tag": "红旗-16",
+      "ids": [
+        "support-ad"
+      ]
+    },
+    {
+      "tag": "红旗-17",
+      "ids": [
+        "support-ad"
+      ]
+    },
+    {
+      "tag": "红旗-17AE",
+      "ids": [
+        "army-hangzhou"
+      ]
+    },
+    {
+      "tag": "机器狗与排爆机器人",
+      "ids": [
+        "army-newforce"
+      ]
+    },
+    {
+      "tag": "基洛级",
+      "ids": [
+        "navy-daxie"
+      ]
+    },
+    {
+      "tag": "歼-10AH",
+      "ids": [
+        "navair-feidong"
+      ]
+    },
+    {
+      "tag": "歼-10C",
+      "ids": [
+        "af-shantou"
+      ]
+    },
+    {
+      "tag": "歼-10S",
+      "ids": [
+        "af-shantou"
+      ]
+    },
+    {
+      "tag": "歼-11B",
+      "ids": [
+        "af-lianyungang"
+      ]
+    },
+    {
+      "tag": "歼-16D",
+      "ids": [
+        "af-quzhou"
+      ]
+    },
+    {
+      "tag": "歼-7",
+      "ids": [
+        "af-zhangzhou"
+      ]
+    },
+    {
+      "tag": "歼侦-8F",
+      "ids": [
+        "af-jiujiang"
+      ]
+    },
+    {
+      "tag": "空警-2000",
+      "ids": [
+        "af-wuxi"
+      ]
+    },
+    {
+      "tag": "轮式突击车",
+      "ids": [
+        "navy-mc"
+      ]
+    },
+    {
+      "tag": "气垫艇",
+      "ids": [
+        "army-training"
+      ]
+    },
+    {
+      "tag": "全舰队统管",
+      "ids": [
+        "navy-hq"
+      ]
+    },
+    {
+      "tag": "苏-30MK2",
+      "ids": [
+        "navair-feidong"
+      ]
+    },
+    {
+      "tag": "无人车",
+      "ids": [
+        "army-newforce"
+      ]
+    },
+    {
+      "tag": "无人侦察机",
+      "ids": [
+        "af-huian"
+      ]
+    },
+    {
+      "tag": "无侦-8",
+      "ids": [
+        "af-luhe"
+      ]
+    },
+    {
+      "tag": "型号未知",
+      "ids": [
+        "rf-618"
+      ]
+    },
+    {
+      "tag": "直升机",
+      "ids": [
+        "af-huian"
+      ]
+    },
+    {
+      "tag": "中小型执法艇",
+      "ids": [
+        "ccg-fujian"
+      ]
+    },
+    {
+      "tag": "PCL-181",
+      "ids": [
+        "army-lrf"
+      ]
+    },
+    {
+      "tag": "PCL-191",
+      "ids": [
+        "army-lrf"
+      ]
+    },
+    {
+      "tag": "PHL-81 火箭炮",
+      "ids": [
+        "army-coastal"
+      ]
+    },
+    {
+      "tag": "PLZ-05",
+      "ids": [
+        "army-coastal"
+      ]
+    },
+    {
+      "tag": "PLZ-07B",
+      "ids": [
+        "navy-mc"
+      ]
+    },
+    {
+      "tag": "S-300",
+      "ids": [
+        "support-ad"
+      ]
+    }
+  ],
+  "evolutionMatrix": [
+    {
+      "branch": "战区与联合指挥",
+      "color": "#94a3b8",
+      "cells": {
+        "e0": "南京军区：以陆军为主，军种按军区条块管理；演习多为「军种各练各的」。",
+        "e1": "2015-12-31 陆军领导机构、火箭军、战略支援部队成立；2016-02-01 东部战区成立，机关驻南京；陆军机关驻福州、海军驻宁波、空军驻南京。",
+        "e2": "2022-08 首次围绕台岛的全域联合行动；此后「演训常态化」。",
+        "e3": "2023-04「联合利剑-2023」；2024-05「联合利剑-2024A」无预警启动并涵盖外岛；2024-10「联合利剑-2024B」六个区域。",
+        "e4": "2025-04「海峡雷霆-2025A」；2025-12-29「正义使命-2025」五个演习区域并实弹，新增「外线立体慑阻」科目；2025-12 战区司令员更替。"
+      },
+      "takeaway": "从「军种各练各的」到联合参谋部统一布势，演训从年度科目变成接近月度的常态行动。"
+    },
+    {
+      "branch": "陆军",
+      "color": "#22c55e",
+      "cells": {
+        "e0": "南京军区 3 个集团军（第 1、12、31），师—团—营；东部沿海有 2 个两栖师与 1 个两栖旅（TRADOC）。",
+        "e1": "2017-04：18 个集团军调整为 13 个，东部为 71/72/73；各集团军约 6 个合成旅 + 6 个兵种旅；4 个海防旅（301–304）；两栖师改编为两栖合成旅；2018-09 工化旅拆分。",
+        "e2": "2021：73 集团军第 14 旅换装 05 式两栖车；2022 年底 72 集团军防空旅撤销、新编远程火箭炮兵第 1 旅与无人侦察机第 137 旅（台湾学者开源分析）。",
+        "e3": "2023-01：73 集团军炮兵旅换装 PCL-191；2024-08 国防部网刊出 73 集团军某旅合成一营报道：用「模拟海上装卸载平台」利用潮汐涨落与浪涌训练战车上舰，驾驶员培养周期大幅缩短，并研发无人车做破障与侦察；2025-01 央视：该旅「新质课目联训联考」占比大幅提升。",
+        "e4": "2025-04 陆军远程火力首次在东海对模拟目标实弹；2025-12 再次实弹；2026-05 解放军报：73 集团军某旅组建无人装备集训队，首次 10 余台无人机、无人艇、机器狗、排爆机器人混合编组，暴露信号干扰与航线冲突后改进；2026-07「机器狼」无人战车参与抢滩演练；2026-10 73 集团军陆航海岛起降训练；2026-11 人民网：某合成营由装步营转型、新建「合成训练场」。"
+      },
+      "takeaway": "由「师团 + 重装」变为「旅营 + 模块」，并把一部分防空编制让位给远程精确火力与无人系统。"
+    },
+    {
+      "branch": "海军",
+      "color": "#38bdf8",
+      "cells": {
+        "e0": "东海舰队：机关在宁波，三个基地（上海、舟山、福建）；2016 年前后驱逐舰约 8 艘（4 艘现代级 + 4 艘 052C）。",
+        "e1": "2016 年以舰队机关为基础改称东部战区海军；071 型 988（2016）、980（2018）入列；054A、056A 批量列装；052D 154（2017）、155（2018）入列。",
+        "e2": "075 型 32 广西（2021）、33 安徽（2022）；071 型 986（2020）；052D 156（2020）、157（2022）；山东舰 2019-12 入列。",
+        "e3": "山东舰 2023-04 首次参加围台演习；辽宁舰 2024-10 参加「联合利剑-2024B」。",
+        "e4": "福建舰 2025-11-05 在三亚入列（不属东部战区常驻）；2025-12 075 型海南舰首次参加环台演习；2026-03 055 型 109、110 在东部战区海军亮相；052D 158（2025）、159（2026）；076 型四川舰 2026-10 首次弹射起降无人机。"
+      },
+      "takeaway": "舰艇「大型化」：驱逐舰增至约 21 艘，055 与 075 进入序列，航母由「参演」逐步常态化。"
+    },
+    {
+      "branch": "海军陆战队",
+      "color": "#06b6d4",
+      "cells": {
+        "e0": "仅 2 个旅（第 1、164 旅），均在南海舰队。",
+        "e1": "2017 年起扩编到 8 个旅：东部战区海军设第 3 旅（晋江）、第 4 旅（揭阳）；约 2 万人由陆军转隶；取消团一级，旅直接指挥合成营。",
+        "e2": "新旅换装 ZBD-05/ZTD-05、PLZ-07 与轮式突击车。",
+        "e3": "2023-01 另有 3 个陆军旅转隶陆战队（不在东部战区）。",
+        "e4": "2025-12-30 东部战区在台岛以东组织两栖攻击舰编队、驱护舰编队、无人机开展「立体投送、精兵破袭、夺控要港」等科目（新华网）。"
+      },
+      "takeaway": "从南海「小而精」的 2 个旅变为覆盖北、东、南三个方向的 8 个旅体系。"
+    },
+    {
+      "branch": "空军",
+      "color": "#a78bfa",
+      "cells": {
+        "e0": "师—团；主力为歼-7、歼-11、苏-30MKK 与歼轰-7；福建沿海以 2000 年代机型为主。",
+        "e1": "2016 年战区空军成立；2017-07 起歼-16 列装（杜凤瑞大队）；师团改旅，设上海、福州两个基地；2019 年第 9 旅整建制换装歼-20。",
+        "e2": "2020-02 起福建沿海一线机场（龙田、惠安、漳州等）大规模加固与扩建；MIAS 2022 估计歼-6W 无人机约 580 架（全国）。",
+        "e3": "2023 年第 41 旅（武夷山）换装歼-20；2024-05 联合利剑-2024A 起歼-20/歼-16 公开参演；2024-10 挂载实弹的轰-6K 协同航母。",
+        "e4": "2025-09 长春航展展出歼-6 无人机；2026-02 Mitchell Institute 称福建与广东共 6 个机场、200 架以上；2026-05 外媒称第 41 旅升级到歼-20A。"
+      },
+      "takeaway": "从「机型更替」变成「有人机 + 无人机 + 加固机场」的体系化部署。"
+    },
+    {
+      "branch": "火箭军",
+      "color": "#f43f5e",
+      "cells": {
+        "e0": "第二炮兵第 52 基地（驻黄山），下辖旅番号 8xx 系列（社交媒体整理 807、811、815、817、818、819 等，待核实）。",
+        "e1": "2015-12-31 火箭军成立；2017-04-18 第 52 基地调整组建为第 61 基地；旅改称 611–617；2018-08 起 614 旅向东风-17 换装。",
+        "e2": "2020 年前后新增 618 旅（个别研究者）与 616 旅新营区；2021 年起 611 旅接入东风-26。",
+        "e3": "2023 年 611 旅扩建开工；2023-07 火箭军领导调整；2024-10 习近平视察火箭军某旅；美国防部称东风-26 发射车约 250 具。",
+        "e4": "NYT 2025-09：611 旅基地面积约翻倍、新增约 36 个发射平台；616 旅为东风-17 做准备；火箭军弹药总量约 3,500 枚（美方估计，NYT 转引）。"
+      },
+      "takeaway": "由短程为主向「短程 + 高超声速 + 中程」混合换装，旅级基地重建扩建。"
+    },
+    {
+      "branch": "海警",
+      "color": "#f59e0b",
+      "cells": {
+        "e0": "2013 年整合为中国海警局，由国家海洋局管理。",
+        "e1": "2018-07 海警队伍整体划归武警部队；东部战区辖区内由浙江、福建、上海、江苏海警局承担。",
+        "e2": "2021-02-01《海警法》施行。",
+        "e3": "2024-02 起在厦金海域常态化执法巡查（2026-06、2026-11 仍有「常态执法巡查」通报）。",
+        "e4": "2025-04 海警编队在台岛周边开展查证识别、警告驱离、拦截扣押等执法科目，福建海警在东引、乌丘附近巡查；2025-12-29 海警东海分局称福建海警位台岛周边邻近海域及马祖、乌丘附近海域综合执法巡查，「按一个中国原则依法管控台岛及其附属岛屿」，同日发布主题海报《巡控》。"
+      },
+      "takeaway": "从维权执法力量变为与军队「同步布势」的联合封控与查证识别力量。"
+    },
+    {
+      "branch": "信息·联勤",
+      "color": "#64748b",
+      "cells": {
+        "e0": "总参、总装备部等「四总部」承担情报、技侦、电子对抗、网络与通信。",
+        "e1": "2015-12-31 战略支援部队成立；2016 联勤保障部队成立，无锡联勤保障中心服务东部战区；战区联合作战指挥中心形成。",
+        "e2": "战区陆军设情报侦察、信息保障、电子对抗各第 1 旅（驻福建、江苏）。",
+        "e3": "2024-04-19 战略支援部队撤销，成立信息支援部队，并设军事航天部队、网络空间部队；国防部称形成陆海空火箭军四军种与四个独立兵种的新结构。",
+        "e4": "2025-09-03 纪念抗战胜利 80 周年阅兵中信息支援部队首次公开亮相；2025-05 宣布组建信息支援部队工程大学；2026-01-01 起各兵种佩戴各自兵种军旗臂章。"
+      },
+      "takeaway": "把「一个战略支援军种」拆成航天、网络、信息支援三个直属兵种，各自对接战区需求。"
+    }
+  ],
+  "evolutionCompare": [
+    {
+      "item": "战区陆军集团军",
+      "before": "3 个（第 1、12、31 集团军，南京军区）",
+      "after": "3 个（第 71、72、73 集团军）",
+      "note": "数量不变，但「师—团」变为「旅—营」，每个集团军约 6 个合成旅 + 6 个兵种旅。",
+      "conf": "confirmed",
+      "src": "国防部 2017-04 / 英文维基 ETC",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Theater_Command"
+    },
+    {
+      "item": "陆军两栖力量",
+      "before": "2 个两栖师 + 1 个两栖旅",
+      "after": "4 个两栖合成旅（东部战区）+ 2 个（南部战区）",
+      "note": "每旅约 5,000 人、400 余辆车、24 个合成营（全军 6 个旅合计）。",
+      "conf": "reported",
+      "src": "TRADOC 2025-07 / USNWC",
+      "url": "https://digital-commons.usnwc.edu/cgi/viewcontent.cgi?article=1019&context=cmsi-maritime-reports"
+    },
+    {
+      "item": "海军陆战队",
+      "before": "2 个旅，约 1.2 万人（南海）",
+      "after": "8 个旅，东部战区海军有第 3、4 旅",
+      "note": "美方估算总兵力约 3–4 万；各数字均非中国政府公布。",
+      "conf": "reported",
+      "src": "中文维基 / 美国《中国简报》（经新浪）",
+      "url": "https://mil.news.sina.com.cn/china/2019-02-12/doc-ihqfskcp4563611.shtml"
+    },
+    {
+      "item": "陆军海防旅",
+      "before": "多个海防师、旅、团",
+      "after": "4 个（301–304）",
+      "note": "全军 8 个海防旅，东部战区占一半。",
+      "conf": "reported",
+      "src": "知乎 2025-07 / 中文维基",
+      "url": "https://www.zhihu.com/question/1930396627140605576/answer/1932051635145798127"
+    },
+    {
+      "item": "东部战区海军驱逐舰",
+      "before": "约 8 艘（2016 年前后）",
+      "after": "约 21 艘（2026 年维基口径）",
+      "note": "增长主要来自 052D（154–159 与 3 支队五艘）与 055（109、110）。",
+      "conf": "unverified",
+      "src": "旧版资料 / 中文维基 2026-07",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E4%B8%9C%E9%83%A8%E6%88%98%E5%8C%BA%E6%B5%B7%E5%86%9B"
+    },
+    {
+      "item": "055 型驱逐舰",
+      "before": "0",
+      "after": "2（109 东莞、110 安庆）",
+      "note": "此前 8 艘首批 055 全部在北海与南海舰队。",
+      "conf": "confirmed",
+      "src": "联合早报 2026-03 / 央视",
+      "url": ""
+    },
+    {
+      "item": "两栖攻击舰",
+      "before": "0",
+      "after": "075 型 2–3 艘（隶属各资料不一）",
+      "note": "2021 年首舰入列；2025-12 海南舰首次参加环台演习。",
+      "conf": "reported",
+      "src": "中文维基 / 央视",
+      "url": ""
+    },
+    {
+      "item": "航母参与围台演习",
+      "before": "无",
+      "after": "山东舰（2023-04、2025-04）、辽宁舰（2024-10）参演；福建舰 2025-11 入列",
+      "note": "航母不属东部战区海军常驻。",
+      "conf": "confirmed",
+      "src": "东部战区 / 国防部网 / 央视",
+      "url": ""
+    },
+    {
+      "item": "空军第五代机旅",
+      "before": "0",
+      "after": "歼-20 至少 3 个旅（第 8、9、41 旅）",
+      "note": "第 9 旅 2019 年整建制；41 旅 2023 年；社区估计东部战区歼-20 数十至百余架，非官方数字。",
+      "conf": "reported",
+      "src": "央视 / 知乎 2025-12 / MWM",
+      "url": "https://zhuanlan.zhihu.com/p/1914354560249624328"
+    },
+    {
+      "item": "歼-16 旅",
+      "before": "0",
+      "after": "约 4 个（7、40、78、83 旅，83 旅来源不一）",
+      "note": "2017-07 起列装。",
+      "conf": "reported",
+      "src": "中文维基 / 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1914354560249624328"
+    },
+    {
+      "item": "沿海一线机场加固",
+      "before": "2020 年前后少量",
+      "after": "龙田、惠安、漳州、水门、汕头等持续扩建",
+      "note": "Heritage 判断存在福建/广东「前沿环」；MIAS、日本防研所用卫星影像佐证。",
+      "conf": "reported",
+      "src": "Heritage / MIAS / 日本防研所",
+      "url": "https://www.heritage.org/tidalwave/appendices/appendix-e-plaaf-top-tier-bases-taiwan-contingency"
+    },
+    {
+      "item": "歼-6 改装无人机",
+      "before": "试验",
+      "after": "福建与广东 6 个机场，200 架以上（外界估算）",
+      "note": "全国改装 500 架以上；2025-09 长春航展公开展示。",
+      "conf": "reported",
+      "src": "Mitchell Institute / Reuters 2026-03-27",
+      "url": "https://www.reuters.com/world/china/china-stations-jets-turned-drones-bases-near-taiwan-strait-report-says-2026-03-27/"
+    },
+    {
+      "item": "火箭军第 61 基地",
+      "before": "第 52 基地，旅番号 8xx",
+      "after": "第 61 基地，611–617 旅（另有 618 说法）",
+      "note": "2017-04-18 调整组建；各旅换装与新营区建设仍在进行。",
+      "conf": "reported",
+      "src": "中文维基 / CASI",
+      "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B%E7%81%AB%E7%AE%AD%E5%86%9B%E7%AC%AC%E5%85%AD%E5%8D%81%E4%B8%80%E5%9F%BA%E5%9C%B0"
+    },
+    {
+      "item": "东风-26 发射车（全军）",
+      "before": "18 具（2018）",
+      "after": "约 250 具（2024，美国防部估计）",
+      "note": "FAS：分属 7 个旅，第 8 个在建；其中第 611 旅属东部战区。",
+      "conf": "reported",
+      "src": "FAS 2025 / Janes 2025-01",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00963402.2025.2467011"
+    },
+    {
+      "item": "信息与航天",
+      "before": "总参、总装备部下属各局",
+      "after": "军事航天部队、网络空间部队、信息支援部队三个直属兵种",
+      "note": "2024-04-19 撤销战略支援部队；联勤保障部队为第四个独立兵种。",
+      "conf": "confirmed",
+      "src": "国防部 2024-04-19 专题记者会 / Jamestown",
+      "url": "https://jamestown.org/a-disturbance-in-the-force-the-reorganization-of-peoples-liberation-army-command-and-elimination-of-chinas-strategic-support-force/"
+    }
+  ],
+  "adizByYear": [
+    {
+      "year": "2020",
+      "n": 170,
+      "note": "9–12 月（台方自 2020-09 起公布）"
+    },
+    {
+      "year": "2021",
+      "n": 972,
+      "note": ""
+    },
+    {
+      "year": "2022",
+      "n": 1738,
+      "note": "含 2022-08 围台"
+    },
+    {
+      "year": "2023",
+      "n": 1703,
+      "note": "含 2023-04 联合利剑"
+    },
+    {
+      "year": "2024",
+      "n": 3075,
+      "note": "含联合利剑-2024A/B"
+    },
+    {
+      "year": "2025",
+      "n": 3762,
+      "note": "CSIS 记 3,764；含 2025-04、2025-12 两次大型演训"
+    }
+  ],
+  "adizNote": "数据来自台湾地区防务部门每日通报的统计（globalmilitary.net 汇总，CSIS ChinaPower 2026-05 记 2025 年 3,764 架次）。口径不同：另有统计把 2024 年计为 3,615 架次（Janes 转引，含进入「识别区」的全部架次）。该「识别区」是台方自划，范围包含大陆沿海大片区域；中国政府不承认所谓「海峡中线」与「台湾防空识别区」。2026-07，国防部发言人被问及台方称上半年 1,334 架次军机军舰、为三年来最低时，答称「解放军在相关海空域活动天经地义，什么时间、怎么组织都自有安排」。",
+  "opsFocus": [
+    {
+      "name": "联合利剑-2023",
+      "date": "2023-04-08 至 04-10",
+      "official": "针对性展开突击「敌」疏泊舰船、海上封锁等行动演练（知乎评论整理，非发言人原文）。",
+      "scale": "山东舰首次参演；台方通报 2023-04-10 单日军机 54 架次（globalmilitary 统计的当年峰值）。",
+      "officialView": "知乎评论员称该次想定较简单，「点状防御、面状威慑」；2024 年起转为军事与民事管控分开实施。",
+      "outsideView": "外界认为解放军首次把「封控」作为主科目。",
+      "url": "https://www.zhihu.com/question/1988889061109228815"
+    },
+    {
+      "name": "联合利剑-2024A",
+      "date": "2024-05-23 至 05-24",
+      "official": "重点演练联合海空战备警巡、联合夺取战场综合控制权、联合精打要害目标等科目，舰机抵近台岛周边战巡，岛链内外一体联动，检验战区部队联合作战实战能力（东部战区发言人李熹）。",
+      "scale": "CSIS：两天合计 46 艘解放军舰艇；台方统计军机 49 架次进入识别区（5-23 当日，Janes）。",
+      "officialView": "观察者网评论员晨枫：这一阶段「打封结合、直接登陆是关键时候的补刀」。",
+      "outsideView": "外界称首次把金门、马祖、乌丘、东引等外岛一并纳入演习区域。",
+      "url": "https://www.bilibili.com/video/BV1Gf421d7pJ/"
+    },
+    {
+      "name": "联合利剑-2024B",
+      "date": "2024-10-14",
+      "official": "重点演练海空战备警巡、要港要域封控、对海对陆打击、夺取综合制权等科目（东部战区）。",
+      "scale": "CSIS：153 架次（111 架次进入识别区）；全年台方统计单日峰值 111 架次（globalmilitary）。",
+      "officialView": "评论称六个演习区域直接面向台北、基隆、花莲、台南、高雄、台中，「针对性更强」。",
+      "outsideView": "辽宁舰航母编队首次参加；海警编队进入台岛东侧邻接区（台方称）。",
+      "url": "https://www.youtube.com/watch?v=Qj26drx5NEo"
+    },
+    {
+      "name": "海峡雷霆-2025A",
+      "date": "2025-04-01 至 04-02",
+      "official": "重点实施查证识别、警告驱离、拦截扣押等科目，检验部队区域管控、联合封控、精打要害能力；4-2 陆军在东海划定海域实施远程火力实弹射击，对重要港口、能源设施等模拟目标精确打击（东部战区发言人施毅）。",
+      "scale": "CSIS：两天 135 架次（68 架次进入识别区）、38 艘解放军舰艇；台方通报 4-1 至 4-2 六时：76 架次、15 艘舰、4 艘公务船。",
+      "officialView": "国防部发言人张晓刚：展示「强大的反制『台独』挑衅的能力，传递捍卫国家主权、安全和领土完整的决心和意志」。",
+      "outsideView": "晨枫（观察者网）：思路由「登为主、打为辅」转为「封为主、打登为辅」，启动门槛逐步降低；The Diplomat 认为这是「联合战备警巡」的扩展版。",
+      "url": "https://www.guancha.cn/ChenFeng3/2025_04_03_770771.shtml"
+    },
+    {
+      "name": "正义使命-2025",
+      "date": "2025-12-29 至 12-30",
+      "official": "组织陆军、海军、空军、火箭军等兵力，位台湾海峡、台岛北部、台岛西南、台岛东南、台岛以东，重点演练海空战备警巡、夺取综合制权、要港要域封控、外线立体慑阻等科目，舰机多向抵近台岛，诸军兵种联合突击（东部战区发言人施毅）；12-30 陆军实弹对台岛北部、南部相关海域远程联合火力突击（李熹）。",
+      "scale": "台方统计 12-29 单日 90 架次进入识别区（2025 年峰值，globalmilitary）；5 个演习区域在 12-29 公布。",
+      "officialView": "孟祥青（国防大学教授，观察者网/央视）：最突出亮点是「开局即开打」，释放三个信号：全时待战、随时由训转战、对分裂势力与外部干涉势力发出强烈警告。",
+      "outsideView": "知乎评论认为新增的「外线立体慑阻」意味联动北部战区、北海舰队；航警区域距台南鹅銮鼻、澎湖、彭佳屿不足 5 海里（评论员测算）。",
+      "url": "https://www.guancha.cn/military-affairs/2025_12_29_802012.shtml"
+    }
+  ],
+  "media": [
+    {
+      "id": "m-bili-jm25",
+      "kind": "官方视频",
+      "title": "东部战区开展「正义使命-2025」演习（视频合集，约 20 个短片）",
+      "platform": "哔哩哔哩 · 央视财经/央视军事",
+      "date": "2025-12-29",
+      "url": "https://www.bilibili.com/video/BV1ujvUBzEqo/",
+      "summary": "合集含：东部战区远程火力实弹射击（远箱火，1 分 06 秒）、「海军抵近慑压」、「联合破击海上节点」、「轰炸机编队袭打岛链外目标」、「远箱火模拟打击海马斯火箭炮」、「歼击机、轰炸机、无人机对陆机动目标打击」、「东部战区军舰位台岛以东实弹射击」等。",
+      "use": "可对照 2025-12-30 新华社文字稿，核对哪些兵种上镜：陆军远箱火、海军驱护舰、空军多机型、两栖攻击舰、无人机。",
+      "caution": "画面通常只标「某旅」「某机场」；本站未据画面推断具体驻地。",
+      "tags": [
+        "正义使命-2025",
+        "远箱火",
+        "轰-6",
+        "两栖攻击舰"
+      ]
+    },
+    {
+      "id": "m-bili-j20-2023",
+      "kind": "官方视频",
+      "title": "东部战区，数架歼-20出击！（华东某机场空战对抗训练）",
+      "platform": "哔哩哔哩 · 央视军事",
+      "date": "2023-01-07",
+      "url": "https://www.bilibili.com/video/BV1bg411s7o3/",
+      "stats": "播放 63.6 万 · 弹幕 495 · 点赞 2.37 万 · 投币 4,773",
+      "summary": "央视记者随东部战区歼-20 战机从「华东某机场」依次升空，开展空战对抗训练；页面相关视频含「东部战区火箭军，雷霆出击」「现场视频！多军种出动，全向围岛慑压」「钢铁洪流！中国陆战王牌一次堆满」。",
+      "use": "官方首次集中展示东部战区歼-20 日常训练，可与第 8、9 旅所在机场（长兴、芜湖）的公开资料对照。",
+      "caution": "「华东某机场」未点名；本站只引用页面文字。",
+      "tags": [
+        "歼-20",
+        "东部战区空军",
+        "空战对抗"
+      ]
+    },
+    {
+      "id": "m-bili-wanghai",
+      "kind": "官方视频",
+      "title": "东部战区，多架歼-20升空！「王海大队」整建制换装",
+      "platform": "哔哩哔哩 · 央视军事",
+      "date": "2024-02-14",
+      "url": "https://www.bilibili.com/video/BV1HH4y1E7Kg/",
+      "stats": "播放 5.6 万 · 点赞 5,225",
+      "summary": "页面自述：「王海大队」是空军首批列装歼-20 的作战部队，先后验证空战多个模块能力，首开超气象条件下执行作战任务的先例；如今不仅实现全员换装转型，还建立歼-20 飞行员培养模式，帮助多支部队完成新机改装和人才培养任务。",
+      "use": "与本站第 9 旅（芜湖）条目互证：该旅既是战备值班部队，也是歼-20 人才「母队」。",
+      "caution": "视频由总台记者拍摄，仅代表官方叙述。",
+      "tags": [
+        "歼-20",
+        "王海大队",
+        "整建制换装"
+      ]
+    },
+    {
+      "id": "m-bili-ja24",
+      "kind": "官方视频",
+      "title": "火箭军导弹起竖、数架轰炸机前出岛链、歼击机挂弹起飞！（联合利剑-2024A 第二天）",
+      "platform": "哔哩哔哩 · 央视军事",
+      "date": "2024-05-24",
+      "url": "https://www.bilibili.com/video/BV19r421j7mz/",
+      "stats": "播放 22.0 万 · 点赞 1.16 万 · 转发 358",
+      "summary": "页面文字：「数架轰炸机在歼击机编队的掩护下前出岛链，在台东外海建立多个打击阵位，协同海军舰船编队、机动岸导火力单元等，对重要目标实施模拟打击。」",
+      "use": "「机动岸导火力单元」是官方对岸基火力的少数公开提法，可与海防旅、火箭军旅条目对照。",
+      "caution": "未披露岸导型号与所属部队。",
+      "tags": [
+        "联合利剑-2024A",
+        "轰炸机",
+        "岸导",
+        "火箭军"
+      ]
+    },
+    {
+      "id": "m-bili-st25",
+      "kind": "官方视频",
+      "title": "「舰机多向抵近台岛」，东部战区发布！（海峡雷霆-2025A 合集 9 个短片）",
+      "platform": "哔哩哔哩 · 央视军事",
+      "date": "2025-04-01",
+      "url": "https://www.bilibili.com/video/BV1VbZsYVEqV/",
+      "stats": "合集播放 96.1 万 · 本集播放 10.6 万",
+      "summary": "合集含《降妖除魔》（1 分 53 秒动画）、《毁瘫》、《锁控》海报视频、「模拟打击台岛重要港口！东部战区远箱火实弹射击画面」（1 分 38 秒）、「航母编队，出动！」「现场视频！感受陆军火箭军远程打击时效度」等。",
+      "use": "演示东部战区「视频—海报—文字稿」三联发布的节奏；可用于研究官方如何向外部传达科目。",
+      "caution": "动画和海报属于宣传片，不是作战画面。台湾媒体与研究者对其政治含义有不同解读。",
+      "tags": [
+        "海峡雷霆-2025A",
+        "远箱火",
+        "宣传海报"
+      ]
+    },
+    {
+      "id": "m-bili-xinhua-ja24",
+      "kind": "官方视频",
+      "title": "新华社消息｜东部战区位台岛周边开展「联合利剑-2024A」演习",
+      "platform": "哔哩哔哩 · 新华社",
+      "date": "2024-05-23",
+      "url": "https://www.bilibili.com/video/BV1Gf421d7pJ/",
+      "summary": "发言人李熹海军大校原文：5 月 23 日至 24 日东部战区组织陆海空火箭军等兵力位台岛周边开展演习，重点演练联合海空战备警巡、联合夺取战场综合控制权、联合精打要害目标；另附「进！围！锁！」模拟动画。",
+      "use": "本站「十年演变 · 历次演训」表的官方科目文字即取自此类原文。",
+      "caution": "—",
+      "tags": [
+        "联合利剑-2024A",
+        "发言人通报"
+      ]
+    },
+    {
+      "id": "m-yt-st25",
+      "kind": "官方视频",
+      "title": "PLA launches 'Strait Thunder-2025A' exercises in middle, southern areas of Taiwan Straits",
+      "platform": "YouTube",
+      "date": "2025-04-02",
+      "url": "https://www.youtube.com/watch?v=MPySPvaMpqU",
+      "summary": "页面简介：东部战区周三在台湾海峡中部与南部开展「海峡雷霆-2025A」演习。",
+      "use": "英文视频的官方素材，便于核对海外媒体引用的画面（PCL-191 实弹等）。",
+      "caution": "仅检索到简介，未观看画面。",
+      "tags": [
+        "海峡雷霆-2025A",
+        "英文视频"
+      ]
+    },
+    {
+      "id": "m-guancha-jm25",
+      "kind": "官媒与评论",
+      "title": "专家解读：此次演习最突出亮点是「开局即开打」，释放了三个重要信号",
+      "platform": "观察者网 / 央视新闻客户端",
+      "date": "2025-12-29",
+      "url": "https://www.guancha.cn/military-affairs/2025_12_29_802012.shtml",
+      "summary": "孟祥青（国防大学教授）解读：5 个演习区域位于台岛「生死线」上，北侧两个覆盖基隆港外海，南侧两个覆盖高雄、左营海空域；东部区域用于「阻止外部势力干预」；明确强调「实弹射击」；三个信号是全时待战、随时由训转战、对分裂势力和外部干涉势力的警告。同文回顾演习代号：联合利剑 = 联合 + 利剑，海峡雷霆 = 雷霆之怒，正义使命 = 惩戒 + 遏美。",
+      "use": "了解中国官方评论界对演习目的与代号含义的解释。",
+      "caution": "属专家评论，不等同发言人表述。",
+      "tags": [
+        "正义使命-2025",
+        "演习代号",
+        "评论"
+      ]
+    },
+    {
+      "id": "m-guancha-chenfeng",
+      "kind": "官媒与评论",
+      "title": "晨枫：从「联合利剑」到「海峡雷霆」，军事解决台海问题的思路变了",
+      "platform": "观察者网",
+      "date": "2025-04-03",
+      "url": "https://www.guancha.cn/ChenFeng3/2025_04_03_770771.shtml",
+      "summary": "作者提出「登、打、封」三条思路：2022-08 偏「登为主、打为辅」，2024 年联合利剑偏「打封结合、登陆补刀」，2025-04 海峡雷霆偏「封为主、打登为辅」，启动门槛逐步降低；并提到栈桥式登陆平台、071/075 等两栖装备「已经实用化」。",
+      "use": "本站「十年演变」页的「登 / 打 / 封」框架出处。",
+      "caution": "个人评论，非官方；对「敌」包含美日台的说法是作者表述。",
+      "tags": [
+        "海峡雷霆-2025A",
+        "登打封",
+        "评论"
+      ]
+    },
+    {
+      "id": "m-zhihu-codename",
+      "kind": "官媒与评论",
+      "title": "东部战区开展「正义使命-2025」演习，如何解读演习代号名称的变化？",
+      "platform": "知乎",
+      "date": "2025-12-28",
+      "url": "https://www.zhihu.com/question/1988889061109228815",
+      "summary": "回答把 2023–2025 年的科目逐次对照：联合利剑-2023「突击疏泊舰船、海上封锁」→ 2024A「联合精打要害目标」→ 2024B「要港要域封控」→ 海峡雷霆「查证识别、警告驱离、拦截扣押」→ 正义使命「外线立体慑阻」；并测算航警区域与海岸线距离（鹅銮鼻、澎湖、彭佳屿不足 5 海里）。",
+      "use": "科目演变的逐字对照素材，配合本站 EVO_OPS 表。",
+      "caution": "民间回答；5 海里与「20 分钟火力准备」等推算为作者自述，未经官方确认。",
+      "tags": [
+        "演习代号",
+        "科目演变",
+        "外线立体慑阻"
+      ]
+    },
+    {
+      "id": "m-xinhua-1231",
+      "kind": "官媒与评论",
+      "title": "东部战区军演，「越海杀器」震撼出鞘（远箱火与海报《正义之锤》《正义之马》）",
+      "platform": "新华网 / 环球时报",
+      "date": "2025-12-31",
+      "url": "http://www.news.cn/milpro/20251231/7a9ea6caac034f9d829a63b182babac0/c.html",
+      "summary": "12-30 东部战区陆军多支远箱火分队多路快速机动至预定阵地，对台岛南部相关海域实弹射击；文章概括远箱火五大特点：射程远（数百公里）、精度高（具备制导）、火力猛（一次齐射数十枚）、机动快（停下就打、打完就走）、造价低（可大批量生产）。另述两栖攻击舰编队在台岛以东海域「立体投送、精兵破袭、夺控要港」，以及第三、第四张主题海报。",
+      "use": "官方口径下对远箱火的性能与用途表述；与本站「陆军远程火力」条目互证。",
+      "caution": "「数百公里」「米级」等为军媒与评论员说法，射程与精度数字官方未公布。",
+      "tags": [
+        "远箱火",
+        "正义使命-2025",
+        "两栖攻击舰"
+      ]
+    },
+    {
+      "id": "m-mnd-73-amph",
+      "kind": "官媒与评论",
+      "title": "「两栖尖刀」向海跨越——来自第七十三集团军某旅合成一营的观察报告",
+      "platform": "国防部网 / 解放军报",
+      "date": "2024-08-28",
+      "url": "http://www.mod.gov.cn/gfbw/wzll/16333912.html",
+      "summary": "报道战车海上装载训练：以往配合训练的海军舰艇有时会因执行任务「缺席」，加上天候海况不理想，训练质效不高，该营探索建造了能利用潮汐涨落和浪涌起伏的模拟海上装卸载平台，缩短驾驶员培养周期；营里还与院校专家共同研发集机动、侦察于一体的无人车，用于前出破障。",
+      "use": "了解陆军两栖合成营的日常训练方式与「训法创新」的官方叙述。",
+      "caution": "不披露番号与驻地；文中「训法创新」是官方叙述，不能据此推断实际能力。",
+      "tags": [
+        "73集团军",
+        "合成营",
+        "模拟装卸载平台",
+        "无人车"
+      ]
+    },
+    {
+      "id": "m-cctv-73-newforce",
+      "kind": "官媒与评论",
+      "title": "新春走军营｜第73集团军某旅新质课目联训联考「唱主角」",
+      "platform": "央视网 / 中国军网",
+      "date": "2025-01-21",
+      "url": "https://military.cctv.cn/2025/01/21/ARTI7zq0PamdgqYeSnQGDpIS250121.shtml",
+      "summary": "页面称：某新型侦察无人机飞抵前沿阵地，将战场态势实时回传指挥所、引导炮兵实施火力打击；蓝方新型靶机与地面防空分队对抗；该旅新年度军事训练计划中，新质作战力量联训联考占比大幅提升；合成营实兵对抗中侦察分队利用无人机与无人侦察车立体侦察。",
+      "use": "展示近两年陆军旅「无人侦察 + 炮兵 + 防空」的联训方式，对应本站远火与无人侦察机旅条目。",
+      "caution": "「新质作战力量」为军方用语；具体型号与数量未公布。",
+      "tags": [
+        "73集团军",
+        "无人机",
+        "新质作战力量"
+      ]
+    },
+    {
+      "id": "m-81-73-unmanned",
+      "kind": "官媒与评论",
+      "title": "第73集团军某旅探索优化新质战斗力生成路径——「老飞手」重修无人装备课",
+      "platform": "中国军网 · 解放军报",
+      "date": "2026-05-07",
+      "url": "http://www.81.cn/yw_208727/16459090.html",
+      "summary": "闽南山地训练场：无人机、机器狗、排爆机器人协同开辟通路；几个月前首次 10 余台无人装备混合编组演练，出现无人机任务区重叠、无人艇航线交叉、数据无法同步、信号「打架」等问题；该旅组建无人装备集训队、为每型装备划分专属与备用信号通道，并开展有人无人协同战法研练。",
+      "use": "难得的官方「自曝问题」叙述：反映无人装备从单装到体系联动仍在磨合；与十年演变矩阵中的「无人化」互证。",
+      "caution": "官方叙述；未涉及编成数量与驻地。",
+      "tags": [
+        "73集团军",
+        "无人装备",
+        "有人无人协同"
+      ]
+    },
+    {
+      "id": "m-people-combined-bn",
+      "kind": "官媒与评论",
+      "title": "合成营有了「合成训练场」",
+      "platform": "人民网",
+      "date": "2026-11-28",
+      "url": "http://military.people.com.cn/n1/2026/1128/c1011-40842097.html",
+      "summary": "某合成营营长回忆：「前些年，随着军队规模结构和力量编成改革深入推进，该营由装步营转型为合成营」，「虽然只有名称上的两字之变，但部队作战理念和建设模式大不相同」；该旅把互不连通的七八块场地拼成一站式综合训练场，按指挥、突击、保障三条动线设计，投入使用后打通 10 余个体系协同堵点。",
+      "use": "解释「合成营」这一 2017 年编成改革的基本单元如何落地到训练场与训练方式。",
+      "caution": "未披露部队番号；是官方叙述。",
+      "tags": [
+        "合成营",
+        "编成改革",
+        "训练场"
+      ]
+    },
+    {
+      "id": "m-ccg-1130",
+      "kind": "官媒与评论",
+      "title": "福建海警位金门附近海域依法开展常态执法巡查",
+      "platform": "新华网 / 中国海警局微信公众号",
+      "date": "2026-11-30",
+      "url": "http://www.news.cn/politics/20261130/ad9a6bdc94244e739e02888f28a95229/c.html",
+      "summary": "中国海警局东海分局新闻发言人朱安庆通报：11 月以来福建海警组织舰艇编队位金门附近海域依法开展常态执法巡查，「持续强化相关海域管控力度」。联合早报 2026-06-29 另载台方通报：4 艘海警船分两组进入其所谓金门「限制水域」。",
+      "use": "海警从「个案执法」转为「常态巡查」的最新官方措辞；与东部战区演训的同步发布节奏对照。",
+      "caution": "「限制水域」为台方用语，中国政府不接受。",
+      "tags": [
+        "福建海警",
+        "金门",
+        "常态巡查"
+      ]
+    },
+    {
+      "id": "m-ccg-1229",
+      "kind": "官媒与评论",
+      "title": "福建海警位台岛周边邻近海域及马祖、乌丘附近海域开展综合执法巡查",
+      "platform": "新华网 / 中国海警局微信公众号",
+      "date": "2025-12-29",
+      "url": "http://www.news.cn/politics/20251229/2483f95bf6524958a23f7ee113bf3480/c.html",
+      "summary": "与「正义使命-2025」同日发布，称「这是按一个中国原则依法管控台岛及其附属岛屿的实际行动」；海警局同日发布主题海报《巡控》。",
+      "use": "海警与军队演训同步布势的官方证据；表述从「巡查」扩展到「管控台岛及其附属岛屿」。",
+      "caution": "—",
+      "tags": [
+        "福建海警",
+        "正义使命-2025",
+        "巡控"
+      ]
+    },
+    {
+      "id": "m-nids-rmr0606",
+      "kind": "智库与学术",
+      "title": "中国におけるロケット軍建設 シリーズ②：東部戦区の組織編成及び部隊所在地について（R6-06）",
+      "platform": "日本防卫省防卫研究所",
+      "date": "2024-11-07",
+      "url": "https://www.mod.go.jp/asdf/meguro/center/document/RMR0606.pdf",
+      "summary": "把第 61 基地 611–617 旅逐旅列出县市级驻地，并用央视 2022-08-04 的画面比对旅驻地与发射场：宁德使用场地与 613 旅东风-15B、617 旅驻地驶出的东风-26 发射车；614 旅自 2018-08 起由东风-11A 向东风-17 换装；训练团在衢州江山。",
+      "use": "把「官方画面 → 开源比对 → 驻地推断」的方法链写得最清楚的一份公开文件；本站火箭军旅条目大量引用。",
+      "caution": "日方研究，结论是研判；617 旅装备与中文维基的东风-16 说法矛盾，本站并列。",
+      "tags": [
+        "火箭军",
+        "第61基地",
+        "东风-26",
+        "开源情报"
+      ]
+    },
+    {
+      "id": "m-nids-425",
+      "kind": "智库与学术",
+      "title": "Satellite Imagery Suggests a New Operational Concept for China's Airpower（Commentary No. 425）",
+      "platform": "日本防卫研究所",
+      "date": "2026-03-17",
+      "url": "https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary425e.pdf",
+      "summary": "用卫星影像分析福建海峡沿岸机场（龙田等）：2020-02 起新增加固机库、弹药库与监视设施并大幅扩大机坪；歼-16 与歼-6 同机坪停放，推测各自承担不同任务；后方内陆机场集中大量老旧歼-6，形成「集散—前沿」补给关系。",
+      "use": "解释前沿机场为何同时出现新机与老机，以及歼-6W 无人机的部署逻辑。",
+      "caution": "日方研判，非官方；原文把龙田归入漳州，实际在福州福清，本站按福清记录。",
+      "tags": [
+        "龙田",
+        "歼-6W",
+        "加固机库",
+        "卫星影像"
+      ]
+    },
+    {
+      "id": "m-heritage",
+      "kind": "智库与学术",
+      "title": "Appendix E: PLAAF Top-Tier Bases for Taiwan Contingency",
+      "platform": "The Heritage Foundation",
+      "date": "2026-01",
+      "url": "https://www.heritage.org/tidalwave/appendices/appendix-e-plaaf-top-tier-bases-taiwan-contingency",
+      "summary": "把东部、南部、北部战区 21 个空军基地列为「台湾情景下的第一梯队基地」：福建与粤东前沿环（龙田、惠安、水门、漳州、汕头）、纵深歼-20/歼-16 枢纽（芜湖、长兴、衢州、武夷山、南昌、嘉兴、杭州）与北部战区后备；逐个列出旅、机型、跑道长度。",
+      "use": "本站空军机场条目的主要英文来源之一。",
+      "caution": "美方保守派智库报告，用语带假设情景，不代表中国政府；机型有若干与中文维基不一致。",
+      "tags": [
+        "空军基地",
+        "歼-20",
+        "歼-16",
+        "苏-30MKK"
+      ]
+    },
+    {
+      "id": "m-fas-2025",
+      "kind": "智库与学术",
+      "title": "Chinese nuclear weapons, 2025（原子科学家公报）",
+      "platform": "Taylor & Francis · FAS",
+      "date": "2025-03-12",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00963402.2025.2467011",
+      "summary": "估计火箭军约有 45 个导弹旅，其中约 30 个运用或正在升级为具核能力的弹道导弹；东风-26 发射车约 250 具、分属 7 个旅，第 8 个在建；611 旅 2021 年起接入东风-26，2023 年起大规模扩建，营区呈「圆形」。",
+      "use": "为 611 旅条目提供量化与变化脉络。",
+      "caution": "核力量研究，文中「核」指的是具核能力的平台，并非说这些旅已部署核弹头；中国政府一贯主张「不首先使用核武器」。",
+      "tags": [
+        "东风-26",
+        "611旅",
+        "核能力"
+      ]
+    },
+    {
+      "id": "m-tradoc",
+      "kind": "智库与学术",
+      "title": "PLA Modernizing Amphibious Combined Arms Brigades for Joint Island Landing Campaign（Red Diamond）",
+      "platform": "美国陆军 TRADOC G-2",
+      "date": "2025-07-22",
+      "url": "https://g2webcontent.z2.web.core.usgovcloudapi.net/OEE/Red%20Diamond/22JUL2025_RD_PLA_ACAB_Roth.pdf",
+      "summary": "六个陆军两栖合成旅（东部战区 4 个）各约 5,000 人、400 余辆车；每旅 4 个两栖合成营、侦察营、炮兵营、防空营、作战支援营、勤务保障营；三大训练场为东山岛、大成湾与汕尾；训练自半年度征兵后频率与复杂度上升。",
+      "use": "两栖合成旅的编成与规模对照。",
+      "caution": "美军研究，用词为「联合岛屿登陆战役」，是外界研判；中国政府强调演训针对「台独」与外部干涉。",
+      "tags": [
+        "两栖合成旅",
+        "05式",
+        "训练场"
+      ]
+    },
+    {
+      "id": "m-usnwc",
+      "kind": "智库与学术",
+      "title": "China Maritime Report No. 20: The PLA Army Amphibious Force",
+      "platform": "美国海军战争学院 CMSI",
+      "date": "2022",
+      "url": "https://digital-commons.usnwc.edu/cgi/viewcontent.cgi?article=1019&context=cmsi-maritime-reports",
+      "summary": "给出 6 个陆军两栖合成旅的驻地（东部战区：杭州 2 个、漳州 2 个）、营一级编成、24 个合成营与 6 个侦察营；指出多数旅距集结登船点仍需公路或铁路机动数小时至数日。",
+      "use": "与 TRADOC 互证，纠正「台湾距大陆约 100 英里」仅适用于福建沿海部队的常见说法。",
+      "caution": "发表时间较早，部分部队 2022 年后有变化。",
+      "tags": [
+        "两栖合成旅",
+        "编成"
+      ]
+    },
+    {
+      "id": "m-jamestown-rf",
+      "kind": "智库与学术",
+      "title": "Evolving Missions and Capabilities of the PLA Rocket Force: Implications for Taiwan and Beyond",
+      "platform": "Jamestown Foundation",
+      "date": "2025-07-22",
+      "url": "https://jamestown.org/evolving-missions-and-capabilities-of-the-pla-rocket-force-implications-for-taiwan-and-beyond/",
+      "summary": "把第 61 基地各旅列表对应「可能目标」：611/612 对应东北亚与西太平洋，613、617 对应台湾北部，614 中部，615、616 南部。",
+      "use": "展示外界如何把旅—装备—方向对应起来。",
+      "caution": "「可能目标」是美方研究者的研判；中国政府不公布部署与目标。",
+      "tags": [
+        "火箭军",
+        "第61基地",
+        "旅"
+      ]
+    },
+    {
+      "id": "m-jamestown-ssf",
+      "kind": "智库与学术",
+      "title": "A Disturbance in the Force: The Reorganization of PLA Command and Elimination of China's Strategic Support Force",
+      "platform": "Jamestown China Brief",
+      "date": "2024-04（2026-01 更新）",
+      "url": "https://jamestown.org/a-disturbance-in-the-force-the-reorganization-of-peoples-liberation-army-command-and-elimination-of-chinas-strategic-support-force/",
+      "summary": "2024-04-19 撤销战略支援部队，航天系统部与网络系统部改设军事航天部队、网络空间部队，信息通信基地升格为信息支援部队，与联勤保障部队共为四个直属兵种；战略支援部队可能有 20–25 万人。",
+      "use": "信息与航天架构变化的权威时间线。",
+      "caution": "战区一级「信息通信旅」是否升格为基地，原文称仍待观察。",
+      "tags": [
+        "信息支援部队",
+        "战略支援部队",
+        "2024-04"
+      ]
+    },
+    {
+      "id": "m-reuters-j6",
+      "kind": "外媒",
+      "title": "China stations jets-turned-drones at bases near Taiwan Strait, report says",
+      "platform": "路透社",
+      "date": "2026-03-27",
+      "url": "https://www.reuters.com/world/china/china-stations-jets-turned-drones-bases-near-taiwan-strait-report-says-2026-03-27/",
+      "summary": "Mitchell Institute《China Airpower Tracker》（2026-02）：歼-6 改装无人机见于福建 5 个基地与广东 1 个基地；估计 200 架以上在台湾海峡沿岸、全国改装 500 架以上；2025-09 长春航展展出了一架并附国防部发布的展板说明。",
+      "use": "无人机部署的最新量化来源；与 Newsweek 的基地名单互证（福州、惠安、龙田、义序、连城、兴宁）。",
+      "caution": "「第一时间发射」等是研究者推断；官方仅在航展展示并称其可作攻击机或靶机。",
+      "tags": [
+        "歼-6W",
+        "无人机",
+        "长春航展"
+      ]
+    },
+    {
+      "id": "m-nyt-missile",
+      "kind": "外媒",
+      "title": "The Missiles Threatening Taiwan（经《台北时报》转述：China ramps up its missile stockpile）",
+      "platform": "纽约时报 / 台北时报",
+      "date": "2025-09-29 / 2025-10-01",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/10/01/2003844729",
+      "summary": "卫星图显示 611 旅基地面积翻倍、约 36 个发射平台，616 旅 2020 年起新建、为东风-17 做准备；美国国防部估火箭军导弹库存约 3,500 枚（四年增长近 50%）；还引述美方评估称火箭军腐败「可能」影响新型核导弹发射井。",
+      "use": "近十年东部战区火箭军基础设施变化的新闻侧写。",
+      "caution": "外媒用语有政治立场；腐败一节是美方评估，非事实认定。",
+      "tags": [
+        "611旅",
+        "616旅",
+        "东风-17",
+        "东风-26"
+      ]
+    },
+    {
+      "id": "m-diplomat",
+      "kind": "外媒",
+      "title": "Analyzing the PLA's Early April Exercises in the Taiwan Strait",
+      "platform": "The Diplomat",
+      "date": "2025-04-17",
+      "url": "https://thediplomat.com/2025/04/analyzing-the-plas-early-april-exercises-in-the-taiwan-strait/",
+      "summary": "台方统计 4-1 至 4-2：76 架次军机、15 艘舰、4 艘公务船；认为这是「联合战备警巡」的扩展版；注意到官方画面首次出现轰-6K 挂载鹰击-21 空射高超声速反舰导弹（若画面确系 4-1）；海警编队直接越过所谓「海峡中线」。",
+      "use": "了解外界如何从官方画面中提取装备信息。",
+      "caution": "「越过中线」等表述中，中国政府不承认所谓「海峡中线」（国防部 2026-07）。",
+      "tags": [
+        "海峡雷霆-2025A",
+        "鹰击-21",
+        "海警"
+      ]
+    },
+    {
+      "id": "m-chinapower",
+      "kind": "外媒",
+      "title": "Tracking China's Increased Military Activities in the Indo-Pacific in 2025",
+      "platform": "CSIS ChinaPower",
+      "date": "2026-05-07",
+      "url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/",
+      "summary": "2025 年台方统计进入其「识别区」3,764 架次（较 2024 年增 22.4%）；2024-05 至 2025-12 月均 319 架次；2025 年下半年较上年同期略降；海峡雷霆-2025A 两天 135 架次、38 艘舰艇；联合利剑-2024B 153 架次。",
+      "use": "逐年数字与演训规模的对照。",
+      "caution": "数据来自台方通报，口径与其他统计略有差异。",
+      "tags": [
+        "架次统计",
+        "ADIZ"
+      ]
+    },
+    {
+      "id": "m-x-base61",
+      "kind": "社交媒体",
+      "title": "X 帖：习近平视察火箭军安徽 61 基地（指挥部设黄山）下辖池州导弹发射旅…",
+      "platform": "X（@TheXiangYang）",
+      "date": "2024-10-20",
+      "url": "https://x.com/TheXiangYang/status/1847808154790457721",
+      "summary": "帖文列出：第 61 基地各旅部署于池州、乐平、上饶、赣州、永安、梅州、金华，到台北直线距离约 270–720 公里；称浙江东阳设有无人机团；把 2016 年前第 52 基地下辖的 807、811、815、817、818、819、820、827、828 旅与现番号对应。",
+      "use": "反映社交媒体上「基地—旅—距离」的流行叙述，可作为线索而非证据。",
+      "caution": "个人账号，带有「第一个被摧毁的基地」等评论语气；旅的新旧番号对应与东阳说法均无第二来源，本站标「待核实」。",
+      "tags": [
+        "第61基地",
+        "旧番号对照",
+        "社交媒体"
+      ]
+    },
+    {
+      "id": "m-voice-tank",
+      "kind": "社交媒体",
+      "title": "国防安全专栏｜当面火箭军对我空军飞行基地打击效能之研究",
+      "platform": "思想坦克（台湾）",
+      "date": "2024-07",
+      "url": "https://voicettank.org/20240717-3/",
+      "summary": "台湾研究者专栏：引美国陆军大学出版社资料列出第 61 基地各旅与导弹型号；称每旅「6 营 × 2 连 × 3 排」、约 36 辆发射车、108 枚导弹，并据此测算齐射规模。",
+      "use": "了解台方公开讨论如何估算旅级火力。",
+      "caution": "台方军事研究者的估算，包含假设；本站只用其对旅编成的描述，不引用其打击效能推演。",
+      "tags": [
+        "台方研究",
+        "旅编成",
+        "导弹旅"
+      ]
+    }
+  ],
+  "mediaMethod": [
+    {
+      "step": "1. 官方发布",
+      "text": "东部战区公布文字稿、海报与视频，画面标注「某旅」「某机场」「某海域」，不写具体地点；国防部 2020-10 称部署地点「事关军事秘密」。"
+    },
+    {
+      "step": "2. 开源比对",
+      "text": "智库与研究者把画面中的地貌、设施与公开卫星影像、政府采购公告、论坛整理对照。日本防研所 RMR0606 即用央视 2022-08-04 画面比对 613、617 旅的驻地与发射场。"
+    },
+    {
+      "step": "3. 冲突与降级",
+      "text": "不同来源给出不同答案（如 617 旅东风-16 / 东风-26，衢州第 85 旅苏-30MKK / 歼-20），本站一律并列并降为「待核实」。"
+    },
+    {
+      "step": "4. 官方态度",
+      "text": "国防部对外界猜测的回应是：解放军在相关海空域活动天经地义，什么时间、怎么组织都自有安排（2026-07）。"
+    }
+  ],
+  "posters": [
+    {
+      "op": "海峡雷霆-2025A（2025-04）",
+      "items": "《降妖除魔》（动画）、《毁瘫》、《锁控》、《夺权杀招》",
+      "src": "央视军事 / 国防部网"
+    },
+    {
+      "op": "正义使命-2025（2025-12）",
+      "items": "第一张《正义之盾 破限除妄》、第二张《正义之箭 内控外驱》、第三张《正义之锤 封港断线》、第四张《正义之马 割裂封困》（含 075 型海南舰形象）",
+      "src": "新华网 2025-12-31"
+    }
+  ],
+  "rejectedSources": [
+    {
+      "title": "搜狐自媒体 2026-05-18/19：「解放军东部战区开展联合利剑-2026 实兵演练」",
+      "why": "无国防部、东部战区、新华社或央视的发布佐证；文内数字（距海岸 9 公里、天然气储备 11–14 天）无出处，与官方通报体例不符；未收录。",
+      "url": "https://www.sohu.com/a/1024634449_121645709"
+    },
+    {
+      "title": "今日头条「图解波涛中的雄狮：东海舰队」",
+      "why": "称东海舰队将装备 4 艘 055（舷号 109–112）、16 艘 056A，未标日期与出处，与 2026-03 央视亮相的 2 艘 055 不一致；仅作参考。",
+      "url": "https://www.toutiao.com/article/7450411969716224531/"
+    },
+    {
+      "title": "大纪元、自由亚洲电台等关于火箭军高层与「基地被摧毁」的评论",
+      "why": "含对中国政府与军队高层的政治评论，与本站「公开来源、官方口径优先」原则不符；仅在需要核对事实时参考其转述的 CASI 原文，不引用其评论。",
+      "url": ""
+    }
+  ]
+}

@@ -1,5 +1,19 @@
 # 更新记录
 
+## 2026-12-03 · 工程：恢复 build 包装器（本批包又把它改回 `vite build`）
+
+- 第七批包的 `package.json` 再次把 `build` 写成 `vite build`；`tools/build.mjs` 本体仍在包里，已把脚本指回它。
+- 提醒：这类自动生成的包每次都会重写 `package.json`，合并后必须检查这一行。产物已到 15.7 MB，`vite build` 在 Windows 上很可能原生崩溃。
+- README 同步：图库 209 张、产物 15.7 MB / gzip 10.5 MB，并写清「合并后要恢复 build 脚本」这一点。
+
+## 2026-12-03 · 第七批：基地与武器部署 / 十年演变 / 视频与社交媒体
+
+- 新增 `#/pla` 三个标签页：基地与武器（46 处）、十年演变矩阵、视频与分析（31 条）；数据 `plaBases.ts`、`plaEvolution.ts`、`plaMedia.ts`。
+- 中国政府发言 +6（东部战区 2024-05、2025-12-30 三条；海警东海分局 2025-12-29、2026-11-30）。
+- 图片 +16（抓图脚本 `tools/fetch-pla7-images.mjs`，人工看图剔除 5 张错配）；图库累计 209 张。
+- 导出 `data-export/pla-batch7.json` 与 6 个 CSV；`docs/research/batch7-*.md` 保存检索摘录。
+- 工程：恢复从 `xingyubi51-bit/taiwan` 仓库导入的完整源码（含全部图片与资料）；`npm run build` 通过，产物 `dist/index.html` 约 15.7 MB。
+
 ## 2026-12-03 · 工程：构建脚本加自动重试（配合体积继续增长）
 
 - 第六批包把 `package.json` 的 `build` 又改回了 `vite build`，会把上一轮的栈溢出修复丢掉；已恢复并升级为 `node tools/build.mjs`。
