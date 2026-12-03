@@ -50,3 +50,15 @@
 | 美方文件 | CRS IF12481（2026-06）、Taiwan Security Monitor 对 FY26 NDAA 的解读（2026-01）、CSIS《The First Battle of the Next War》（2023-01）、USCC 2025 年报第 11 章、WIRED 2024-08、USNI News 2025-02 |
 | 视频 | Wikimedia Commons：美军官方视频（公有领域）、台湾中央社（CC BY 3.0），逐条署名见 `src/data/media.ts` |
 | 底图 | Natural Earth 10m land（公有领域），经裁剪与简化为 `src/data/geo.json` |
+
+## 第五批新增来源
+
+| 类别 | 来源 |
+| --- | --- |
+| 动员体制 | GTI 2025-08《Taiwan's Path to Whole of Society Resilience》、GTI 2026-02、GMF 2026-02《Taiwan's Push for Societal Resilience》、《台北时报》2026-07-27（审计报告：326 万民防登录、56 万吨稻米） |
+| 汉光 42 号动员 | 自由军武频道 2026-07-28 / 2026-08-08、中央社 2026-08-02、联合报 2026-07-28、大声传媒 2026-06-24、华人今日网 2026-07-29 |
+| 无人机与产量 | 美国商务部 trade.gov（2025-11-26）、Ars Technica 2026-06-18、The Diplomat 2026-08-07、19FortyFive 2026-08-27、风传媒 / Wealth Invest Weekly 2026-07-31、taiwandrones.com 2026-07 与 2026-09、Taiwan.md 2026-04 |
+| 兵工厂 | 中央社 2026-08-30（205 厂迁大树及 4 厂分工）、军备局招考简章（各厂地址）、台湾安全观测站 2026-08-17 |
+| 台军编制 | 英文维基「Republic of China Army / Air Force / Navy」组织表（IISS 旧资料，已标注） |
+| 日本部队 | 日文维基「第9航空団」「第204飛行隊」「第304飛行隊」「第15旅団」「南西航空方面隊」 |
+| 视频/图片 | Wikimedia Commons（CNA CC BY 3.0；美军公有领域；台湾地区领导人办公室 CC BY 4.0 等），逐条署名见 `credits.json` 与 `media.ts` |

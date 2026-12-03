@@ -23,6 +23,9 @@ export const VIDEOS: VideoItem[] = [
   { id: "typhon", title: "「坚决之龙-25」：岩国基地「台风」导弹系统媒体活动", desc: "美日联合演习中美军陆军「台风」中程导弹系统在日本岩国的媒体展示。", side: "US", url: "https://upload.wikimedia.org/wikipedia/commons/8/86/Resolute_Dragon_25%2C_Typhon_Media_Engagement%2C_Marine_Corps_Air_Station_Iwakuni%2C_Japan_%28984022%29.webm", page: "https://commons.wikimedia.org/wiki/File:Resolute_Dragon_25,_Typhon_Media_Engagement,_Marine_Corps_Air_Station_Iwakuni,_Japan_(984022).webm", mb: 11.4, dur: 60, license: "公有领域（美国政府作品）", author: "U.S. Marine Corps and Army / Lance Cpl. Saul Hernandez", tags: ["Typhon", "岩国", "中程导弹"] },
   { id: "sinkex", title: "环太平洋-2022 击沉演练（SINKEX）", desc: "多国对退役舰艇进行反舰导弹实弹击沉演练，参考反舰火力思路。", side: "US", url: "https://upload.wikimedia.org/wikipedia/commons/8/87/RIMPAC_2022_SINKEX.webm", page: "https://commons.wikimedia.org/wiki/File:RIMPAC_2022_SINKEX.webm", mb: 5.7, dur: 70, license: "公有领域", author: "Courtesy Asset", tags: ["反舰", "环太", "实弹"] },
   { id: "cm32", title: "云豹八轮甲车 春巡首亮相（台湾中央社）", desc: "台军 CM-32 云豹八轮装甲车在春季巡演中公开亮相（台湾中央社）。", side: "TW", url: "https://upload.wikimedia.org/wikipedia/commons/6/6a/%E9%9B%B2%E8%B1%B9%E5%85%AB%E8%BC%AA%E7%94%B2%E8%BB%8A_%E6%98%A5%E5%B7%A1%E9%A6%96%E4%BA%AE%E7%9B%B8.webm", page: "https://commons.wikimedia.org/wiki/File:%E9%9B%B2%E8%B1%B9%E5%85%AB%E8%BC%AA%E7%94%B2%E8%BB%8A_%E6%98%A5%E5%B7%A1%E9%A6%96%E4%BA%AE%E7%9B%B8.webm", mb: 20.1, dur: 74, license: "CC BY 3.0", author: "The Central News Agency (CNA Taiwan)", tags: ["台军", "装甲车", "机械化"] },
+  { id: "cna-spring-2015", title: "春节巡弋：雷霆2000、云豹八轮甲车与复仇者飞弹首次联合操演（中央社，2015-01-27）", desc: "台军陆军在炮兵火力掩护下以战车与特战人员夺回目标区的操演画面；可看到云豹轮甲车（CM-32/33 系列）与雷霆二千多管火箭车。", side: "TW", url: "https://upload.wikimedia.org/wikipedia/commons/6/6a/%E9%9B%B2%E8%B1%B9%E5%85%AB%E8%BC%AA%E7%94%B2%E8%BB%8A_%E6%98%A5%E5%B7%A1%E9%A6%96%E4%BA%AE%E7%9B%B8.webm", page: "https://commons.wikimedia.org/wiki/File:%E9%9B%B2%E8%B1%B9%E5%85%AB%E8%BC%AA%E7%94%B2%E8%BB%8A_%E6%98%A5%E5%B7%A1%E9%A6%96%E4%BA%AE%E7%9B%B8.webm", mb: 21, dur: 0, license: "CC BY 3.0", author: "The Central News Agency (CNA Taiwan)", tags: ["台军", "陆军", "云豹", "雷霆二千"] },
+  { id: "cna-kaohsiung-2015", title: "陆战队「高雄港反突击实兵演练」首度公开（中央社，2015-01-28）", desc: "陆战队模拟武装人员夺占码头后的反突击演练：用手持式无人飞行器与红隼近程反装甲火箭夺回码头，反映台方对港口防务的设想。", side: "TW", url: "https://upload.wikimedia.org/wikipedia/commons/5/55/%E5%85%A9%E5%B2%B8%E7%9B%B4%E8%88%AA%E6%87%89%E8%AE%8A%E9%83%A8%E9%9A%8A_%E9%A6%96%E5%BA%A6%E5%85%AC%E9%96%8B%E6%93%8D%E6%BC%94.webm", page: "https://commons.wikimedia.org/wiki/File:%E5%85%A9%E5%B2%B8%E7%9B%B4%E8%88%AA%E6%87%89%E8%AE%8A%E9%83%A8%E9%9A%8A_%E9%A6%96%E5%BA%A6%E5%85%AC%E9%96%8B%E6%93%8D%E6%BC%94.webm", mb: 54, dur: 0, license: "CC BY 3.0", author: "The Central News Agency (CNA Taiwan)", tags: ["台军", "陆战队", "港口防务", "高雄"] },
+  { id: "rimpac22", title: "环太平洋-2022：反舰打击沉没演练（美国海军）", desc: "多国参与的实弹击沉训练片段，用于直观了解外界讨论的「反舰火力」概念；与台海无直接对应关系。", side: "US", url: "https://upload.wikimedia.org/wikipedia/commons/8/87/RIMPAC_2022_SINKEX.webm", page: "https://commons.wikimedia.org/wiki/File:RIMPAC_2022_SINKEX.webm", mb: 5, dur: 0, license: "Public domain", author: "U.S. Navy / DVIDS（Wikimedia Commons）", tags: ["美军", "反舰", "RIMPAC"] },
 ];
 
 // 非公共领域或有来源说明的外部视频（仅提供链接，不嵌入）
@@ -33,6 +36,12 @@ export const EXTERNAL_LINKS: { title: string; by: string; url: string; note: str
   { title: "日本防卫省：第15旅团师团化说明（地方媒体）", by: "八重山日报", url: "https://www.yaeyama-nippo.co.jp/article/36652", note: "冲绳防卫局向冲绳县知事说明改编计划（2026-11-26）。" },
   { title: "航空自卫队：南西空エリア基地一览", by: "日本防卫省/航空自卫队", url: "https://www.mod.go.jp/asdf/base/south/", note: "那霸基地与各分屯基地、部队清单。" },
   { title: "自由军武频道：漢光42號 雷霆2000 反登陆火力演练", by: "《自由时报》（图文）", url: "https://def.ltn.com.tw/article/breakingnews/5532703", note: "台媒报道，用于核对台方公开信息。" },
+  { title: "美国商务部 trade.gov：台湾——高度自动化与自主系统（含 48,750 架无人机采购分型）", by: "美国商务部国际贸易署", url: "https://www.trade.gov/country-commercial-guides/taiwan-highly-automated-and-autonomous-systems", note: "A–E 五型的数量与指标；全部要求台湾制造、禁用大陆零件。" },
+  { title: "全球台湾研究所（GTI）：台湾通往全社会韧性之路", by: "GTI", url: "https://globaltaiwan.org/2025/08/taiwans-path-to-whole-of-society-resilience/", note: "全动署、民防、城镇韧性演习的评估。" },
+  { title: "GMF：Taiwan's Push for Societal Resilience（2026-02）", by: "美国德国马歇尔基金会", url: "https://www.gmfus.org/news/taiwans-push-societal-resilience", note: "全社会防卫韧性委员会五大面向与 6 个月目标。" },
+  { title: "《台北时报》：逾 300 万人登录民防（审计报告）", by: "《台北时报》", url: "https://www.taipeitimes.com/News/front/archives/2026/07/27/2003861436", note: "台湾地区审计部门对全民防卫动员执行状况的盘点。" },
+  { title: "The Diplomat：Taiwan's drone budget debate drags on", by: "The Diplomat", url: "https://thediplomat.com/2026/08/as-taiwans-drone-budget-debate-drags-on-time-is-running-out/", note: "无人机特别条例与预算博弈。" },
+  { title: "中央社：205 厂搬迁高雄大树", by: "中央社", url: "https://www.cna.com.tw/news/aipl/202608300047.aspx", note: "军备局 4 个兵工厂的分工与最新动向。" },
 ];
 
 // 本次新增的照片（均已本地化，署名见 credits.json 与「数据中心 → 来源与署名」）
@@ -46,4 +55,6 @@ export const NEW_GALLERY: GalleryGroup[] = [
   { title: "滩岸、港口与防御设施（公开景观与设施照片）", desc: "照片为公开景观，非军事设施位置说明；拒马/反登陆桩与金门翟山坑道为台方公开的设施类型。", keys: ["tw-obstacle", "tw-zhaishan", "tw-bali", "tw-budai", "tw-fulong", "tw-jhongjiao", "tw-toucheng", "tw-luzhu"] },
   { title: "日本南西方向", desc: "第15旅团、水陆机动团、航空自卫队 F-15J 与护卫舰「加贺」。", keys: ["jp-15bde", "jp-arbd", "jp-f15j", "jp-kaga", "s-miyako", "s-ishigaki", "s-yonaguni", "type12"] },
   { title: "美军前沿与后勤", desc: "嘉手纳 F-15C、P-8A、里根号、关岛 B-52、C-17 与联合后勤滩岸设施（JLOTS）。", keys: ["us-kadena", "us-p8", "us-reagan", "us-straitdd", "us-guam", "us-c17", "us-jlots", "us-mlr"] },
+  { title: "动员、民防与产业（新增）", desc: "无人机业者大会、台北航太防务展、T91 步枪、万安空袭演习、汉翔、防空避难标识、云豹轮甲车；均为 Commons 公开照片，标题照实标注。", keys: ["tw-drone", "tw-taidex", "tw-t112", "tw-airraid", "tw-aidc", "tw-shelter", "tw-cm32"] },
+  { title: "日本南西：那霸（新增）", desc: "航空自卫队 F-15J（照片摄于关岛 Cope North 演习）与陆自第15旅团那霸驻屯地纪念活动。", keys: ["jp-naha", "jp-camp-naha"] },
 ];

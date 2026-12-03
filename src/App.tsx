@@ -15,6 +15,8 @@ import LandingPage from "./pages/Landing";
 import Aid from "./pages/Aid";
 import Sim from "./pages/Sim";
 import Media from "./pages/Media";
+import Mobilize from "./pages/Mobilize";
+import Industry from "./pages/Industry";
 import { Link } from "./lib/router";
 
 export default function App() {
@@ -43,6 +45,12 @@ export default function App() {
       break;
     case "sim":
       page = <Sim key={query.get("scene") ?? ""} />;
+      break;
+    case "mobilize":
+      page = <Mobilize />;
+      break;
+    case "industry":
+      page = <Industry />;
       break;
     case "media":
       page = <Media />;

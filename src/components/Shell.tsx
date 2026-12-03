@@ -14,6 +14,8 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/units", label: "部队番号", match: "units", icon: "🎖" },
   { to: "/landing", label: "滩岸与防备", match: "landing", icon: "⛱" },
   { to: "/aid", label: "援台方案", match: "aid", icon: "📦" },
+  { to: "/mobilize", label: "动员方案", match: "mobilize", icon: "📣" },
+  { to: "/industry", label: "战时生产", match: "industry", icon: "🏭" },
   { to: "/media", label: "视频图片", match: "media", icon: "🎞" },
   { to: "/sites", label: "防务点位", match: "sites", icon: "🛡" },
   { to: "/equipment", label: "装备", match: "equipment", icon: "🚀" },

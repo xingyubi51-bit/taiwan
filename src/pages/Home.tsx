@@ -9,10 +9,12 @@ import { Card, EventList, Photo, ProgressBar, SectionTitle, StatusBadge } from "
 import { getImg } from "../lib/images";
 
 const ENTRIES = [
-  { to: "/sim", t: "地图动画推演", d: "汉光四阶段、援台通道、日本南西部署的逐步动画，含部队番号", icon: "🎬" },
+  { to: "/sim", t: "地图动画推演", d: "汉光四阶段、援台通道、日本南西部署、动员与疏迁、各滩岸方向防备部队，含部队番号", icon: "🎬" },
   { to: "/units", t: "部队番号库", d: "台军联队/大队/舰队/旅，日本自卫队与美军驻日单位的番号与驻地", icon: "🎖" },
   { to: "/landing", t: "滩岸与台方防备", d: "公开研判的 20 来处滩岸/港口：有利与限制因素、台方防备与工事", icon: "⛱" },
   { to: "/aid", t: "援台方案与公开文件", d: "TERA / TSCI / FY26 NDAA、CSIS 推演、通道设想与大陆立场", icon: "📦" },
+  { to: "/mobilize", t: "动员方案与防备手段", d: "全动署、后备旅全旅动员、汉光四阶段、公开的工事与审计短板", icon: "📣" },
+  { to: "/industry", t: "战时生产与产量", d: "48,750 架 / 20 万架无人机目标、兵工厂疏迁、民间集群与风险", icon: "🏭" },
   { to: "/media", t: "视频与图片素材", d: "美日台公开视频（Commons）与新增照片，均标明出处与许可", icon: "🎞" },
   { to: "/mainland", t: "两岸专题", d: "一个中国原则、历史脉络、同根同源、经贸与惠台措施、宝岛风物", icon: "🤝" },
   { to: "/map", t: "3D 实景地图", d: "地形 / 卫星底图，点位、防线、驻军与实时军用航空器", icon: "🗺" },

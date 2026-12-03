@@ -27,7 +27,7 @@ export default function Media() {
             </video>
             <div className="mt-2 flex flex-wrap items-center gap-2">
               <Chip color={SIDE[v.side].c}>{SIDE[v.side].l}</Chip>
-              <span className="text-[11px] text-slate-500">{v.dur} 秒 · {v.mb} MB</span>
+              <span className="text-[11px] text-slate-500">{v.dur > 0 ? `${v.dur} 秒 · ` : ""}{v.mb} MB</span>
             </div>
             <h3 className="mt-1 text-sm font-semibold leading-snug text-white">{v.title}</h3>
             <p className="mt-1 text-[13px] leading-relaxed text-slate-400">{v.desc}</p>

@@ -3,6 +3,7 @@
 // 编制说明：台军 2019 年以来多次改编（旅级改制、后备旅整编、2026-07-01 新设「滨海作战指挥部」等），
 // 公开资料之间有时间差，「番号」栏以公开口径为准，使用前请以台方/日方最新公布为准。坐标为公开地图近似位置（县市/基地级）。
 import type { Confidence } from "./core";
+import { OOB5 } from "./oob5";
 
 export type OobSide = "TW" | "JP" | "US";
 
@@ -35,7 +36,7 @@ const WP_MC = "https://en.wikipedia.org/wiki/Republic_of_China_Marine_Corps";
 const JA_SSM = "https://ja.wikipedia.org/wiki/地対艦ミサイル連隊";
 const MOD_SOUTH = "https://www.mod.go.jp/asdf/base/south/";
 
-export const OOB: OobUnit[] = [
+const OOB_BASE: OobUnit[] = [
   // ======================= 台军·空军 =======================
   { id: "tw-af-w1", side: "TW", branch: "空军", name: "空军第1战术战斗机联队", num: "443联队", alias: "443联队", echelon: "联队", base: "台南基地", lat: 22.95, lng: 120.2, equip: "IDF 经国号（F-CK-1C/D）", role: "西南空域防空；战时疏散至东部基地", note: "下辖第1、第3、第9战术战斗机大队；另在澎湖有分遣。", asOf: "2024", conf: "reported", src: "Wikipedia · ROCAF", url: WP_AF, img: "idf" },
   { id: "tw-af-w2", side: "TW", branch: "空军", name: "空军第2战术战斗机联队", num: "499联队", alias: "499联队", echelon: "联队", base: "新竹基地", lat: 24.82, lng: 120.94, equip: "幻象2000-5（DI/EI）", role: "北部要域防空", note: "下辖第41、第42战术战斗机大队及第48训练大队。", asOf: "2024", conf: "reported", src: "Wikipedia · ROCAF", url: WP_AF, img: "mirage" },
@@ -117,6 +118,8 @@ export const OOB: OobUnit[] = [
   { id: "us-guam", side: "US", branch: "美空军 / 海军", name: "关岛：安德森空军基地与海军基地", num: "Andersen AFB / Naval Base Guam", echelon: "基地", base: "关岛", lat: 13.58, lng: 144.93, equip: "B-52 / B-1 / 潜艇戒备", role: "后方远程力量支点；距台湾东部约 2,800 公里", asOf: "2026", conf: "reported", src: "美军公开", img: "s-guamnaval" },
   { id: "us-edca", side: "US", branch: "美军", name: "菲律宾北部 EDCA 场地（巴丹尼斯、卡加延等）", num: "EDCA 9 处场地", echelon: "场地", base: "吕宋北部 / 巴丹群岛（巴士海峡）", lat: 20.45, lng: 121.97, equip: "NMESIS、Typhon（轮换进驻）", role: "巴士海峡南侧前出点", note: "巴丹群岛与台湾南端相距约 200 公里量级。大陆方面多次就菲律宾配合美方在台海周边部署表达关切。", asOf: "2026", conf: "reported", src: "菲美公开 / 多源", img: "s-batanes" },
 ];
+
+export const OOB: OobUnit[] = [...OOB_BASE, ...OOB5];
 
 export function oobByIdMap(): Record<string, OobUnit> {
   const m: Record<string, OobUnit> = {};

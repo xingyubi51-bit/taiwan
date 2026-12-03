@@ -66,3 +66,78 @@ us-12mlr,US,美海军陆战队,第12海军陆战濒海团,12th MLR,,团,冲绳�
 us-31meu,US,美海军陆战队,第31海军陆战远征队（31st MEU）,31st MEU,,远征队,冲绳 / 佐世保（两栖戒备群）,33.16,129.72,MV-22B、F-35B（随舰）,前沿远征戒备,,2026,reported,USMC 公开,,us-mv22,
 us-guam,US,美空军 / 海军,关岛：安德森空军基地与海军基地,Andersen AFB / Naval Base Guam,,基地,关岛,13.58,144.93,B-52 / B-1 / 潜艇戒备,"后方远程力量支点；距台湾东部约 2,800 公里",,2026,reported,美军公开,,s-guamnaval,
 us-edca,US,美军,菲律宾北部 EDCA 场地（巴丹尼斯、卡加延等）,EDCA 9 处场地,,场地,吕宋北部 / 巴丹群岛（巴士海峡）,20.45,121.97,NMESIS、Typhon（轮换进驻）,巴士海峡南侧前出点,巴丹群岛与台湾南端相距约 200 公里量级。大陆方面多次就菲律宾配合美方在台海周边部署表达关切。,2026,reported,菲美公开 / 多源,,s-batanes,
+tw-a-269,TW,陆军,机械化步兵第269旅,269旅,,旅,北部（第六军团责任区近似）,24.95,121.2,CM-32/CM-33 云豹轮甲车（据公开资料）,北部机动反应；滩岸后方机动预备队,维基组织表列为第六军团所属机步旅，驻地以台方公布为准。,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-6c
+tw-a-542,TW,陆军,装甲第542旅,542旅,,旅,北部（第六军团责任区近似）,24.85,121.05,M60A3 / CM-11 勇虎战车（升级中；M1A2T 交付见装备页）,北部装甲机动打击,台军 M1A2T 108 辆已交付完毕（见装备页），具体配属旅以台方公布为准。,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,cm11,tw-a-6c
+tw-a-584,TW,陆军,装甲第584旅,584旅,,旅,北部（第六军团责任区近似）,25,121.15,M60A3 / CM-11 / 部分 M1A2T（据报道）,北部装甲机动打击,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-6c
+tw-a-21art,TW,陆军,第21炮兵指挥部,21炮指部,,指挥部,北部（责任区近似）,24.9,121.1,M109 系列自走炮、海马斯与雷霆二千等（联合运用）,军团级火力支援；滩岸火力,汉光 42 号桃园方向的滩岸火力演练见 #/landing。,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-6c
+tw-a-grp6,TW,陆军,第六军团直属：第53工兵群、第73通信群、第33化学兵群,53 / 73 / 33,,群,北部（责任区近似）,24.95,121.25,,阻绝与设障（工兵）、指管通信、核生化防护,工兵群负责阻绝/障碍预置，与汉光 41/42 号的消波块、废车阻绝演练相关。,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-6c
+tw-a-333,TW,陆军,机械化步兵第333旅,333旅,,旅,南部（第八军团责任区近似）,22.95,120.4,CM-32/CM-33 云豹轮甲车,南部机动反应；喜树/南部滩岸后方预备队,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-8c
+tw-a-564,TW,陆军,装甲第564旅,564旅,,旅,南部（第八军团责任区近似）,22.85,120.45,M60A3 / CM-11（M1A2T 配属见装备页）,南部装甲机动打击,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-8c
+tw-a-43art,TW,陆军,第43炮兵指挥部,43炮指部,,指挥部,南部（责任区近似）,22.9,120.35,M109 系列自走炮、海马斯/雷霆二千,军团级火力支援,2026 年第八军团与炮兵训练指挥部在喜树海滩举行大规模火炮演习（《台北时报》）。,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-8c
+tw-a-grp8,TW,陆军,第八军团直属：第54工兵群、第75通信群、第39化学兵群,54 / 75 / 39,,群,南部（责任区近似）,22.9,120.3,,阻绝、指管通信、核生化防护,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-8c
+tw-a-234,TW,陆军,机械化步兵第234旅,234旅,,旅,中部（第十军团责任区近似）,24.2,120.7,CM-32/CM-33 云豹轮甲车,中部机动反应；甲南/台中港方向后方预备队,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-10c
+tw-a-586,TW,陆军,装甲第586旅,586旅,,旅,中部（第十军团责任区近似）,24.1,120.65,M60A3 / CM-11 / M1A2T（据报道）,中部装甲机动打击,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-10c
+tw-a-58art,TW,陆军,第58炮兵指挥部,58炮指部,,指挥部,中部（责任区近似）,24.2,120.6,M109 系列、雷霆二千、海马斯,军团级火力支援,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-10c
+tw-a-grp10,TW,陆军,第十军团直属：第52工兵群、第74通信群、第36化学兵群,52 / 74 / 36,,群,中部（责任区近似）,24.25,120.7,,阻绝、指管通信、核生化防护,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-10c
+tw-a-137,TW,陆军,陆军步兵第137旅「南威部队」,137旅,,旅,台南市大内区,23.12,120.35,,常备新训步兵旅；战时担任南部滩岸守备与城乡防卫,编制约 4000 人；汉光 42 号（2026-08-05～14）与台北后备旅同步「全旅编实动员」，合计动员逾 5000 人。,2026,confirmed,自由军武频道 2026-07-28,https://def.ltn.com.tw/article/breakingnews/5520161,,tw-a-8c
+tw-a-206,TW,陆军,陆军步兵第206旅,206旅,,旅,北部（第六军团所属）,24.95,121.3,,汉光 41 号（2025-07）首度「全旅动员」，召集后备军人逾 3000 人,2025 年首次打破过往营连级规模，2026 年扩大为两个旅。,2026,confirmed,中央社 2026-08-02,https://www.cna.com.tw/news/aipl/202608020132.aspx,,tw-a-6c
+tw-a-tpres,TW,陆军,台北市后备旅（台北后备旅）,台北后备旅,,旅,台北市,25.04,121.52,,「就地动员、就地防卫」：战时负责台北城乡守备、夜间行军、警戒应处、重要基础设施防护,隶属后备指挥部，为全台县市后备旅之一；平时仅基干人力，战时满编约 2400–3000 人；汉光 42 号首度编实全旅动员。,2026,reported,自由军武频道 2026-07-28,https://def.ltn.com.tw/article/breakingnews/5520161,,tw-a-res
+tw-a-res-n,TW,陆军,后备旅序列·北部（基隆、台北、新北、桃园、新竹、宜兰、花莲、连江）,县市后备旅,,旅（序列）,各县市,24.95,121.4,,战时动员的县市后备旅；平时仅基干编组,维基组织表按军团责任区列出；实际旅数与名称以后备指挥部公布为准（联合报称全台县市后备旅 18 个）。,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-res
+tw-a-res-c,TW,陆军,后备旅序列·中部（苗栗、台中第1/第2、彰化、南投、云林、嘉义）,县市后备旅,,旅（序列）,各县市,24.1,120.7,,战时动员的县市后备旅,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-res
+tw-a-res-s,TW,陆军,后备旅序列·南部与离岛（台南、高雄第1/第2、屏东、台东、澎湖、金门）,县市后备旅,,旅（序列）,各县市,22.8,120.5,,战时动员的县市后备旅,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-res
+tw-a-inf-lists,TW,陆军,常备步兵旅序列（旧资料）：101/104/257/302（十军团）、109/153/206/249（六军团）、117/137/203（八军团）,11 个步兵旅,,旅（序列）,三个军团责任区,24,120.9,,滩岸守备、城乡防卫,来自较早的维基组织表；近年多次整编，仅供对照。137 与 206 旅的动员情况见各自条目。,2026,unverified,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,
+tw-a-101rec,TW,陆军,第101两栖侦搜营（海龙蛙兵）,101营,,营,金门、马祖、澎湖等外岛均设连级分遣,24.43,118.32,,水下爆破、两栖侦搜、外岛防务,维基称在金门、马祖、澎湖各有分遣连。,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-asc
+tw-a-dt-hl,TW,陆军,花东防卫指挥部：花莲守备队 / 台东地区指挥部（含无人机中队）,花莲/台东,,守备队/地区指挥部,花莲、台东,23.5,121.3,混合炮兵营、联合兵种营、无人机中队（据维基）,东部守备；佳山/志航基地与东岸港口周边防护,,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-hdc
+tw-a-dt-kin,TW,陆军,金门防卫指挥部：金门守备队、烈屿守备队,—,,守备队,金门,24.45,118.38,战车营、机步营、北碇/草屿/后屿守备据点、M60A3,离岛防务,烈屿（小金门）已缩编为守备队（公开报道）。,2026,reported,Wikipedia · ROC Army,https://en.wikipedia.org/wiki/Republic_of_China_Army,,tw-a-kdc
+tw-a-3zone,TW,陆军,第三作战区（北部方向）,第三作战区,,作战区,北部,24.95,121.2,,汉光 42 号期间负责桃园方向滩岸火力演练（雷霆二千）,台方将全岛划分为若干作战区；本条仅记录公开报道中出现的信息。,2026,reported,苹果新闻网 2026-08-05,https://news.nextapple.com/politics/20260805/F9DC2116CEBB1628F10C20125AE96FAE,,
+tw-a-4zone,TW,陆军,第四作战区（南部方向）,第四作战区,,作战区,南部,22.9,120.4,,负责南部地区救灾及防务；汉光 42 号期间 8 月 2 日起组织 137 旅召员训练,《中央社》2026-08-02 报道称第四作战区负责南部防务。,2026,reported,中央社 2026-08-02,https://www.cna.com.tw/news/aipl/202608020132.aspx,,
+tw-a-adma,TW,动员,台湾地区防务部门全民防卫动员署（全动署）,全动署,,署,台北,25.04,121.52,,规划、督导与执行全民防卫动员：后备/民力登录、动员召集、与地方政府及部会协调,2021 年立法设立，2021 年底起运作；主要任务是改善后备军人组织，民防为次要任务。已登录民防人员逾 326 万（审计报告，截至 2026-04）；2025 年发行《当危机来临时》手册。,2026,confirmed,《台北时报》2026-07-27 / GTI 2025-08,https://www.taipeitimes.com/News/front/archives/2026/07/27/2003861436,,
+tw-i-202,TW,军备局工厂,军备局生产制造中心第202厂,202厂,,兵工厂,台北市南港区（昆阳街）,25.04,121.61,,40 毫米口径以上枪炮弹药；汉光 42 号演练遇敌火攻击后转换生产地点,2026-08-12 战时增产演练：生产 155 毫米炮弹弹体、装填高爆药并组装无人机弹药（台湾安全观测站转述）；汉光 42 号首度演练 202 厂与民间工厂「动员生产转换暨疏迁」。,2026,reported,中央社 2026-08-30,https://www.cna.com.tw/news/aipl/202608300047.aspx,,
+tw-i-205,TW,军备局工厂,军备局生产制造中心第205厂,205厂,,兵工厂,高雄市大树区（2025-09 起自前镇光中营区搬迁）,22.76,120.43,T112 新式步枪、40 毫米以下弹药、战斗个人装备,轻兵器与弹药、战斗个装；全面自动化改建,预计未来 5 年交付数万把 T112 步枪；2026-08-12 战时增产演练中改为 24 小时生产。,2026,confirmed,中央社 2026-08-30,https://www.cna.com.tw/news/aipl/202608300047.aspx,,
+tw-i-209,TW,军备局工厂,军备局生产制造中心第209厂,209厂,,兵工厂,南投县集集镇,23.83,120.78,,战斗车辆（战甲车）研制,,2026,confirmed,中央社 2026-08-30,https://www.cna.com.tw/news/aipl/202608300047.aspx,,
+tw-i-401,TW,军备局工厂,军备局生产制造中心第401厂,401厂,,兵工厂,台中市东区（精武路）,24.14,120.69,,光电设备、测绘图资；TS112 瞄准具等,,2026,confirmed,中央社 2026-08-30,https://www.cna.com.tw/news/aipl/202608300047.aspx,,
+tw-i-ncsist,TW,军备局工厂,中山科学研究院（中科院）,中科院,,研究院,桃园市龙潭区,24.86,121.22,,导弹系统、无人机与雷达研制；与兵工厂分工（兵工厂偏传统武器弹药，中科院偏导弹）,,2026,confirmed,中央社 2026-08-30,https://www.cna.com.tw/news/aipl/202608300047.aspx,s-ncsist,
+tw-cg,TW,海巡,海洋委员会海巡署（海岸巡防署）,海巡署,,署,台北（各地港口分署）,25.05,121.52,巡防舰艇、巡防艇；第二代无人机与无人艇采购计划,汉光 42 号首度依「平战转换规范」纳入指管机制，演练「增强海巡舰艇艤装、可执行滨海打击」与反封锁护航,,2026,reported,自由军武频道 2026-07-28,https://def.ltn.com.tw/article/breakingnews/5520161,,
+tw-af-g1,TW,空军,第1战术战斗机大队,1大队,,大队,台南基地,22.95,120.21,IDF 经国号,西南空域防空,与第3、第9大队同属 443 联队（维基组织表）。,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w1
+tw-af-g3,TW,空军,第3战术战斗机大队,3大队,,大队,台南基地,22.95,120.19,IDF 经国号,西南空域防空,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w1
+tw-af-g9,TW,空军,第9战术战斗机大队,9大队,,大队,台南基地（澎湖有分遣）,22.94,120.2,IDF 经国号,西南空域防空；澎湖马公分遣,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w1
+tw-af-g41,TW,空军,第41战术战斗机大队,41大队,,大队,新竹基地,24.82,120.93,幻象2000-5,北部要域防空,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w2
+tw-af-g42,TW,空军,第42战术战斗机大队,42大队,,大队,新竹基地,24.83,120.95,幻象2000-5,北部要域防空,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w2
+tw-af-g48,TW,空军,第48训练大队,48大队,,大队,新竹基地,24.81,120.94,,机种转换与战术训练,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w2
+tw-af-g28,TW,空军,第28战术战斗机大队,28大队,,大队,清泉岗基地（台中）,24.26,120.63,IDF 经国号,中部防空；中部滩岸上空空优,维基称 7 与 28 大队属 427 联队，另一处资料将 7 大队列入 737 联队，大队归属以台方为准。,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w3
+tw-af-g21,TW,空军,第21战术战斗机大队,21大队,,大队,嘉义基地,23.46,120.4,F-16V（AM/BM 升级型）,中南部防空与对地打击,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w4
+tw-af-g22,TW,空军,第22战术战斗机大队,22大队,,大队,嘉义基地,23.47,120.38,F-16V,中南部防空与对地打击,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w4
+tw-af-g23,TW,空军,第23战术战斗机大队,23大队,,大队,嘉义基地,23.45,120.39,F-16V,中南部防空与对地打击,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w4
+tw-af-garc,TW,空军,空军救难大队,救难大队,,大队,嘉义基地,23.46,120.39,UH-60M、S-70、EC-225,战斗搜救与灾害救援,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w4
+tw-af-g17,TW,空军,第17战术战斗机大队,17大队,,大队,花莲基地,24.02,121.62,F-16AM/BM,东部战力保存；佳山地下机库,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w5
+tw-af-g26,TW,空军,第26战术战斗机大队,26大队,,大队,花莲基地,24.03,121.61,F-16AM/BM,东部防空,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w5
+tw-af-g27,TW,空军,第27战术战斗机大队,27大队,,大队,花莲基地,24.01,121.63,F-16AM/BM,东部防空,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w5
+tw-af-g12,TW,空军,第12战术侦察中队「Leo Gazer」,12中队,,中队,花莲基地,24.02,121.6,RF-16,战术侦察,维基列有 12SQ 队徽。,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w5
+tw-af-g10,TW,空军,第10战术运输大队,10大队,,大队,屏东基地,22.7,120.46,C-130H,空运；金门、东沙、太平岛运补,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w6
+tw-af-g20,TW,空军,第20电战大队（含第2、第6电战中队）,20大队,,大队,屏东基地,22.7,120.45,电子战机,电子战与电子侦察,,2026,reported,Wikipedia · ROCAF,https://en.wikipedia.org/wiki/Republic_of_China_Air_Force,,tw-af-w6
+tw-n-242,TW,海军,第242、第262战斗舰大队（124舰队）,242 / 262,,大队,左营,22.7,120.28,各型战斗舰（具体舰型以台方公布为准）,南部水面战斗舰兵力,,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-124
+tw-n-212,TW,海军,第212、第232、第252大队（131舰队）,212 / 232 / 252,,大队,基隆,25.14,121.74,巡防、飞弹快艇,北部水面兵力；台北出海口防务,,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-131
+tw-n-226,TW,海军,第226、第268大队（146舰队）,226 / 268,,大队,马公（澎湖）,23.56,119.58,快速布雷艇、飞弹快艇,海峡中段；澎湖防务；布雷,台方称判明敌意后将在 4 处红滩布雷，美售「火山」布雷系统 14 套（2023）。,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-146
+tw-n-231,TW,海军,第231、第251大队（168舰队）,231 / 251,,大队,苏澳,24.59,121.86,巡防、飞弹快艇,东部海域；东岸港口防务,,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-168
+tw-n-216,TW,海军,第216、第236、第248猎扫雷大队（192舰队）,216 / 236 / 248,,大队,左营,22.68,120.27,猎雷舰、沿岸扫雷艇,港口水雷对抗；反登陆阶段的水道清扫,,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-192
+tw-n-amph,TW,海军,两栖舰队：登陆艇大队与小艇大队,151舰队下属,,大队,左营,22.68,120.26,登陆舰、玉山号两栖船坞运输舰、小艇,两栖运输、离岛补给与外岛运补,,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-151
+tw-n-hf7,TW,海军,海锋大队第7中队,海锋第7中队,,中队,花莲（位置为大致）,23.98,121.6,雄风二/三型岸基反舰导弹,东部滨海打击,公开报道称部署在不起眼的民用设施附近，此处只给县市级位置。,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-hf
+tw-n-701,TW,海军,第701直升机中队（轻型）,701中队,,中队,花莲,24,121.58,S-70C(M)-1,反潜与海上搜索（东部）,,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-air
+tw-n-702,TW,海军,第702、第501直升机中队,702 / 501,,中队,左营,22.7,120.3,S-70C(M)-2、500MD 反潜型,反潜与海上搜索（西南）,,2026,reported,Wikipedia · ROCN,https://en.wikipedia.org/wiki/Republic_of_China_Navy,,tw-n-air
+jp-a-204,JP,航空自卫队,第9航空团·第204飞行队,204SQ,,飞行队,那霸基地（冲绳）,26.2,127.65,F-15J/DJ、T-4,南西诸岛全域防空；日本最南端的 F-15 飞行队,2009-01 自百里移驻那霸（原属第83航空队）。,2026,confirmed,日文维基 · 第9航空团,https://ja.wikipedia.org/wiki/第9航空団,jp-naha,jp-a-9w
+jp-a-304,JP,航空自卫队,第9航空团·第304飞行队,304SQ,,飞行队,那霸基地（冲绳）,26.19,127.64,F-15J/DJ、T-4,南西诸岛空域防空,2016-01-31 自筑城移驻那霸；第83航空队同日改编为第9航空团，战斗机增至约 40 架（两个飞行队），人员约 1500 人。,2026,confirmed,日文维基 · 第9航空团,https://ja.wikipedia.org/wiki/第9航空団,,jp-a-9w
+jp-a-9bd,JP,航空自卫队,第9航空团·第9基地防空队 / 南西支援飞行班,9基防,,队,那霸基地,26.2,127.66,基地防空用地对空导弹、91 式携带地对空导弹；T-4 联络机,基地防空与南西地区支援飞行,,2026,reported,日文维基 · 第9航空团,https://ja.wikipedia.org/wiki/第9航空団,,jp-a-9w
+jp-g-51,JP,陆上自卫队,第15旅团·第51普通科连队,51连队,,连队,那霸驻屯地,26.2,127.66,,冲绳本岛主力步兵；升格为师团后拟增至两个普通科连队,,2026,reported,日文维基 · 第15旅团,https://ja.wikipedia.org/wiki/第15旅団,,jp-g-15
+jp-g-15art,JP,陆上自卫队,第15旅团·第15特科队 / 第15高射特科队,15特科队 / 15高射,,队,那霸驻屯地,26.19,127.67,,野战炮兵与防空,,2026,reported,日文维基 · 第15旅团,https://ja.wikipedia.org/wiki/第15旅団,,jp-g-15
+jp-g-15fl,JP,陆上自卫队,第15旅团·第15飞行队 / 第15侦察队,15飞行队 / 15侦察队,,队,那霸驻屯地,26.2,127.68,UH-60JA 等,机动与侦察,升格为师团后，侦察队拟改编为侦察战斗队。,2026,reported,日文维基 · 第15旅团,https://ja.wikipedia.org/wiki/第15旅団,jp-camp-naha,jp-g-15
+jp-g-1ab,JP,陆上自卫队,第1空降团,1空,,团,习志野驻屯地（千叶）,35.69,140.04,,空降与特殊作战；南西方向增援预备,,2026,reported,日文维基 · 第1空挺团,https://ja.wikipedia.org/wiki/第1空挺団,,
+jp-g-1hel,JP,陆上自卫队,第1直升机团,1ヘリ団,,团,木更津驻屯地（千叶）,35.4,139.9,CH-47JA、UH-60JA 等,陆自机动运输；离岛增援,,2026,reported,日文维基 · 第1直升机团,https://ja.wikipedia.org/wiki/第1ヘリコプター団,,
+jp-m-fleet,JP,海上自卫队,护卫舰队（自卫舰队下辖，横须贺）,护卫舰队,,舰队,横须贺,35.29,139.67,,统辖护卫队群（第1横须贺、第2佐世保、第3舞鹤、第4吴）,,2026,reported,日文维基 · 海上自卫队,https://ja.wikipedia.org/wiki/海上自衛隊,,
+jp-m-3esc,JP,海上自卫队,第3护卫队群（舞鹤）,3护群,,护卫队群,舞鹤,35.47,135.38,,日本海侧护卫队群,,2026,reported,日文维基 · 海上自卫队,https://ja.wikipedia.org/wiki/海上自衛隊,,jp-m-fleet
+jp-m-4esc,JP,海上自卫队,第4护卫队群（吴）,4护群,,护卫队群,吴,34.24,132.56,,濑户内海侧护卫队群,,2026,reported,日文维基 · 海上自卫队,https://ja.wikipedia.org/wiki/海上自衛隊,,jp-m-fleet
+us-usfj,US,美军,驻日美军司令部（USFJ）,USFJ,,司令部,横田基地（东京）,35.75,139.35,,驻日美军联合协调；与自卫队统合作战司令部对接,美日 2025 年起推进指挥架构调整（见时间线）。,2026,reported,Wikipedia,https://en.wikipedia.org/wiki/United_States_Forces_Japan,,
+us-3mef,US,美海军陆战队,第3海军陆战远征军（III MEF）,III MEF,,远征军,冲绳,26.38,127.85,,美军在日本的主要陆战力量；下辖第3海军陆战师、第1海军陆战航空联队与第12濒海团,,2026,reported,Wikipedia,https://en.wikipedia.org/wiki/III_Marine_Expeditionary_Force,,
+us-353sog,US,美空军,第353特种作战大队,353 SOG,,大队,嘉手纳基地,26.36,127.77,,印太特种作战空中支援,,2026,reported,Wikipedia,https://en.wikipedia.org/wiki/353rd_Special_Operations_Group,,
+us-desron15,US,美海军,第15驱逐舰分舰队（DESRON 15）,DESRON 15,,分舰队,横须贺,35.29,139.65,,前沿部署的水面作战兵力,,2026,reported,Wikipedia,https://en.wikipedia.org/wiki/Destroyer_Squadron_15,us-desron15,us-7f
+us-cvw5,US,美海军,第5舰载机联队（CVW-5）,CVW-5,,联队,岩国（山口）,34.15,132.24,,前沿部署的航母舰载机联队（随「乔治·华盛顿」号）,,2026,reported,Wikipedia,https://en.wikipedia.org/wiki/Carrier_Air_Wing_Five,,us-7f
+us-36w,US,美空军,第36联队,36 Wing,,联队,关岛·安德森基地,13.58,144.93,,第二岛链空军力量投送（轮换部署轰炸机等）,,2026,reported,Wikipedia,https://en.wikipedia.org/wiki/36th_Wing,,

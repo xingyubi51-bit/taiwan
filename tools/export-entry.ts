@@ -46,3 +46,13 @@ console.log(Object.fromEntries(Object.entries(tables).map(([k, v]) => [k, v.leng
 // 第三批：两岸专题数据
 import { HISTORY_TIMELINE, SCENERY, QUICK_FACTS } from "../src/data/mainland";
 fs.writeFileSync(`${out}/mainland-history.json`, JSON.stringify({ history: HISTORY_TIMELINE, scenery: SCENERY, quickFacts: QUICK_FACTS }, null, 2));
+
+// 第五批：动员与战时生产
+import { MOB_BODIES, MOB_NUMBERS, DEFENSE_WORKS, ODC_LAYERS, MOB_GAPS } from "../src/data/mobilize";
+import { DRONE_TYPES, DRONE_TIMELINE, OUTPUT, ARSENALS, CLUSTERS, CIVIL_GEAR, INDUSTRY_RISKS } from "../src/data/industry";
+fs.writeFileSync(`${out}/mobilize.json`, JSON.stringify({ bodies: MOB_BODIES, numbers: MOB_NUMBERS, layers: ODC_LAYERS, works: DEFENSE_WORKS, gaps: MOB_GAPS }, null, 2));
+fs.writeFileSync(`${out}/industry.json`, JSON.stringify({ droneTypes: DRONE_TYPES, timeline: DRONE_TIMELINE, output: OUTPUT, arsenals: ARSENALS, clusters: CLUSTERS, civilGear: CIVIL_GEAR, risks: INDUSTRY_RISKS }, null, 2));
+fs.writeFileSync(`${out}/drone-procurement.csv`, toCSV(DRONE_TYPES.map((d) => ({ ...d, total: d.y26 + d.y27 })) as never));
+fs.writeFileSync(`${out}/arsenals.csv`, toCSV(ARSENALS.map((a) => ({ ...a, src: a.src.url })) as never));
+fs.writeFileSync(`${out}/industry-clusters.csv`, toCSV(CLUSTERS.map((c) => ({ ...c, who: c.who.join("；"), src: c.src.url })) as never));
+fs.writeFileSync(`${out}/defense-works.csv`, toCSV(DEFENSE_WORKS.map((w) => ({ ...w, src: w.src.map((x) => x.url).join(" ") })) as never));

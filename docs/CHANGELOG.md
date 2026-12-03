@@ -1,5 +1,21 @@
 # 更新记录
 
+## 2026-12-03 · 接收第五批包时的工程处理
+
+- 第五批包把工程放在 `taiwan-atlas/` 子目录、外层套了一个 Next.js 预览外壳，且**源码里没有 `src/assets/img`**（图片只存在于 `public/atlas/index.html` 的单文件产物里）。
+- 处理：只把 `taiwan-atlas/` 的内容并入仓库根目录（保持仓库一直是「Vite 工程在根目录」的结构），未引入 Next.js 外壳与 13.4 MB 的预构建 HTML。
+- 缺的 9 张图（`tw-drone`、`tw-taidex`、`tw-t112`、`tw-airraid`、`tw-aidc`、`tw-shelter`、`jp-naha`、`jp-camp-naha`、`tw-cm32`）已从 `public/atlas/index.html` 的 base64 数据中还原：172 张全部解出，其中与仓库已有一致的 163 张逐张校验哈希相同，说明还原无误。
+- 重新构建产物 13,441.53 kB，与包内预构建的 `public/atlas/index.html`（13,441,527 B）一致，可印证合并完整。
+
+## 2026-12-03 · 内容扩充（第五批 · 动员 / 战时生产 / 防备部队对应 / 番号补全）
+
+- 部队番号 67 → 142；新增 `src/data/oob5.ts`（台军旅与大队、军备局工厂、日本自卫队与美军补充），在 `oob.ts` 中合并导出。
+- 新页面 `#/mobilize`、`#/industry`；新数据 `src/data/mobilize.ts`、`src/data/industry.ts`。
+- 动画推演新增场景 D（动员与疏迁）、E（四处红滩与东部的防备部队对应）。
+- 援台方案新增 4 份文件与 1 条通道；视频 +3、图片 +9、外部链接 +6；`data-export/` 新增 6 个文件。
+- 用语：新增「台湾地区经济/内政/交通/审计部门」等写法，已写入 `docs/WORDING.md`。
+- 工程：`tools/export-entry.ts` 增加动员与产业导出；构建仍为单文件 `dist/index.html`（约 13.4 MB）。
+
 ## 2026-12-03 · 构建修复（单文件构建栈溢出）+ 文档校正
 
 单文件产物涨到约 12 MB 后，`vite build` 会在 `vite-plugin-singlefile` 的内联阶段直接崩溃：进程以 `STATUS_STACK_OVERFLOW` 退出，
@@ -7,6 +23,7 @@
 
 - 原因：V8 默认栈太小，插件处理十几 MB 的字符串时发生原生栈溢出。
 - 修复：`package.json` 的 `build` 脚本改为 `node --stack-size=20000 node_modules/vite/bin/vite.js build`，构建恢复正常（约 12.5 MB / gzip 8.2 MB）。
+  第五批后体积增至 13.4 MB，栈参数已提高到 `--stack-size=60000`；偶尔仍会失败，重跑即可。
 - 若图片继续增加，建议改成图片 WebP 压缩或外置资源，避免单文件继续膨胀。
 
 同时修正文档中因 `normalize-wording.mjs` 重复执行产生的「所谓「所谓「邦交国」」」嵌套引号（README / CHANGELOG / SOURCES / WORDING 共 7 处；界面文本未受影响），并更新 README 里过期的数据统计与产物体积。
