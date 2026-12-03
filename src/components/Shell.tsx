@@ -4,6 +4,7 @@ import { EQUIPMENT } from "../data/equipment";
 import { UNITS } from "../data/orgs";
 import { TW_ARMS } from "../data/arms";
 import { PLA_ARMS } from "../data/armsPla";
+import { AL_SYSTEMS } from "../data/antilanding";
 import { Link, go, useRoute } from "../lib/router";
 import { mergedEvents, mergedSites, useCustom } from "../lib/store";
 import { cn } from "../utils/cn";
@@ -12,6 +13,7 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/", label: "首页", match: "", icon: "◎" },
   { to: "/mainland", label: "两岸专题", match: "mainland", icon: "🤝" },
   { to: "/pla", label: "解放军东部战区", match: "pla", icon: "⭐" },
+  { to: "/antilanding", label: "抗登陆杀伤链", match: "antilanding", icon: "⚓" },
   { to: "/reform", label: "台军改革", match: "reform", icon: "🧭" },
   { to: "/drone", label: "无人系统", match: "drone", icon: "🛩" },
   { to: "/arms", label: "单兵与分队武器", match: "arms", icon: "🔫" },
@@ -134,6 +136,7 @@ function SearchPalette({ onClose }: { onClose: () => void }) {
     mergedSites(custom).forEach((s) => out.push({ kind: "点位", label: s.name, sub: `${s.region ?? ""} · ${s.nameEn ?? ""}`, to: `/sites/${s.slug}` }));
     EQUIPMENT.forEach((e) => out.push({ kind: "装备", label: e.name, sub: `${e.category} · ${e.nameEn ?? ""}`, to: `/equipment/${e.slug}` }));
     [...PLA_ARMS, ...TW_ARMS].forEach((a) => out.push({ kind: "单兵武器", label: a.name, sub: `${a.side === "PLA" ? "解放军" : "台方"} · ${a.level} · ${a.cat}`, to: `/arms?tab=catalog&q=${encodeURIComponent(a.name.split(/[ /（(·]/)[0])}` }));
+    AL_SYSTEMS.forEach((a) => out.push({ kind: "抗登陆", label: a.name, sub: `${a.cat} · ${a.status}`, to: `/antilanding?tab=weapons&sys=${a.id}` }));
     UNITS.forEach((u) => out.push({ kind: "部队", label: u.name, sub: u.nameEn, to: `/sites/${u.site}` }));
     mergedEvents(custom).forEach((e) => out.push({ kind: "事件", label: e.title, sub: e.date, to: `/timeline?q=${encodeURIComponent(e.title.slice(0, 12))}` }));
     return out;

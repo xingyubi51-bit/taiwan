@@ -9,6 +9,7 @@ import { Card, EventList, Photo, ProgressBar, SectionTitle, StatusBadge } from "
 import { getImg } from "../lib/images";
 
 const ENTRIES = [
+  { to: "/antilanding", t: "抗登陆杀伤链：运输·抢滩·滩头·后勤", d: "台方哪些武器与战术可能在登陆各阶段造成重大损耗（★ 重点标注）；扩编增购计划、研发中项目、制约因素与中国政府表态", icon: "⚓" },
   { to: "/reform", t: "台军 2022 年后改革", d: "俄乌冲突与围台演训常态化之后，台军编制、兵员、武器与侧重方向的转变；无人机营、联合兵种旅、特别条例与中国政府表态", icon: "🧭" },
   { to: "/drone", t: "无人系统与无人战争准备", d: "台方无人机/无人艇/反无人机清单、部队编成、分层与射程，对照解放军无人作战群与反无人机", icon: "🛩" },
   { to: "/range", t: "远程武器射程可视化", d: "解放军、台方、日美远程武器的公开射程圈，可选起点、可点击地图自定义；单兵武器用近距离同心圈", icon: "📏" },

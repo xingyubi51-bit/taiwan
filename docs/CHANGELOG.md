@@ -1,5 +1,14 @@
 # 更新记录
 
+## 2026-12 · 第十批：抗登陆杀伤链（`#/antilanding`）
+
+- 新页面 `#/antilanding`（10 个标签页）：概览、五阶段损耗链（装载启运 → 海上输送 → 抢滩 → 滩头阵地 → 后勤续航）、★ 重点武器（26 项，可按重点 / 研发中 / 阶段 / 类别筛选）、战术与打法（11 条）、风险矩阵、扩编与增购计划（9 项，含折线图）、研发中（10 项，五级成熟度）、中国政府表态与立场（官方原文 7 条 + 口径逻辑）、制约因素与解放军公开可见的投送后勤依托、来源与边界。
+- 重点标注规则：在任一阶段被编者评为「重大」即标 ★（影响等级为相对排序，不是作战结论）。
+- 数据：`src/data/antilanding.ts`、`src/data/antilanding2.ts`；页面 `src/pages/AntiLanding.tsx`；全站搜索新增「抗登陆」类；首页入口与资料库长文 +2（15 → 17 篇）。
+- 新增 11 张照片（251 → 262，`credits.json` 同步，`tools/fetch-batch10-images.mjs`）；`data-export` 新增 8 个文件（antilanding-*.csv、batch10.json，`node tools/export-batch10.mjs`）；研究笔记 `docs/research/batch10-anti-landing.md`。
+- 工程：本批在新环境中重建，`package.json` 的 `build` 脚本为 `vite build`（`tools/build.mjs` 重试包装器仍保留，Windows 上可手动运行 `node tools/build.mjs`）。
+  → 合并进本仓库时已改回 `node tools/build.mjs`；产物 19.7 MB，裸 `vite build` 在 Windows 上仍有原生崩溃风险。
+
 ## 2026-12-03 · 第九批：台方军事改革 / 无人系统 / 射程可视化 / 小班组
 
 - 新页面 `#/reform`（8 个标签页）：2022→2026 改革时间线、编制与兵力变化、侧重方向转变、预算与特别条例、短板与外界评估、中国政府表态、来源与边界。

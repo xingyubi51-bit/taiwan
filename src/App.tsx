@@ -22,6 +22,7 @@ import Arms from "./pages/Arms";
 import Reform from "./pages/Reform";
 import Drone from "./pages/Drone";
 import Range from "./pages/Range";
+import AntiLanding from "./pages/AntiLanding";
 import { Link } from "./lib/router";
 
 export default function App() {
@@ -71,6 +72,9 @@ export default function App() {
       break;
     case "range":
       page = <Range key={query.get("w") ?? ""} />;
+      break;
+    case "antilanding":
+      page = <AntiLanding key={(query.get("tab") ?? "") + (query.get("sys") ?? "")} />;
       break;
     case "media":
       page = <Media />;
