@@ -6,6 +6,10 @@ import { UNITS, DEPLOYMENTS, DELIVERIES } from "../src/data/orgs";
 import { EQUIPMENT } from "../src/data/equipment";
 import { RECORDS } from "../src/data/records";
 import { BRIEFS, GLOSSARY } from "../src/data/library";
+import { OOB } from "../src/data/oob";
+import { LANDINGS } from "../src/data/landing";
+import { AID_DOCS, AID_ROUTES } from "../src/data/aid";
+import { VIDEOS } from "../src/data/media";
 import credits from "../src/data/credits.json";
 
 function toCSV(rows: Record<string, unknown>[]): string {
@@ -24,13 +28,15 @@ fs.mkdirSync(out, { recursive: true });
 const dataset = {
   exportedAt: new Date().toISOString(),
   note: "台海态势图谱公开信息数据集。所有条目均带可信度标签，请以权威来源核对。",
-  sites: SITES, units: UNITS, equipment: EQUIPMENT, deployments: DEPLOYMENTS, deliveries: DELIVERIES, events: EVENTS, records: RECORDS,
+  sites: SITES, units: UNITS, equipment: EQUIPMENT, deployments: DEPLOYMENTS, deliveries: DELIVERIES, events: EVENTS, records: RECORDS, oob: OOB, landings: LANDINGS, aidDocs: AID_DOCS, aidRoutes: AID_ROUTES, videos: VIDEOS,
 };
 fs.writeFileSync(`${out}/taiwan-atlas-dataset.json`, JSON.stringify(dataset, null, 2));
 const tables: Record<string, Record<string, unknown>[]> = {
   sites: SITES as never, units: UNITS as never, equipment: EQUIPMENT as never, deployments: DEPLOYMENTS as never,
   deliveries: DELIVERIES as never, events: EVENTS as never, records: RECORDS as never,
   glossary: GLOSSARY as never,
+  oob: OOB as never, landings: LANDINGS.map((l) => ({ ...l, tags: l.tags.join("|"), pros: l.pros.join("；"), cons: l.cons.join("；"), defenses: l.defenses.join("；"), units: l.units.join("|"), src: l.src.map((x) => x.url).join(" ") })) as never,
+  "aid-docs": AID_DOCS.map((d) => ({ ...d, points: d.points.join("；") })) as never, "aid-routes": AID_ROUTES.map((r) => ({ ...r, needs: r.needs.join("；"), risks: r.risks.join("；") })) as never, videos: VIDEOS.map((v) => ({ ...v, tags: v.tags.join("|") })) as never,
   "image-credits": Object.entries(credits).map(([key, v]) => ({ key, ...(v as object) })) as never,
 };
 for (const [name, rows] of Object.entries(tables)) fs.writeFileSync(`${out}/${name}.csv`, toCSV(rows));

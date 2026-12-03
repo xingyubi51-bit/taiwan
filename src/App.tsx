@@ -10,6 +10,11 @@ import DataCenter from "./pages/DataCenter";
 import Library from "./pages/Library";
 import Mainland from "./pages/Mainland";
 import MapPage from "./pages/MapPage";
+import Units from "./pages/Units";
+import LandingPage from "./pages/Landing";
+import Aid from "./pages/Aid";
+import Sim from "./pages/Sim";
+import Media from "./pages/Media";
 import { Link } from "./lib/router";
 
 export default function App() {
@@ -26,6 +31,21 @@ export default function App() {
       break;
     case "map":
       page = <MapPage />;
+      break;
+    case "units":
+      page = <Units key={qk} />;
+      break;
+    case "landing":
+      page = <LandingPage key={qk} />;
+      break;
+    case "aid":
+      page = <Aid />;
+      break;
+    case "sim":
+      page = <Sim key={query.get("scene") ?? ""} />;
+      break;
+    case "media":
+      page = <Media />;
       break;
     case "sites":
       page = b ? <SiteDetail key={b} slug={b} /> : <Sites key={qk} />;

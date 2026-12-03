@@ -49,3 +49,13 @@ button { cursor: pointer; }
 @media (max-width: 767px) {
   .maplibregl-ctrl-bottom-right { margin-bottom: 0; }
 }
+
+/* ---------- 地图动画推演 ---------- */
+@keyframes sim-dashmove { to { stroke-dashoffset: -24; } }
+.sim-dash { animation: sim-dashmove 1.1s linear infinite; }
+@keyframes sim-pulse { 0% { transform: scale(0.6); opacity: .9; } 100% { transform: scale(1.6); opacity: 0; } }
+.sim-pulse { transform-box: fill-box; transform-origin: center; animation: sim-pulse 1.8s ease-out infinite; }
+@keyframes sim-blink { 0%, 100% { opacity: .95; } 50% { opacity: .25; } }
+.sim-blink { animation: sim-blink 1.2s ease-in-out infinite; }
+@keyframes sim-progress { from { width: 0; } to { width: 100%; } }
+.sim-progress { animation: sim-progress 7s linear forwards; }
