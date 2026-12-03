@@ -4,6 +4,7 @@ import { EQUIPMENT } from "../data/equipment";
 import { UNITS } from "../data/orgs";
 import { TW_ARMS } from "../data/arms";
 import { PLA_ARMS } from "../data/armsPla";
+import { INVENTORY } from "../data/inventory";
 import { AL_SYSTEMS } from "../data/antilanding";
 import { GUIDES, LOCAL_VIDEOS, VIDEO_LINKS } from "../data/avideo";
 import { Link, go, useRoute } from "../lib/router";
@@ -16,6 +17,7 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/pla", label: "解放军东部战区", match: "pla", icon: "⭐" },
   { to: "/antilanding", label: "抗登陆杀伤链", match: "antilanding", icon: "⚓" },
   { to: "/avideo", label: "抗登陆视频库", match: "avideo", icon: "▶" },
+  { to: "/inventory", label: "装备保有量与部署", match: "inventory", icon: "📋" },
   { to: "/reform", label: "台军改革", match: "reform", icon: "🧭" },
   { to: "/drone", label: "无人系统", match: "drone", icon: "🛩" },
   { to: "/arms", label: "单兵与分队武器", match: "arms", icon: "🔫" },
@@ -138,6 +140,7 @@ function SearchPalette({ onClose }: { onClose: () => void }) {
     mergedSites(custom).forEach((s) => out.push({ kind: "点位", label: s.name, sub: `${s.region ?? ""} · ${s.nameEn ?? ""}`, to: `/sites/${s.slug}` }));
     EQUIPMENT.forEach((e) => out.push({ kind: "装备", label: e.name, sub: `${e.category} · ${e.nameEn ?? ""}`, to: `/equipment/${e.slug}` }));
     [...PLA_ARMS, ...TW_ARMS].forEach((a) => out.push({ kind: "单兵武器", label: a.name, sub: `${a.side === "PLA" ? "解放军" : "台方"} · ${a.level} · ${a.cat}`, to: `/arms?tab=catalog&q=${encodeURIComponent(a.name.split(/[ /（(·]/)[0])}` }));
+    INVENTORY.forEach((i) => out.push({ kind: "保有量", label: i.name, sub: `${i.branch} · ${i.qtyText}`, to: `/inventory?tab=list&id=${i.id}` }));
     AL_SYSTEMS.forEach((a) => out.push({ kind: "抗登陆", label: a.name, sub: `${a.cat} · ${a.status}`, to: `/antilanding?tab=weapons&sys=${a.id}` }));
     LOCAL_VIDEOS.forEach((v) => out.push({ kind: "视频", label: v.title, sub: "抗登陆视频库 · 可离线", to: "/avideo?tab=videos" }));
     VIDEO_LINKS.forEach((l) => out.push({ kind: "视频链接", label: l.title, sub: `${l.outlet} · ${l.date}`, to: "/avideo?tab=links" }));

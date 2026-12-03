@@ -24,6 +24,7 @@ import Drone from "./pages/Drone";
 import Range from "./pages/Range";
 import AntiLanding from "./pages/AntiLanding";
 import AntiVideo from "./pages/AntiVideo";
+import Inventory from "./pages/Inventory";
 import { Link } from "./lib/router";
 
 export default function App() {
@@ -79,6 +80,9 @@ export default function App() {
       break;
     case "avideo":
       page = <AntiVideo key={query.get("tab") ?? ""} />;
+      break;
+    case "inventory":
+      page = <Inventory key={qk} />;
       break;
     case "media":
       page = <Media />;

@@ -1,5 +1,16 @@
 # 更新记录
 
+## 2026-12 · 第十二批：台军现役装备保有量与部署（`#/inventory`）
+
+- 新页面 `#/inventory`（5 个标签页）：概览、保有量清单、部署与所属部队（按地区/按部队）、在途与订购、来源与口径。
+- 73 项装备、125 条部署记录；每项含保有量、口径、在途订购、可信度、部署位置（县市/基地级）、所属部队与上级、配图与来源。
+- 新增 25 张照片（275 → 300，`credits.json` 同步）；`data-export/inventory.json`、`inventory.csv`、`inventory-deploy.csv`；`docs/research/batch12-inventory.md`。
+- 工程（本仓库合并时处理）：
+  - 该包本身**少了 3 张图**（`c-lantern`、`kuanghua6`、`us-reagan`，`credits.json` 有署名但没有文件）和上次补回的 `himars-live.webm`；因为本仓库还在，叠加式合并后 300/300 张图、13/13 段视频均完整（`check-assets` 通过）。
+  - `package.json` 的 `build` 第七次被改回 `vite build`，已恢复 `node tools/build.mjs`。
+  - README 同步：产物 `index.html` 约 20.9 MB（gzip 14.9 MB）+ `videos/` 约 42 MB，图库 300 张。
+
+
 ## 2026-12 · 第十一批：抗登陆装备视频库（`#/avideo`）
 
 - 新页面 `#/avideo`（8 个标签页）：概览、▶ 视频库（可离线）、★ 武器观看指引、在研与扩编、影像时间线、视频与报道链接、中国政府立场、来源、许可与边界。
