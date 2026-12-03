@@ -23,7 +23,7 @@ export default function Industry() {
       />
 
       <Card className="mb-5 border-red-900/60 bg-red-950/20">
-        <h2 className="text-sm font-semibold text-red-300">大陆方面的立场</h2>
+        <h2 className="text-sm font-semibold text-red-300">中国政府的立场</h2>
         <ul className="mt-2 list-disc space-y-1.5 pl-5 text-[13px] leading-relaxed text-slate-300">
           {INDUSTRY_MAINLAND_VIEW.map((s) => (
             <li key={s}>{s}</li>

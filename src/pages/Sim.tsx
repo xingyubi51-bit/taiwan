@@ -153,7 +153,7 @@ export default function Sim() {
 
   return (
     <div>
-      <PageHeader title="地图动画推演" sub="把台方公布的防御想定、外界公开文件中的援助通道、日本南西部署，放在同一张地图上逐步演示。位置为基地或责任区近似示意，不是任何一方的实际部署，也不构成作战计划；大陆方面的立场在每一步下方单独列出。" />
+      <PageHeader title="地图动画推演" sub="把台方公布的防御想定、外界公开文件中的援助通道、日本南西部署，放在同一张地图上逐步演示。位置为基地或责任区近似示意，不是任何一方的实际部署，也不构成作战计划；中国政府的立场在每一步下方单独列出。" />
 
       <div className="mb-4 flex flex-wrap gap-2">
         {SCENES.map((s, i) => (
@@ -309,7 +309,7 @@ export default function Sim() {
           </Card>
           {cur.mainland && (
             <Card className="border-red-900/60 bg-red-950/20">
-              <h3 className="text-sm font-semibold text-red-300">大陆方面的立场与看法</h3>
+              <h3 className="text-sm font-semibold text-red-300">中国政府的立场与看法</h3>
               <p className="mt-2 text-[13px] leading-relaxed text-slate-300">{cur.mainland}</p>
             </Card>
           )}

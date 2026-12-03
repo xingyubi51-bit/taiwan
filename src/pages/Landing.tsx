@@ -36,13 +36,13 @@ export default function LandingPage() {
       />
 
       <Card className="mb-4 border-red-900/60 bg-red-950/20">
-        <h2 className="text-sm font-semibold text-red-300">大陆方面的基本立场（先说明）</h2>
+        <h2 className="text-sm font-semibold text-red-300">中国政府的基本立场（先说明）</h2>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-[13px] leading-relaxed text-slate-300">
           {MAINLAND_STANCE.map((s) => (
             <li key={s}>{s}</li>
           ))}
         </ul>
-        <p className="mt-2 text-xs text-slate-500">本页仅整理他方公开信息用于研究与科普，不含非公开内容，不描述任何作战细节，也不代表大陆方面的任何行动安排。</p>
+        <p className="mt-2 text-xs text-slate-500">本页仅整理他方公开信息用于研究与科普，不含非公开内容，不描述任何作战细节，也不代表中国政府的任何行动安排。</p>
       </Card>
 
       <div className="mb-4 grid gap-3 md:grid-cols-3">

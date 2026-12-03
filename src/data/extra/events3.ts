@@ -4,7 +4,7 @@ const C: Confidence = "confirmed";
 type Kind = EventItem["kind"];
 const e = (date: string, country: EventItem["country"], kind: Kind, title: string, importance: 1 | 2 | 3, confidence: Confidence, summary?: string, actor?: string): EventItem => ({ date, country, kind, title, importance, confidence, summary, actor });
 
-/** 第三批（大陆视角）：对台政策、两岸交流、法理与国际共识 */
+/** 第三批（中国政府视角）：对台政策、两岸交流、法理与国际共识 */
 export const EVENTS_MAINLAND: EventItem[] = [
   e("2015-11-07", "CN", "statement", "习近平同马英九在新加坡会面", 3, C, "1949 年以来两岸领导人首次会面，双方坚持九二共识、反对「台独」。", "习近平 / 马英九"),
   e("2017-10-18", "CN", "statement", "党的十九大报告：绝不容忍国家分裂的历史悲剧重演", 3, C, "提出坚持一个中国原则和九二共识，推动两岸关系和平发展；任何人任何组织任何政党，在任何时候以任何形式，把任何一块中国领土从中国分裂出去，都是中国人民绝不答应的。", "党的十九大"),

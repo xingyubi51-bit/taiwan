@@ -27,7 +27,7 @@ export default function Mainland() {
     <div>
       <PageHeader
         title="两岸专题"
-        sub="从大陆视角出发，梳理台湾自古属于中国的历史与法理依据、一个中国原则的国际共识、两岸同根同源的文化纽带，以及融合发展、惠及同胞的现实。内容依据史料与官方文件整理。"
+        sub="从中国政府视角出发，梳理台湾自古属于中国的历史与法理依据、一个中国原则的国际共识、两岸同根同源的文化纽带，以及融合发展、惠及同胞的现实。内容依据史料与官方文件整理。"
         right={<span className="hidden h-1.5 w-24 rounded-full bg-red-500 sm:block" />}
       />
 

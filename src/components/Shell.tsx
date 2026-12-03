@@ -9,6 +9,7 @@ import { cn } from "../utils/cn";
 export const NAV: { to: string; label: string; match: string; icon: string }[] = [
   { to: "/", label: "首页", match: "", icon: "◎" },
   { to: "/mainland", label: "两岸专题", match: "mainland", icon: "🤝" },
+  { to: "/pla", label: "解放军东部战区", match: "pla", icon: "⭐" },
   { to: "/map", label: "3D 地图", match: "map", icon: "🗺" },
   { to: "/sim", label: "动画推演", match: "sim", icon: "🎬" },
   { to: "/units", label: "部队番号", match: "units", icon: "🎖" },
@@ -24,7 +25,7 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/taiwan", label: "台湾地区", match: "taiwan", icon: "🇹🇼" },
   { to: "/us", label: "美国", match: "us", icon: "🇺🇸" },
   { to: "/japan", label: "日本", match: "japan", icon: "🇯🇵" },
-  { to: "/china", label: "大陆方针", match: "china", icon: "🇨🇳" },
+  { to: "/china", label: "中国政府方针", match: "china", icon: "🇨🇳" },
   { to: "/library", label: "资料库", match: "library", icon: "📚" },
   { to: "/data", label: "数据中心", match: "data", icon: "🗂" },
 ];

@@ -15,12 +15,12 @@ export default function Aid() {
     <div>
       <PageHeader
         title="外界援台方案与公开军事文件"
-        sub="整理美国法案、国会研究处报告、智库兵棋推演与军方表态中关于「冲突爆发后如何向台湾提供援助、如何防守」的公开内容，以及台方公布的汉光演习文件；附援助通道设想、各通道公开研判中的困难，和大陆方面的立场。"
+        sub="整理美国法案、国会研究处报告、智库兵棋推演与军方表态中关于「冲突爆发后如何向台湾提供援助、如何防守」的公开内容，以及台方公布的汉光演习文件；附援助通道设想、各通道公开研判中的困难，和中国政府的立场。"
         right={<Link to="/sim?scene=aid" className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-500">地图动画：援台通道 →</Link>}
       />
 
       <Card className="mb-5 border-red-900/60 bg-red-950/20">
-        <h2 className="text-sm font-semibold text-red-300">大陆方面的立场</h2>
+        <h2 className="text-sm font-semibold text-red-300">中国政府的立场</h2>
         <ul className="mt-2 list-disc space-y-1.5 pl-5 text-[13px] leading-relaxed text-slate-300">
           {AID_MAINLAND_VIEW.map((s) => (
             <li key={s}>{s}</li>
@@ -50,7 +50,7 @@ export default function Aid() {
                 <li key={p}>{p}</li>
               ))}
             </ul>
-            <p className="mt-2 rounded-lg border border-red-900/40 bg-red-950/20 px-3 py-2 text-[12.5px] leading-relaxed text-red-200/90"><b>大陆方面：</b>{d.mainland}</p>
+            <p className="mt-2 rounded-lg border border-red-900/40 bg-red-950/20 px-3 py-2 text-[12.5px] leading-relaxed text-red-200/90"><b>中国政府：</b>{d.mainland}</p>
             <a href={d.url} target="_blank" rel="noreferrer" className="mt-2 inline-block text-xs text-sky-400 underline decoration-sky-900 hover:text-sky-300">查看原文 ↗</a>
           </Card>
         ))}

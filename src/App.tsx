@@ -17,6 +17,7 @@ import Sim from "./pages/Sim";
 import Media from "./pages/Media";
 import Mobilize from "./pages/Mobilize";
 import Industry from "./pages/Industry";
+import PLA from "./pages/PLA";
 import { Link } from "./lib/router";
 
 export default function App() {
@@ -51,6 +52,9 @@ export default function App() {
       break;
     case "industry":
       page = <Industry />;
+      break;
+    case "pla":
+      page = <PLA key={qk} />;
       break;
     case "media":
       page = <Media />;

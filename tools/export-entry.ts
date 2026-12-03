@@ -11,6 +11,9 @@ import { LANDINGS } from "../src/data/landing";
 import { AID_DOCS, AID_ROUTES } from "../src/data/aid";
 import { VIDEOS } from "../src/data/media";
 import credits from "../src/data/credits.json";
+import { PLA_STATEMENTS, PLA_OPS, PLA_CHANGES, PLA_TRENDS, PLA_VIDEOS } from "../src/data/pla";
+import { PLA_UNITS } from "../src/data/plaUnits";
+import { PLA_WEAPONS } from "../src/data/plaWeapons";
 
 function toCSV(rows: Record<string, unknown>[]): string {
   if (!rows.length) return "";
@@ -56,3 +59,20 @@ fs.writeFileSync(`${out}/drone-procurement.csv`, toCSV(DRONE_TYPES.map((d) => ({
 fs.writeFileSync(`${out}/arsenals.csv`, toCSV(ARSENALS.map((a) => ({ ...a, src: a.src.url })) as never));
 fs.writeFileSync(`${out}/industry-clusters.csv`, toCSV(CLUSTERS.map((c) => ({ ...c, who: c.who.join("；"), src: c.src.url })) as never));
 fs.writeFileSync(`${out}/defense-works.csv`, toCSV(DEFENSE_WORKS.map((w) => ({ ...w, src: w.src.map((x) => x.url).join(" ") })) as never));
+
+// ---------- 第六批：解放军东部战区专题 ----------
+const plaTables: Record<string, Record<string, unknown>[]> = {
+  "pla-units": PLA_UNITS as never,
+  "pla-weapons": PLA_WEAPONS.map((w) => ({ ...w, units: w.units.join("|") })) as never,
+  "pla-statements": PLA_STATEMENTS as never,
+  "pla-ops": PLA_OPS.map((o) => ({ ...o, firsts: o.firsts.join("；") })) as never,
+  "pla-changes": PLA_CHANGES as never,
+  "pla-trends": PLA_TRENDS.map((t) => ({ ...t, units: t.units.join("|") })) as never,
+  "pla-videos": PLA_VIDEOS as never,
+};
+for (const [name, rows] of Object.entries(plaTables)) fs.writeFileSync(`${out}/${name}.csv`, toCSV(rows));
+fs.writeFileSync(
+  `${out}/pla-eastern-theater.json`,
+  JSON.stringify({ exportedAt: new Date().toISOString(), note: "解放军东部战区专题数据集（公开来源整理；驻地到县市级；可信度见各条）。", units: PLA_UNITS, weapons: PLA_WEAPONS, statements: PLA_STATEMENTS, ops: PLA_OPS, changes: PLA_CHANGES, trends: PLA_TRENDS, videos: PLA_VIDEOS }, null, 2),
+);
+console.log("PLA export:", Object.entries(plaTables).map(([k, v]) => `${k}=${v.length}`).join(" "));

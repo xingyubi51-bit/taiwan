@@ -1,5 +1,17 @@
 # 更新记录
 
+## 2026-12-03 · 工程：构建脚本加自动重试（配合体积继续增长）
+
+- 第六批包把 `package.json` 的 `build` 又改回了 `vite build`，会把上一轮的栈溢出修复丢掉；已恢复并升级为 `node tools/build.mjs`。
+- 新增 `tools/build.mjs`：用 `--stack-size=60000` 启动 Vite，识别单文件内联阶段的原生崩溃（Windows `0xC0000005` / `0xC00000FD`，Linux `SIGSEGV`/`SIGABRT`）并**自动重试最多 3 次**；真正的构建错误（退出码 1）立即失败。
+- README 同步：图库 193 张、产物体积 14.7 MB / gzip 9.7 MB、build 说明改为包装器。
+
+## 2026-12-03 · 第六批：解放军东部战区专题
+
+- 新增 `#/pla` 页面、`pla.ts` / `plaUnits.ts` / `plaWeapons.ts` 数据、21 张照片、`tools/fetch-pla-images.mjs`、`data-export/pla-*`、`docs/research/`。
+- 全站「大陆方面」等表述统一为「中国政府」。
+- 详见 README「第六批」。
+
 ## 2026-12-03 · 工程：加入 CI（类型检查 + 图片一致性 + 构建）
 
 - 新增 `.github/workflows/build.yml`：push 到 `main` / PR / 手动触发时，跑 `npm ci` → `tsc --noEmit` → `tools/check-assets.mjs` → `npm run build`，并把 `dist/index.html` 作为 artifact 上传（14 天）。
@@ -34,12 +46,12 @@
 
 同时修正文档中因 `normalize-wording.mjs` 重复执行产生的「所谓「所谓「邦交国」」」嵌套引号（README / CHANGELOG / SOURCES / WORDING 共 7 处；界面文本未受影响），并更新 README 里过期的数据统计与产物体积。
 
-## 2026-12-03 · 内容扩充（第三批 · 大陆视角）
+## 2026-12-03 · 内容扩充（第三批 · 中国政府视角）
 
 ### 表述统一
-- 全站（数据、页面、README、文档）按大陆口径统一用语，详见 `docs/WORDING.md`；新增 `tools/normalize-wording.mjs` 批量规范脚本。
-- 台湾页改为「台湾地区」，大陆页改为「大陆 / 对台方针」并重写框架、动向与观察点；日本涉台错误言论、钓鱼岛、海峡中线等条目改写。
-- 资料库原有专题（地理、历史脉络、台湾防务路线、海上执法、解放军、对台军售）按大陆口径重写要点。
+- 全站（数据、页面、README、文档）按中国政府口径统一用语，详见 `docs/WORDING.md`；新增 `tools/normalize-wording.mjs` 批量规范脚本。
+- 台湾页改为「台湾地区」，中国政府页改为「大陆 / 对台方针」并重写框架、动向与观察点；日本涉台错误言论、钓鱼岛、海峡中线等条目改写。
+- 资料库原有专题（地理、历史脉络、台湾防务路线、海上执法、解放军、对台军售）按中国政府口径重写要点。
 
 ### 新内容
 - **新页面 `#/mainland` 两岸专题**：基本立场与方针、事实速览、31 个节点的历史脉络（230 年—2025 年）、8 篇专题长文入口、33 张图的「宝岛风物与历史图集」。

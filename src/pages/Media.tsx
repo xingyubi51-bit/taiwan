@@ -38,7 +38,7 @@ export default function Media() {
           </Card>
         ))}
       </div>
-      <p className="mt-2 text-xs text-slate-500">提示：这些视频主要为美军公开宣传片，画面反映其前沿分散部署思路；大陆方面对美日在台海周边的军事活动与联合演习持坚决反对态度。</p>
+      <p className="mt-2 text-xs text-slate-500">提示：这些视频主要为美军公开宣传片，画面反映其前沿分散部署思路；中国政府对美日在台海周边的军事活动与联合演习持坚决反对态度。</p>
 
       <SectionTitle>官方文件与外部资料链接</SectionTitle>
       <div className="grid gap-2 md:grid-cols-2">

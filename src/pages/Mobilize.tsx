@@ -31,7 +31,7 @@ export default function Mobilize() {
     <div>
       <PageHeader
         title="台方动员方案、防备手段与计划作战方式"
-        sub="汇总台方公布的动员体制（全动署、后备旅、全社会防卫韧性委员会）、汉光 41/42 号演习的四阶段想定、公开可见的防御工事与阻绝手段，以及审计与智库指出的短板。全部来自公开来源，并在每个板块给出大陆方面的立场。"
+        sub="汇总台方公布的动员体制（全动署、后备旅、全社会防卫韧性委员会）、汉光 41/42 号演习的四阶段想定、公开可见的防御工事与阻绝手段，以及审计与智库指出的短板。全部来自公开来源，并在每个板块给出中国政府的立场。"
         right={
           <div className="flex flex-wrap gap-2">
             <Link to="/sim?scene=mob" className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-500">地图动画：动员 →</Link>
@@ -41,7 +41,7 @@ export default function Mobilize() {
       />
 
       <Card className="mb-5 border-red-900/60 bg-red-950/20">
-        <h2 className="text-sm font-semibold text-red-300">大陆方面的立场</h2>
+        <h2 className="text-sm font-semibold text-red-300">中国政府的立场</h2>
         <ul className="mt-2 list-disc space-y-1.5 pl-5 text-[13px] leading-relaxed text-slate-300">
           {MOB_MAINLAND_VIEW.map((s) => (
             <li key={s}>{s}</li>
@@ -105,7 +105,7 @@ export default function Mobilize() {
               ))}
             </div>
             <p className="mt-2 rounded-md bg-red-950/30 p-2 text-[12px] leading-relaxed text-red-200/90">
-              大陆方面的立场：把战争的代价转嫁给台湾社会，是「以武拒统」的危险路径；这类演练改变不了两岸关系发展的大势，台湾同胞的福祉只能靠和平统一来保障。
+              中国政府的立场：把战争的代价转嫁给台湾社会，是「以武拒统」的危险路径；这类演练改变不了两岸关系发展的大势，台湾同胞的福祉只能靠和平统一来保障。
             </p>
           </Card>
         ))}
