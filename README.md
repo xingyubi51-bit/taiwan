@@ -1,5 +1,7 @@
 # 台海态势 · 两岸专题与公开信息图谱（2016 – 2026-12）
 
+[![build](https://github.com/xingyubi51-bit/taiwan/actions/workflows/build.yml/badge.svg)](https://github.com/xingyubi51-bit/taiwan/actions/workflows/build.yml)
+
 基于**公开信息**整理的台湾兵力部署、防线配置、重要装备采购/到货/布置，以及台、美、日、大陆的政策与军事动向时间线。
 每条数据都带「可信度」标签（官方/多源确认 · 媒体报道 · 待核实）与来源链接，所有图片附 Wikimedia Commons 署名与许可。
 
@@ -82,8 +84,21 @@ npm install
 npm run dev        # 本地开发
 npm run build      # 生成 dist/index.html（单文件，含全部图片与数据）
 npm run preview    # 本地预览构建产物
+node tools/check-assets.mjs  # 检查图片文件与 credits.json 是否一一对应
 node tools/export-data.mjs   # 重新导出 data-export/（JSON + CSV）
 ```
+
+### 持续集成（GitHub Actions）
+
+每次推送到 `main`（或开 PR）都会自动跑 [`.github/workflows/build.yml`](.github/workflows/build.yml)：
+
+1. `npm ci` —— 严格按 `package-lock.json` 安装
+2. `tsc --noEmit` —— 类型检查
+3. `node tools/check-assets.mjs` —— **图片与署名一致性**：`credits.json` 里有署名、但 `src/assets/img/` 里没有对应文件时直接失败
+4. `npm run build` —— 单文件构建，并把 `dist/index.html` 作为 artifact 上传（保留 14 天）
+
+> 第 3 步是专门加的防护：内容是持续分批进来的，有几批包只带了单文件构建产物、没带 `src/assets/img`，
+> 直接合并会让页面**静默缺图**（不报错、也不影响构建）。现在这种情况会让 CI 变红。
 
 > **为什么 build 脚本里带了 `--stack-size=60000`**：单文件构建要把 170 多张图（约 13.4 MB）全部内联进一个 HTML，
 > `vite-plugin-singlefile` 处理到这一体量时会触发 Node 的原生栈溢出（进程直接以 `STATUS_STACK_OVERFLOW` 退出，无报错信息）。

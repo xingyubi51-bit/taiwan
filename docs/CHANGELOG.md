@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-12-03 · 工程：加入 CI（类型检查 + 图片一致性 + 构建）
+
+- 新增 `.github/workflows/build.yml`：push 到 `main` / PR / 手动触发时，跑 `npm ci` → `tsc --noEmit` → `tools/check-assets.mjs` → `npm run build`，并把 `dist/index.html` 作为 artifact 上传（14 天）。
+- 新增 `tools/check-assets.mjs`：校验 `src/data/credits.json` 的图片 key 与 `src/assets/img/` 文件一一对应。缺文件即失败——专门防「内容包只带单文件产物、不带源码图片」导致的静默缺图。
+- README 增加 CI 徽章与「持续集成」小节。
+
 ## 2026-12-03 · 接收第五批包时的工程处理
 
 - 第五批包把工程放在 `taiwan-atlas/` 子目录、外层套了一个 Next.js 预览外壳，且**源码里没有 `src/assets/img`**（图片只存在于 `public/atlas/index.html` 的单文件产物里）。

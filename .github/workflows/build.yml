@@ -1,0 +1,52 @@
+name: build
+
+# 内容包会持续进来，这里保证「合并后的仓库一定能构建」：
+# 类型检查 → 图片/署名一致性检查 → 单文件构建。
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: typecheck + build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: node node_modules/typescript/bin/tsc --noEmit
+
+      - name: Check image assets
+        run: node tools/check-assets.mjs
+
+      - name: Build single-file bundle
+        run: npm run build
+
+      - name: Upload dist/index.html
+        uses: actions/upload-artifact@v4
+        with:
+          name: taiwan-atlas-html
+          path: dist/index.html
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Report bundle size
+        run: |
+          ls -lh dist/index.html
+          node -e "const s=require('fs').statSync('dist/index.html').size; console.log('dist/index.html:', (s/1048576).toFixed(2), 'MB');"
