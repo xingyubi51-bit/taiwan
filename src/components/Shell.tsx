@@ -6,6 +6,7 @@ import { TW_ARMS } from "../data/arms";
 import { PLA_ARMS } from "../data/armsPla";
 import { INVENTORY } from "../data/inventory";
 import { AL_SYSTEMS } from "../data/antilanding";
+import { KIT } from "../data/citykit";
 import { UB_WEAPONS, UB_TACTICS, UB_CIVIL } from "../data/urban";
 import { GUIDES, LOCAL_VIDEOS, VIDEO_LINKS } from "../data/avideo";
 import { Link, go, useRoute } from "../lib/router";
@@ -20,6 +21,7 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/urban", label: "滩头后城镇防御", match: "urban", icon: "🏙" },
   { to: "/avideo", label: "抗登陆视频库", match: "avideo", icon: "▶" },
   { to: "/inventory", label: "装备保有量与部署", match: "inventory", icon: "📋" },
+  { to: "/citykit", label: "城战轻型装备保有量", match: "citykit", icon: "🎯" },
   { to: "/reform", label: "台军改革", match: "reform", icon: "🧭" },
   { to: "/drone", label: "无人系统", match: "drone", icon: "🛩" },
   { to: "/arms", label: "单兵与分队武器", match: "arms", icon: "🔫" },
@@ -144,6 +146,7 @@ function SearchPalette({ onClose }: { onClose: () => void }) {
     [...PLA_ARMS, ...TW_ARMS].forEach((a) => out.push({ kind: "单兵武器", label: a.name, sub: `${a.side === "PLA" ? "解放军" : "台方"} · ${a.level} · ${a.cat}`, to: `/arms?tab=catalog&q=${encodeURIComponent(a.name.split(/[ /（(·]/)[0])}` }));
     INVENTORY.forEach((i) => out.push({ kind: "保有量", label: i.name, sub: `${i.branch} · ${i.qtyText}`, to: `/inventory?tab=list&id=${i.id}` }));
     AL_SYSTEMS.forEach((a) => out.push({ kind: "抗登陆", label: a.name, sub: `${a.cat} · ${a.status}`, to: `/antilanding?tab=weapons&sys=${a.id}` }));
+    KIT.forEach((k) => out.push({ kind: "城战装备", label: k.name, sub: `${k.group} · ${k.qtyText}`, to: `/citykit?tab=${encodeURIComponent(k.group)}&id=${k.id}` }));
     UB_WEAPONS.forEach((w) => out.push({ kind: "城镇防御", label: w.name, sub: `${w.cat} · ${w.status}`, to: `/urban?tab=weapons&id=${w.id}` }));
     UB_TACTICS.forEach((t) => out.push({ kind: "巷战战术", label: t.name, sub: "滩头稳固后", to: "/urban?tab=tactics" }));
     UB_CIVIL.forEach((c) => out.push({ kind: "平民影响", label: c.name, sub: "滩头稳固后", to: "/urban?tab=civil" }));

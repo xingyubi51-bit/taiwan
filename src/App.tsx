@@ -26,6 +26,7 @@ import AntiLanding from "./pages/AntiLanding";
 import AntiVideo from "./pages/AntiVideo";
 import Inventory from "./pages/Inventory";
 import Urban from "./pages/Urban";
+import CityKit from "./pages/CityKit";
 import { Link } from "./lib/router";
 
 export default function App() {
@@ -84,6 +85,9 @@ export default function App() {
       break;
     case "avideo":
       page = <AntiVideo key={query.get("tab") ?? ""} />;
+      break;
+    case "citykit":
+      page = <CityKit key={(query.get("tab") ?? "") + (query.get("id") ?? "")} />;
       break;
     case "inventory":
       page = <Inventory key={qk} />;

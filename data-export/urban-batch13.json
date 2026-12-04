@@ -390,13 +390,13 @@
         "urban"
       ],
       "role": "宪兵新设防空连配备；可用于近岸、河口的快艇与路口装甲目标；规划装在遥控武器站上。",
-      "qty": "公开数量：以本站「装备保有量」为准",
-      "note": "图为美军训练照片。遥控武器站预算约 1.4 亿新台币。",
+      "qty": "已交付约 1,150 枚；2025-12 案再购 1,050 枚 + 70 具发射单元；海军 2026 年再补约百枚",
+      "note": "图为美军训练照片。遥控武器站预算约 1.4 亿新台币。分配与分库数量详见 #/citykit。",
       "conf": "confirmed",
       "src": "CNA/GlobalSecurity 2026-01-18 · Taipei Times 2026-10-12",
       "url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2026/taiwan-260118-cna01.htm",
       "img": "b13-javelin",
-      "link": "/inventory"
+      "link": "/citykit?tab=反坦克&id=at-javelin"
     },
     {
       "id": "kestrel",
@@ -408,12 +408,12 @@
         "urban"
       ],
       "role": "宪兵与空军警卫等单位的单兵反装甲武器，适合近距离巷战。",
-      "qty": "数量未公布",
-      "note": "媒体与评论文章提及，规格以台方发布为准。",
+      "qty": "逐案订购至少 12,125 具：陆军 10,962、陆战队 700、宪兵 445、空军 18；海巡署另约 300–400",
+      "note": "反装甲弹有效射程约 400 米，攻坚弹约 150 米（台媒引述）；对主战坦克正面效果有限。规格以台方发布为准；与维基「33,000+」口径冲突，详见 #/citykit。",
       "conf": "reported",
       "src": "Taipei Times 2026-10-24 · Newswav 评论",
       "url": "https://www.taipeitimes.com/News/front/archives/2026/10/24/2003866522",
-      "link": "/arms"
+      "link": "/citykit?tab=反坦克&id=at-kestrel"
     },
     {
       "id": "stinger",
@@ -425,12 +425,12 @@
         "urban"
       ],
       "role": "首都低空防御、直升机与无人机威胁；宪兵乘捷运携带。",
-      "qty": "宪兵第 228 营新设防空连配备",
-      "note": "空军警卫部队计划扩为旅级，并装备刺针与 Kestrel。",
+      "qty": "现役 1,800+ 枚；新批 2,621 枚（陆军 2,235 / 海军 295 / 宪兵 91），首批 500 枚预计 2026 年底到货",
+      "note": "宪兵第 228 营新设防空连配备；宪兵人携刺针预算 NT$22.97 亿；空军警卫部队计划扩为旅级，并装备刺针与 Kestrel。",
       "conf": "confirmed",
       "src": "CNA 2026-01-18 · Taipei Times 2026-10-24",
       "url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2026/taiwan-260118-cna01.htm",
-      "link": "/arms"
+      "link": "/citykit?tab=防空&id=ad-stinger"
     },
     {
       "id": "mace",
@@ -441,7 +441,8 @@
         "capital"
       ],
       "role": "30 毫米链炮、光电/红外、雷达与电子战组合，有效射程约 3 公里；采用空爆弹并称可避免射击民用建筑（台方官员说法）。",
-      "qty": "宪兵规划；数量未公布",
+      "qty": "宪兵规划；数量未公布（2026-02 起改走军售并由特别预算支应，LOA 尚未公布；一套 M-ACE 约配三门 AGT）",
+      "link": "/citykit?tab=防空&id=ad-mace",
       "note": "能否在市区「避开民用设施」属厂商/官员的说明，尚无实战检验。",
       "conf": "reported",
       "src": "Taipei Times 2026-10-12",
