@@ -1,5 +1,17 @@
 # 更新记录
 
+## 2026-12 · 第十三批：滩头稳固之后的城镇防御、巷战战术、平民影响与武器（`#/urban`）
+
+- 新页面 `#/urban`（9 个标签页），数据 `src/data/urban.ts`：5 个阶段、12 项战术、19 项武器、8 项平民影响、8 个演训节点、6 条外界评估、3 条对解放军城镇作战的公开研判、2 条中国政府发言原文、25 条来源。
+- 导航、全站搜索（武器/战术/平民影响）与首页卡片已接入。
+- 新增 22 张照片（300 → 322，`credits.json` 同步）；`tools/fetch-batch13-images.mjs`、`tools/export-urban.mjs`；`data-export/urban-*.csv|json`；`docs/research/batch13-urban-defense.md`。
+- 说明：抓图脚本抓回的图逐张看图，剔除热力图、乡村景象、博物馆展品、他国部队、与题不符的炮管等后重抓，宁缺毋滥。
+- 工程（本仓库合并时处理）：
+  - 该包仍不带 `himars-live.webm`（第十一批补回的那段），叠加式合并后 13/13 段视频、322/322 张图完整。
+  - `package.json` 的 `build` 第八次被改回 `vite build`，已恢复 `node tools/build.mjs`。
+  - README 同步：`index.html` 约 23.9 MB（gzip 16.3 MB）+ `videos/` 约 42 MB，图库 322 张。
+
+
 ## 2026-12 · 第十二批：台军现役装备保有量与部署（`#/inventory`）
 
 - 新页面 `#/inventory`（5 个标签页）：概览、保有量清单、部署与所属部队（按地区/按部队）、在途与订购、来源与口径。

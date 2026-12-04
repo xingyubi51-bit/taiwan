@@ -6,6 +6,7 @@ import { TW_ARMS } from "../data/arms";
 import { PLA_ARMS } from "../data/armsPla";
 import { INVENTORY } from "../data/inventory";
 import { AL_SYSTEMS } from "../data/antilanding";
+import { UB_WEAPONS, UB_TACTICS, UB_CIVIL } from "../data/urban";
 import { GUIDES, LOCAL_VIDEOS, VIDEO_LINKS } from "../data/avideo";
 import { Link, go, useRoute } from "../lib/router";
 import { mergedEvents, mergedSites, useCustom } from "../lib/store";
@@ -16,6 +17,7 @@ export const NAV: { to: string; label: string; match: string; icon: string }[] =
   { to: "/mainland", label: "两岸专题", match: "mainland", icon: "🤝" },
   { to: "/pla", label: "解放军东部战区", match: "pla", icon: "⭐" },
   { to: "/antilanding", label: "抗登陆杀伤链", match: "antilanding", icon: "⚓" },
+  { to: "/urban", label: "滩头后城镇防御", match: "urban", icon: "🏙" },
   { to: "/avideo", label: "抗登陆视频库", match: "avideo", icon: "▶" },
   { to: "/inventory", label: "装备保有量与部署", match: "inventory", icon: "📋" },
   { to: "/reform", label: "台军改革", match: "reform", icon: "🧭" },
@@ -142,6 +144,9 @@ function SearchPalette({ onClose }: { onClose: () => void }) {
     [...PLA_ARMS, ...TW_ARMS].forEach((a) => out.push({ kind: "单兵武器", label: a.name, sub: `${a.side === "PLA" ? "解放军" : "台方"} · ${a.level} · ${a.cat}`, to: `/arms?tab=catalog&q=${encodeURIComponent(a.name.split(/[ /（(·]/)[0])}` }));
     INVENTORY.forEach((i) => out.push({ kind: "保有量", label: i.name, sub: `${i.branch} · ${i.qtyText}`, to: `/inventory?tab=list&id=${i.id}` }));
     AL_SYSTEMS.forEach((a) => out.push({ kind: "抗登陆", label: a.name, sub: `${a.cat} · ${a.status}`, to: `/antilanding?tab=weapons&sys=${a.id}` }));
+    UB_WEAPONS.forEach((w) => out.push({ kind: "城镇防御", label: w.name, sub: `${w.cat} · ${w.status}`, to: `/urban?tab=weapons&id=${w.id}` }));
+    UB_TACTICS.forEach((t) => out.push({ kind: "巷战战术", label: t.name, sub: "滩头稳固后", to: "/urban?tab=tactics" }));
+    UB_CIVIL.forEach((c) => out.push({ kind: "平民影响", label: c.name, sub: "滩头稳固后", to: "/urban?tab=civil" }));
     LOCAL_VIDEOS.forEach((v) => out.push({ kind: "视频", label: v.title, sub: "抗登陆视频库 · 可离线", to: "/avideo?tab=videos" }));
     VIDEO_LINKS.forEach((l) => out.push({ kind: "视频链接", label: l.title, sub: `${l.outlet} · ${l.date}`, to: "/avideo?tab=links" }));
     GUIDES.forEach((g) => out.push({ kind: "观看指引", label: g.why.slice(0, 40), sub: "抗登陆视频库", to: "/avideo?tab=guides" }));
